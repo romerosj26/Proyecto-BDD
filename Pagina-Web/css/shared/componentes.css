@@ -1,0 +1,87 @@
+
+/* MODALES COMPARTIDOS */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    backdrop-filter: blur(3px);
+}
+
+.modal-overlay[hidden] {
+    display: none !important;
+}
+
+/* BOTONES DE ACCIONES EN TABLAS */
+
+.acciones-cliente .btn-accion,
+.acciones-venta .btn-accion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 6px;
+    background: var(--blanco);
+    color: var(--gris-texto);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.acciones-cliente .btn-accion:hover,
+.acciones-venta .btn-accion:hover {
+    background: var(--gris-fondo);
+    color: var(--azul-principal);
+}
+
+.acciones-cliente .btn-accion-eliminar:hover,
+.acciones-venta .btn-accion-eliminar:hover {
+    color: #d34242;
+    border-color: #e6b2b2;
+}
+
+/* CAMPOS QUE OCUPAN TODO EL GRID */
+.detalle-completo {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+    .detalle-completo {
+        grid-column: auto;
+    }
+}
+
+/* BOTONES PRIMARIOS */
+.btn-primario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 9px;
+    background: var(--azul-principal);
+    color: var(--blanco);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn-primario:hover {
+    background: var(--azul-secundario);
+    transform: translateY(-1px);
+}
+
+/* HERRAMIENTAS DE MÓDULOS */
+.herramientas-inventario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}

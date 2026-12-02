@@ -1,0 +1,351 @@
+<!-- <div class="contenido-modulo" id="modulo-ventas" hidden>
+    <section class="modulo-ventas">
+
+        <header class="encabezado-modulo">
+            <div>
+                <span class="etiqueta-modulo">GESTIÓN COMERCIAL</span>
+                <h1>Ventas</h1>
+                <p>Registra y administra las operaciones de venta de vehículos.</p>
+            </div>
+            <button class="btn-primario" id="btn-nueva-venta" type="button"><i class="bi bi-plus-lg"></i>Registrar venta</button>
+        </header>
+
+        <section class="indicadores-ventas">
+            <article class="indicador-venta">
+                <div class="indicador-venta-icono icono-ventas-total">
+                    <i class="bi bi-receipt-cutoff"></i>
+                </div>
+                <div>
+                    <span>Ventas registradas</span>
+                    <strong id="total-ventas">0</strong>
+                </div>
+            </article>
+            <article class="indicador-venta">
+                <div class="indicador-venta-icono icono-ventas-ingresos">
+                    <i class="bi bi-currency-dollar"></i>
+                </div>
+                <div>
+                    <span>Ingresos acumulados</span>
+                    <strong id="ingresos-ventas">$0.00</strong>
+                </div>
+            </article>
+            <article class="indicador-venta">
+                <div class="indicador-venta-icono icono-ventas-vehiculos">
+                    <i class="bi bi-car-front-fill"></i>
+                </div>
+                <div>
+                    <span>Vehículos vendidos</span>
+                    <strong id="ventas-vehiculos-vendidos">0</strong>
+                </div>
+            </article>
+            <article class="indicador-venta">
+                <div class="indicador-venta-icono icono-ventas-promedio">
+                    <i class="bi bi-graph-up-arrow"></i>
+                </div>
+                <div>
+                    <span>Ticket promedio</span>
+                    <strong id="ticket-promedio">$0.00</strong>
+                </div>
+            </article>
+        </section>
+
+        <section class="panel panel-inventario">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Registro de ventas</h2>
+                    <p>Consulta y administra las ventas realizadas.</p>
+                </div>
+                <span class="contador-registros" id="contador-ventas">0 ventas</span>
+            </div>
+
+            <div class="herramientas-inventario">
+                <div class="busqueda-ventas">
+                    <i class="bi bi-search"></i>
+                    <input type="search" id="buscar-venta" placeholder="Buscar por folio, cliente o empleado..." autocomplete="off">
+                </div>
+                <div class="filtros-ventas">
+                    <select id="filtro-cliente-venta">
+                        <option value="">Todos los clientes</option>
+                    </select>
+                    <select id="filtro-anio-venta">
+                        <option value="">Todos los años</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="contenedor-tabla-ventas">
+                <table class="tabla-ventas">
+                    <thead>
+                        <tr>
+                            <th>Folio</th>
+                            <th>Cliente</th>
+                            <th>Empleado</th>
+                            <th>Fecha</th>
+                            <th>Vehículos</th>
+                            <th>Importe total</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla-ventas"></tbody>
+                </table>
+                <div class="sin-resultados" id="sin-resultados-ventas" hidden>
+                    <i class="bi bi-search"></i>
+                    <strong>No se encontraron ventas</strong>
+                    <span>Prueba modificando los términos de búsqueda o los filtros.</span>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <div class="modal-overlay" id="modal-venta" hidden>
+        <div class="modal-venta">
+            <div class="modal-venta-encabezado">
+                <div>
+                    <span class="modal-subtitulo" id="modal-venta-subtitulo">INFORMACIÓN DE LA VENTA</span>
+                    <h2 id="modal-venta-titulo">Nueva venta</h2>
+                    <p id="modal-venta-descripcion">Registra los datos de la operación.</p>
+                </div>
+                <button type="button" class="btn-cerrar-modal" id="cerrar-modal-venta" aria-label="Cerrar ventana"><i class="bi bi-x-lg"></i></button>
+            </div>
+            <form id="formulario-venta">
+                <div class="modal-venta-contenido">
+
+                    <div class="detalle-venta">
+                        <label for="venta-cliente">Cliente</label>
+                        <select id="venta-cliente" required></select>
+                    </div>
+                    <div class="detalle-venta">
+                        <label for="venta-empleado">Empleado responsable</label>
+                        <select id="venta-empleado" required></select>
+                    </div>
+                    <div class="detalle-venta">
+                        <label for="venta-fecha">Fecha de venta</label>
+                        <input type="date" id="venta-fecha" required>
+                    </div>
+
+                    <div class="seccion-vehiculos-venta">
+                        <div class="seccion-vehiculos-encabezado">
+                            <div>
+                                <h3>Vehículos de la venta</h3>
+                                <p>Selecciona uno o varios vehículos disponibles.</p>
+                            </div>
+                        </div>
+                        <div class="selector-vehiculo-venta">
+                            <select id="venta-vehiculo">
+                                <option value="">Selecciona un vehículo</option>
+                            </select>
+                            <button type="button" class="btn-agregar-vehiculo" id="agregar-vehiculo-venta"><i class="bi bi-plus-lg"></i>Agregar</button>
+                        </div>
+                        <div class="contenedor-tabla-carrito">
+                            <table class="tabla-carrito-venta">
+                                <thead>
+                                    <tr>
+                                        <th>Vehículo</th>
+                                        <th>Condición</th>
+                                        <th>Precio aplicado</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="cuerpo-carrito-venta"></tbody>
+                            </table>
+                            <div class="carrito-vacio" id="carrito-vacio">
+                                <i class="bi bi-car-front"></i>
+                                <span>Aún no has agregado vehículos a esta venta.</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="resumen-venta">
+                        <span>Importe total</span>
+                        <strong id="venta-importe-total">$0.00</strong>
+                    </div>
+                </div>
+                <div class="modal-venta-pie">
+                    <button type="button" class="btn-cerrar-modal-secundario" id="cerrar-venta-secundario">Cerrar</button>
+                    <button type="button" class="btn-cancelar-edicion" id="cancelar-venta" hidden>Cancelar</button>
+                    <button type="submit" class="btn-guardar-vehiculo" id="guardar-venta"><i class="bi bi-check-lg"></i>Registrar venta</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div> -->
+
+<div class="contenido-modulo" id="modulo-ventas" hidden>
+    <section class="modulo-ventas">
+
+        <!-- ENCABEZADO -->
+        <header class="encabezado-modulo">
+            <div>
+                <span class="etiqueta-modulo">GESTIÓN COMERCIAL</span>
+                <h1>Ventas</h1>
+                <p>Registra y consulta las operaciones de venta de vehículos.</p>
+            </div>
+            <button class="btn-primario" id="btn-nueva-venta" type="button"><i class="bi bi-plus-lg"></i>Registrar venta</button>
+        </header>
+
+        <!-- INDICADORES -->
+        <section class="indicadores-ventas">
+            <article class="indicador-venta">
+                <div class="indicador-venta-icono icono-ventas-total">
+                    <i class="bi bi-receipt-cutoff"></i>
+                </div>
+                <div>
+                    <span>Ventas registradas</span>
+                    <strong id="total-ventas">0</strong>
+                </div>
+            </article>
+            <article class="indicador-venta">
+                <div class="indicador-venta-icono icono-ventas-ingresos">
+                    <i class="bi bi-currency-dollar"></i>
+                </div>
+                <div>
+                    <span>Ingresos acumulados</span>
+                    <strong id="ingresos-ventas">$0.00</strong>
+                </div>
+            </article>
+            <article class="indicador-venta">
+                <div class="indicador-venta-icono icono-ventas-vehiculos">
+                    <i class="bi bi-car-front-fill"></i>
+                </div>
+                <div>
+                    <span>Vehículos vendidos</span>
+                    <strong id="ventas-vehiculos-vendidos">0</strong>
+                </div>
+            </article>
+            <article class="indicador-venta">
+                <div class="indicador-venta-icono icono-ventas-promedio">
+                    <i class="bi bi-graph-up-arrow"></i>
+                </div>
+                <div>
+                    <span>Ticket promedio</span>
+                    <strong id="ticket-promedio">$0.00</strong>
+                </div>
+            </article>
+        </section>
+
+        <!-- DIRECTORIO DE VENTAS -->
+        <section class="panel panel-inventario">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Registro de ventas</h2>
+                    <p>Las ventas quedan como registro histórico y no se editan ni se eliminan.</p>
+                </div>
+                <span class="contador-registros" id="contador-ventas">0 ventas</span>
+            </div>
+
+            <!-- BÚSQUEDA Y FILTROS -->
+            <div class="herramientas-inventario">
+                <div class="busqueda-ventas">
+                    <i class="bi bi-search"></i>
+                    <input type="search" id="buscar-venta" placeholder="Buscar por folio, cliente o empleado..." autocomplete="off">
+                </div>
+                <div class="filtros-ventas">
+                    <select id="filtro-cliente-venta">
+                        <option value="">Todos los clientes</option>
+                    </select>
+                    <select id="filtro-anio-venta">
+                        <option value="">Todos los años</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- TABLA -->
+            <div class="contenedor-tabla-ventas">
+                <table class="tabla-ventas">
+                    <thead>
+                        <tr>
+                            <th>Folio</th>
+                            <th>Cliente</th>
+                            <th>Empleado</th>
+                            <th>Fecha</th>
+                            <th>Vehículos</th>
+                            <th>Importe total</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla-ventas"></tbody>
+                </table>
+                <div class="sin-resultados" id="sin-resultados-ventas" hidden>
+                    <i class="bi bi-search"></i>
+                    <strong>No se encontraron ventas</strong>
+                    <span>Prueba modificando los términos de búsqueda o los filtros.</span>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- MODAL DE VENTAS -->
+    <div class="modal-overlay" id="modal-venta" hidden>
+        <div class="modal-venta">
+            <div class="modal-venta-encabezado">
+                <div>
+                    <span class="modal-subtitulo" id="modal-venta-subtitulo">INFORMACIÓN DE LA VENTA</span>
+                    <h2 id="modal-venta-titulo">Nueva venta</h2>
+                    <p id="modal-venta-descripcion">Registra los datos de la operación.</p>
+                </div>
+                <button type="button" class="btn-cerrar-modal" id="cerrar-modal-venta" aria-label="Cerrar ventana"><i class="bi bi-x-lg"></i></button>
+            </div>
+            <form id="formulario-venta">
+                <div class="modal-venta-contenido">
+
+                    <!-- DATOS GENERALES -->
+                    <div class="detalle-venta">
+                        <label for="venta-cliente">Cliente</label>
+                        <select id="venta-cliente" required></select>
+                    </div>
+                    <div class="detalle-venta">
+                        <label for="venta-empleado">Empleado responsable</label>
+                        <select id="venta-empleado" disabled></select>
+                    </div>
+                    <div class="detalle-venta">
+                        <label for="venta-fecha">Fecha de venta</label>
+                        <input type="date" id="venta-fecha" readonly disabled>
+                    </div>
+
+                    <!-- SELECCIÓN DE VEHÍCULOS -->
+                    <div class="seccion-vehiculos-venta">
+                        <div class="seccion-vehiculos-encabezado">
+                            <div>
+                                <h3>Vehículos de la venta</h3>
+                                <p>Selecciona uno o varios vehículos disponibles.</p>
+                            </div>
+                        </div>
+                        <div class="selector-vehiculo-venta">
+                            <select id="venta-vehiculo">
+                                <option value="">Selecciona un vehículo</option>
+                            </select>
+                            <button type="button" class="btn-agregar-vehiculo" id="agregar-vehiculo-venta"><i class="bi bi-plus-lg"></i>Agregar</button>
+                        </div>
+                        <div class="contenedor-tabla-carrito">
+                            <table class="tabla-carrito-venta">
+                                <thead>
+                                    <tr>
+                                        <th>Vehículo</th>
+                                        <th>Condición</th>
+                                        <th>Precio aplicado</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="cuerpo-carrito-venta"></tbody>
+                            </table>
+                            <div class="carrito-vacio" id="carrito-vacio">
+                                <i class="bi bi-car-front"></i>
+                                <span>Aún no has agregado vehículos a esta venta.</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- TOTAL -->
+                    <div class="resumen-venta">
+                        <span>Importe total</span>
+                        <strong id="venta-importe-total">$0.00</strong>
+                    </div>
+                </div>
+                <div class="modal-venta-pie">
+                    <button type="button" class="btn-cerrar-modal-secundario" id="cerrar-venta-secundario">Cerrar</button>
+                    <button type="submit" class="btn-guardar-vehiculo" id="guardar-venta"><i class="bi bi-check-lg"></i>Registrar venta</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

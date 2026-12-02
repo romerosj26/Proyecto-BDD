@@ -179,3 +179,52 @@ CREATE TABLE inspeccionRenta (
     CONSTRAINT ck_inspeccionrenta_km CHECK (kilometraje >= 0),
     CONSTRAINT ck_inspeccionrenta_comb CHECK (nivelCombustible BETWEEN 0 AND 100)
 );
+
+
+-- Tabla de configuración general del sistema.
+-- Es ADITIVA: no modifica ninguna tabla del esquema original
+-- (igual que la tabla "usuario"). Guarda una sola fila (id = 1).
+-- El tema claro/oscuro NO se guarda aquí: es preferencia de cada
+-- usuario y vive en su navegador.
+
+CREATE TABLE IF NOT EXISTS configuracion (
+
+    idconfiguracion SMALLINT NOT NULL DEFAULT 1,
+
+    nombrecomercial VARCHAR(100) NOT NULL DEFAULT 'AUTOMERI',
+    razonsocial     VARCHAR(150) NOT NULL DEFAULT '',
+    rfc             VARCHAR(13)  NOT NULL DEFAULT '',
+    telefono        VARCHAR(15)  NOT NULL DEFAULT '',
+    correo          VARCHAR(100) NOT NULL DEFAULT '',
+    direccion       VARCHAR(200) NOT NULL DEFAULT '',
+
+    moneda          VARCHAR(3)   NOT NULL DEFAULT 'MXN',
+    formatofecha    VARCHAR(10)  NOT NULL DEFAULT 'DD/MM/YYYY',
+    zonahoraria     VARCHAR(40)  NOT NULL DEFAULT 'America/Mexico_City',
+
+    duracionrentadias SMALLINT   NOT NULL DEFAULT 1,
+
+    actualizadoen   TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+
+    CONSTRAINT pk_configuracion
+        PRIMARY KEY (idconfiguracion),
+
+    CONSTRAINT ck_configuracion_unica
+        CHECK (idconfiguracion = 1),
+
+    CONSTRAINT ck_configuracion_nombre
+        CHECK (BTRIM(nombrecomercial) <> ''),
+
+    CONSTRAINT ck_configuracion_moneda
+        CHECK (moneda IN ('MXN', 'USD', 'EUR')),
+
+    CONSTRAINT ck_configuracion_formatofecha
+        CHECK (formatofecha IN ('DD/MM/YYYY', 'YYYY-MM-DD', 'MM/DD/YYYY')),
+
+    CONSTRAINT ck_configuracion_duracion
+        CHECK (duracionrentadias BETWEEN 1 AND 365)
+);
+
+INSERT INTO configuracion (idconfiguracion)
+VALUES (1)
+ON CONFLICT (idconfiguracion) DO NOTHING;

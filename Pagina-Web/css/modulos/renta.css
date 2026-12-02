@@ -1,0 +1,647 @@
+
+/* ==========================================
+   MÓDULO RENTAS
+========================================== */
+
+.modulo-rentas {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.modulo-rentas .encabezado-modulo,
+.encabezado-seccion-rentas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.modulo-rentas .encabezado-modulo h1,
+.encabezado-seccion-rentas h2 {
+    margin: 5px 0;
+    color: var(--azul-oscuro, #172b4d);
+}
+
+.modulo-rentas .encabezado-modulo p,
+.encabezado-seccion-rentas p {
+    margin: 0;
+    color: #7b8494;
+    font-size: 14px;
+}
+
+.etiqueta-modulo {
+    color: var(--azul-principal, #356ae6);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+/* BOTONES */
+
+.btn-accion-principal,
+.btn-accion-secundaria,
+.btn-guardar-rentas,
+.btn-cancelar-rentas {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 17px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.btn-accion-principal,
+.btn-guardar-rentas {
+    background: var(--azul-principal, #356ae6);
+    color: white;
+    border: 1px solid var(--azul-principal, #356ae6);
+}
+
+.btn-accion-principal:hover,
+.btn-guardar-rentas:hover {
+    filter: brightness(.92);
+    transform: translateY(-1px);
+}
+
+.btn-accion-secundaria {
+    background: white;
+    color: var(--azul-principal, #356ae6);
+    border: 1px solid #dce4f1;
+}
+
+.btn-accion-secundaria:hover {
+    background: #f4f7fd;
+}
+
+.btn-cancelar-rentas {
+    background: white;
+    color: #687386;
+    border: 1px solid #dce1e9;
+}
+
+/* INDICADORES */
+
+.indicadores-rentas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.indicador-renta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e9edf3;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(20, 40, 80, .035);
+    min-width: 0;
+}
+
+.indicador-renta-icono {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    font-size: 19px;
+}
+
+.indicador-renta-icono.azul {
+    color: #356ae6;
+    background: #edf3ff;
+}
+
+.indicador-renta-icono.verde {
+    color: #169b68;
+    background: #e9f8f1;
+}
+
+.indicador-renta-icono.naranja {
+    color: #d58a25;
+    background: #fff5e7;
+}
+
+.indicador-renta-icono.morado {
+    color: #8761d5;
+    background: #f3edff;
+}
+
+.indicador-renta div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.indicador-renta span {
+    color: #778195;
+    font-size: 12px;
+}
+
+.indicador-renta strong {
+    color: #202d43;
+    font-size: 22px;
+    overflow-wrap: anywhere;
+}
+
+.indicador-renta small {
+    color: #a0a8b5;
+    font-size: 10px;
+}
+
+/* SECCIONES Y TABLAS */
+
+.seccion-rentas {
+    padding: 23px;
+    background: white;
+    border: 1px solid #e9edf3;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(20, 40, 80, .025);
+}
+
+.encabezado-seccion-rentas {
+    margin-bottom: 21px;
+}
+
+.encabezado-seccion-rentas h2 {
+    font-size: 19px;
+}
+
+.tabla-contenedor-rentas {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-rentas {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabla-rentas th {
+    padding: 13px 12px;
+    background: #f7f9fc;
+    color: #788397;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .55px;
+    white-space: nowrap;
+}
+
+.tabla-rentas td {
+    padding: 15px 12px;
+    color: #465267;
+    font-size: 12px;
+    border-bottom: 1px solid #edf0f5;
+    vertical-align: middle;
+}
+
+.tabla-rentas tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tabla-rentas tbody tr:hover {
+    background: #fafbfd;
+}
+
+.dato-principal-renta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.dato-principal-renta strong {
+    color: #26344b;
+    font-size: 12px;
+}
+
+.dato-principal-renta span {
+    color: #8b95a5;
+    font-size: 10px;
+}
+
+.estado-renta {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.estado-renta.reservada {
+    color: #a66a13;
+    background: #fff4df;
+}
+
+.estado-renta.activa {
+    color: #176bc0;
+    background: #eaf4ff;
+}
+
+.estado-renta.finalizada {
+    color: #16845b;
+    background: #e8f7f0;
+}
+
+.estado-renta.cancelada {
+    color: #bd4a4a;
+    background: #fff0f0;
+}
+
+.acciones-renta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-icono-renta {
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e7ebf1;
+    border-radius: 7px;
+    background: white;
+    color: #64728a;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.btn-icono-renta:hover {
+    color: var(--azul-principal, #356ae6);
+    background: #f1f5ff;
+    border-color: #cbd8f7;
+}
+
+.estado-vacio-rentas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 35px 15px;
+    color: #8c97a8;
+    text-align: center;
+}
+
+.estado-vacio-rentas > i {
+    font-size: 28px;
+    color: #b3bdcc;
+}
+
+.estado-vacio-rentas strong {
+    color: #526078;
+    font-size: 13px;
+}
+
+.estado-vacio-rentas span {
+    font-size: 11px;
+}
+
+/* FILTROS */
+
+.filtros-rentas {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.buscador-rentas {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 12px;
+    border: 1px solid #e1e6ee;
+    border-radius: 8px;
+    color: #9aa4b3;
+}
+
+.buscador-rentas input {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #344258;
+    font-size: 12px;
+}
+
+.filtros-rentas select {
+    min-width: 175px;
+    padding: 10px 12px;
+    border: 1px solid #e1e6ee;
+    border-radius: 8px;
+    background: white;
+    color: #536078;
+    font-size: 12px;
+    outline: none;
+}
+
+/* MODALES */
+.modal-overlay {
+    background: rgba(16, 27, 47, .48);
+}
+
+.modal-rentas {
+    width: min(100%, 570px);
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 20px 65px rgba(0, 0, 0, .18);
+    animation: aparecerModalRentas .2s ease;
+}
+
+.modal-rentas-amplio {
+    width: min(100%, 720px);
+}
+
+@keyframes aparecerModalRentas {
+    from {
+        opacity: 0;
+        transform: translateY(9px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-rentas-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.modal-rentas-encabezado h2 {
+    margin: 5px 0;
+    color: #26344b;
+    font-size: 20px;
+}
+
+.modal-rentas-encabezado p {
+    margin: 0;
+    color: #8993a3;
+    font-size: 12px;
+}
+
+.btn-cerrar-modal-rentas {
+    width: 33px;
+    height: 33px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border: none;
+    border-radius: 8px;
+    background: #f3f5f8;
+    color: #69758a;
+    cursor: pointer;
+}
+
+.campo-rentas {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.campo-rentas label {
+    color: #45536a;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.campo-rentas input,
+.campo-rentas select,
+.campo-rentas textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 12px;
+    border: 1px solid #dfe5ed;
+    border-radius: 8px;
+    background: white;
+    color: #344258;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    transition: .2s ease;
+}
+
+.campo-rentas input:focus,
+.campo-rentas select:focus,
+.campo-rentas textarea:focus {
+    border-color: var(--azul-principal, #356ae6);
+    box-shadow: 0 0 0 3px rgba(53, 106, 230, .09);
+}
+
+.campo-rentas small {
+    color: #939dad;
+    font-size: 10px;
+}
+
+.campos-rentas-dobles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.campo-con-prefijo-rentas {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dfe5ed;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.campo-con-prefijo-rentas span {
+    padding-left: 12px;
+    color: #788397;
+    font-size: 12px;
+}
+
+.campo-con-prefijo-rentas input {
+    border: none;
+    box-shadow: none !important;
+}
+
+.modal-rentas-acciones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #edf0f4;
+}
+
+/* RESUMEN DE COTIZACIÓN */
+
+.resumen-renta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 17px;
+    background: #f7f9fc;
+    border: 1px solid #e9edf3;
+    border-radius: 10px;
+}
+
+.resumen-renta > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.resumen-renta span {
+    color: #8791a2;
+    font-size: 10px;
+}
+
+.resumen-renta strong {
+    color: #344258;
+    font-size: 14px;
+}
+
+.resumen-renta-total {
+    grid-column: 1 / -1;
+    padding-top: 13px;
+    border-top: 1px solid #e1e6ee;
+}
+
+.resumen-renta-total strong {
+    color: var(--azul-principal, #356ae6);
+    font-size: 23px;
+}
+
+/* DETALLE E INSPECCIONES */
+
+.detalle-renta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.detalle-renta-item {
+    padding: 13px;
+    border: 1px solid #edf0f4;
+    border-radius: 9px;
+}
+
+.detalle-renta-item span {
+    display: block;
+    margin-bottom: 5px;
+    color: #8993a3;
+    font-size: 10px;
+}
+
+.detalle-renta-item strong {
+    color: #344258;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.inspecciones-renta {
+    margin-top: 23px;
+}
+
+.inspecciones-renta h3 {
+    margin: 0 0 12px;
+    color: #344258;
+    font-size: 14px;
+}
+
+.inspeccion-renta-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #edf0f4;
+    border-radius: 9px;
+}
+
+.inspeccion-renta-item strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #344258;
+    font-size: 11px;
+}
+
+.inspeccion-renta-item span {
+    color: #8993a3;
+    font-size: 10px;
+}
+
+.inspeccion-renta-vacia {
+    padding: 15px;
+    border-radius: 9px;
+    background: #f7f9fc;
+    color: #8993a3;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+    .indicadores-rentas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .modulo-rentas .encabezado-modulo,
+    .encabezado-seccion-rentas {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .indicadores-rentas {
+        grid-template-columns: 1fr;
+    }
+
+    .filtros-rentas {
+        flex-direction: column;
+    }
+
+    .filtros-rentas select {
+        width: 100%;
+    }
+
+    .campos-rentas-dobles,
+    .detalle-renta-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .modal-rentas {
+        padding: 19px;
+    }
+
+    .modal-rentas-acciones {
+        flex-direction: column-reverse;
+    }
+
+    .modal-rentas-acciones button {
+        width: 100%;
+    }
+
+    .seccion-rentas {
+        padding: 16px;
+    }
+}
