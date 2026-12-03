@@ -46,24 +46,21 @@
 
 ## 4. Estructura del Repositorio
 ```text
-practica4/
-├── dominios.md
-├── fuente.md
-├── pruebas-dominio.md
+practica6-8/
+├── normalizacion.md
+├── algebra.md
+├── almacen-y-formas-normales.md
 ├── permisos.md
-├── datos/
-├── poblar/
-│   └── poblar.sh
-└── proyecto-asignado/
-practica5/
-├── referencias.md
-├── pruebas-referenciales.md
-├── edicion-de-valores.md
-├── integridad-almacen.md
+├── migraciones/
+├── relax/
+│   ├── exportar-grupo.*
+│   └── grupo.txt
+├── consultas/
+│   └── 01-seleccion.sql
 ├── integrantes/
-└── sql/
-├── README.md
-└── evidencias/
+├── evidencias/
+├── compose.yaml
+└── README.md
 
 ```
 ---
