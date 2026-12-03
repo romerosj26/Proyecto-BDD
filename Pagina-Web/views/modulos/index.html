@@ -1,0 +1,335 @@
+<section class="contenido-modulo" id="modulo-dashboard">
+    <div class="encabezado-modulo">
+        <div class="encabezado-modulo-info">
+            <span class="etiqueta-seccion">GENERAL</span>
+            <h1>Resumen general</h1>
+            <p>Consulta el estado actual de la concesionaria.</p>
+        </div>
+        <div class="encabezado-modulo-acciones">
+            <span class="estado-resumen">
+                <i class="bi bi-grid-1x2-fill"></i>
+                Resumen de operaciones
+            </span>
+        </div>
+    </div>
+    <section class="seccion-indicadores">
+        <article class="tarjeta-indicador">
+            <div class="indicador-encabezado">
+                <div class="indicador-icono icono-azul">
+                    <i class="bi bi-car-front-fill"></i>
+                </div>
+                <span class="indicador-categoria">INVENTARIO</span>
+            </div>
+            <div class="indicador-contenido">
+                <span class="indicador-titulo" id="ind-vehiculos-titulo">Vehículos en inventario</span>
+                <h2 class="indicador-valor" id="ind-vehiculos">0</h2>
+            </div>
+            <div class="indicador-pie">
+                <span class="indicador-descripcion" id="ind-vehiculos-desc">Unidades registradas</span>
+                <span class="tendencia" id="ind-vehiculos-tend" hidden></span>
+            </div>
+            <span class="indicador-comparacion" id="ind-vehiculos-cmp"></span>
+        </article>
+        <article class="tarjeta-indicador">
+            <div class="indicador-encabezado">
+                <div class="indicador-icono icono-dorado">
+                    <i class="bi bi-people-fill"></i>
+                </div>
+                <span class="indicador-categoria">CLIENTES</span>
+            </div>
+            <div class="indicador-contenido">
+                <span class="indicador-titulo" id="ind-clientes-titulo">Clientes registrados</span>
+                <h2 class="indicador-valor" id="ind-clientes">0</h2>
+            </div>
+            <div class="indicador-pie">
+                <span class="indicador-descripcion" id="ind-clientes-desc">Cartera de clientes</span>
+                <span class="tendencia" id="ind-clientes-tend" hidden></span>
+            </div>
+            <span class="indicador-comparacion" id="ind-clientes-cmp"></span>
+        </article>
+        <article class="tarjeta-indicador">
+            <div class="indicador-encabezado">
+                <div class="indicador-icono icono-verde">
+                    <i class="bi bi-receipt"></i>
+                </div>
+                <span class="indicador-categoria">COMERCIAL</span>
+            </div>
+            <div class="indicador-contenido">
+                <span class="indicador-titulo" id="ind-ventas-titulo">Ventas del mes</span>
+                <h2 class="indicador-valor" id="ind-ventas">0</h2>
+            </div>
+            <div class="indicador-pie">
+                <span class="indicador-descripcion" id="ind-ventas-desc">Operaciones completadas</span>
+                <span class="tendencia" id="ind-ventas-tend" hidden></span>
+            </div>
+            <span class="indicador-comparacion" id="ind-ventas-cmp">vs. mes anterior</span>
+        </article>
+        <article class="tarjeta-indicador">
+            <div class="indicador-encabezado">
+                <div class="indicador-icono icono-ambar">
+                    <i class="bi bi-key-fill"></i>
+                </div>
+                <span class="indicador-categoria">ARRENDAMIENTO</span>
+            </div>
+            <div class="indicador-contenido">
+                <span class="indicador-titulo" id="ind-rentas-titulo">Rentas activas</span>
+                <h2 class="indicador-valor" id="ind-rentas">0</h2>
+            </div>
+            <div class="indicador-pie">
+                <span class="indicador-descripcion" id="ind-rentas-desc">Contratos vigentes</span>
+                <span class="tendencia" id="ind-rentas-tend" hidden></span>
+            </div>
+            <span class="indicador-comparacion" id="ind-rentas-cmp"></span>
+        </article>
+    </section>
+    <section class="fila-paneles fila-graficas">
+        <article class="panel">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Ventas y rentas por mes</h2>
+                    <p>Operaciones registradas en los últimos 6 meses</p>
+                </div>
+                <div class="leyenda-linea">
+                    <span><i class="punto punto-ventas"></i>Ventas</span>
+                    <span><i class="punto punto-rentas"></i>Rentas</span>
+                </div>
+            </div>
+            <div class="resumen-ingresos">
+                <div>
+                    <span>Ingresos por ventas</span>
+                    <strong>$9,840,000</strong>
+                </div>
+                <div>
+                    <span>Ingresos por rentas</span>
+                    <strong>$286,400</strong>
+                </div>
+                <div>
+                    <span>Mes de referencia</span>
+                    <strong>Noviembre 2026</strong>
+                </div>
+            </div>
+            <div class="grafica" id="grafica-lineas"></div>
+        </article>
+        <article class="panel">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Estado de la flota</h2>
+                    <p>Distribución del inventario</p>
+                </div>
+            </div>
+            <div class="donut-contenedor">
+                <div class="donut" id="grafica-dona"></div>
+                <ul class="leyenda-dona" id="leyenda-dona"></ul>
+            </div>
+        </article>
+    </section>
+    <section class="fila-paneles fila-tabla">
+        <article class="panel">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Rentas recientes</h2>
+                    <p><span class="texto-resaltado">+4 contratos</span> registrados esta semana</p>
+                </div>
+                <button class="btn-ver-todos">Ver rentas<i class="bi bi-arrow-right"></i></button>
+            </div>
+            <div class="tabla-responsive">
+                <table class="tabla-datos">
+                    <thead>
+                        <tr>
+                            <th scope="col">Contrato</th>
+                            <th scope="col">Cliente</th>
+                            <th scope="col">Vehículo</th>
+                            <th scope="col">Inicio</th>
+                            <th scope="col">Devolución prevista</th>
+                            <th scope="col">Estado</th>
+                            <th scope="col"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>R-0192</strong></td>
+                            <td>Ana López</td>
+                            <td>Mazda CX-5</td>
+                            <td>24 nov 2026</td>
+                            <td>28 nov 2026</td>
+                            <td><span class="insignia activa">Activa</span></td>
+                            <td><button class="btn-fila" aria-label="Opciones del contrato R-0192"><i class="bi bi-three-dots-vertical"></i></button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>R-0191</strong></td>
+                            <td>Carlos Ramírez</td>
+                            <td>VW Jetta</td>
+                            <td>23 nov 2026</td>
+                            <td>27 nov 2026</td>
+                            <td><span class="insignia activa">Activa</span></td>
+                            <td><button class="btn-fila" aria-label="Opciones del contrato R-0191"><i class="bi bi-three-dots-vertical"></i></button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>R-0190</strong></td>
+                            <td>Sofía Hernández</td>
+                            <td>Toyota Corolla</td>
+                            <td>30 nov 2026</td>
+                            <td>04 dic 2026</td>
+                            <td><span class="insignia reservada">Reservada</span></td>
+                            <td><button class="btn-fila" aria-label="Opciones del contrato R-0190"><i class="bi bi-three-dots-vertical"></i></button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>R-0189</strong></td>
+                            <td>Jorge Medina</td>
+                            <td>Mercedes-Benz G63</td>
+                            <td>18 nov 2026</td>
+                            <td>22 nov 2026</td>
+                            <td><span class="insignia finalizada">Finalizada</span></td>
+                            <td><button class="btn-fila" aria-label="Opciones del contrato R-0189"><i class="bi bi-three-dots-vertical"></i></button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>R-0188</strong></td>
+                            <td>Valeria Cruz</td>
+                            <td>Mazda CX-5</td>
+                            <td>20 nov 2026</td>
+                            <td>23 nov 2026</td>
+                            <td><span class="insignia cancelada">Cancelada</span></td>
+                            <td><button class="btn-fila" aria-label="Opciones del contrato R-0188"><i class="bi bi-three-dots-vertical"></i></button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>R-0187</strong></td>
+                            <td>Daniela Ortiz</td>
+                            <td>Toyota Corolla</td>
+                            <td>17 nov 2026</td>
+                            <td>21 nov 2026</td>
+                            <td><span class="insignia finalizada">Finalizada</span></td>
+                            <td><button class="btn-fila" aria-label="Opciones del contrato R-0187"><i class="bi bi-three-dots-vertical"></i></button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>R-0186</strong></td>
+                            <td>Miguel Ángel Ruiz</td>
+                            <td>VW Jetta</td>
+                            <td>15 nov 2026</td>
+                            <td>19 nov 2026</td>
+                            <td><span class="insignia finalizada">Finalizada</span></td>
+                            <td><button class="btn-fila" aria-label="Opciones del contrato R-0186"><i class="bi bi-three-dots-vertical"></i></button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+        <div class="columna-paneles">
+            <article class="panel">
+                <div class="panel-encabezado">
+                    <div>
+                        <h2>Acciones rápidas</h2>
+                        <p>Registra una operación</p>
+                    </div>
+                </div>
+                <div class="acciones-rapidas">
+                    <button class="accion-rapida"><i class="bi bi-cart-plus"></i><span>Nueva venta</span></button>
+                    <button class="accion-rapida"><i class="bi bi-calendar-plus"></i><span>Nueva renta</span></button>
+                    <button class="accion-rapida"><i class="bi bi-arrow-return-left"></i><span>Devolución</span></button>
+                    <button class="accion-rapida"><i class="bi bi-clipboard-check"></i><span>Inspección</span></button>
+                    <button class="accion-rapida"><i class="bi bi-person-plus"></i><span>Nuevo cliente</span></button>
+                    <button class="accion-rapida"><i class="bi bi-car-front"></i><span>Nuevo vehículo</span></button>
+                </div>
+            </article>
+            <article class="panel">
+                <div class="panel-encabezado">
+                    <div>
+                        <h2>Atención requerida</h2>
+                        <p>Pendientes del día</p>
+                    </div>
+                </div>
+                <ul class="lista-alertas">
+                    <li class="alerta alerta-roja">
+                        <i class="bi bi-exclamation-octagon"></i>
+                        <div><strong>2 devoluciones atrasadas</strong><span>Contratos con fecha prevista vencida</span></div>
+                    </li>
+                    <li class="alerta alerta-ambar">
+                        <i class="bi bi-clock-history"></i>
+                        <div><strong>3 rentas vencen hoy</strong><span>Confirmar devolución e inspección</span></div>
+                    </li>
+                    <li class="alerta alerta-ambar">
+                        <i class="bi bi-slash-circle"></i>
+                        <div><strong>1 venta bloqueada</strong><span>Vehículo con renta activa</span></div>
+                    </li>
+                    <li class="alerta alerta-gris">
+                        <i class="bi bi-wrench-adjustable"></i>
+                        <div><strong>6 vehículos fuera de servicio</strong><span>No disponibles para operar</span></div>
+                    </li>
+                </ul>
+            </article>
+        </div>
+    </section>
+    <section class="fila-paneles fila-analisis">
+        <article class="panel">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Rentas iniciadas por día</h2>
+                    <p>Semana del 23 al 29 de noviembre</p>
+                </div>
+            </div>
+            <div class="barras" id="grafica-barras"></div>
+        </article>
+        <article class="panel">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Vehículos que más ingresos generan</h2>
+                    <p>Ingresos por renta del mes</p>
+                </div>
+            </div>
+            <ul class="ranking" id="ranking-vehiculos"></ul>
+        </article>
+    </section>
+    <section class="seccion-vehiculos-atencion">
+        <div class="encabezado-seccion">
+            <div>
+                <span class="etiqueta-seccion">INVENTARIO</span>
+                <h2>Vehículos que requieren atención</h2>
+                <p>Unidades que necesitan seguimiento o intervención.</p>
+            </div>
+            <button class="btn-secundario" type="button">Ver inventario<i class="bi bi-arrow-right"></i></button>
+        </div>
+        <div class="lista-vehiculos-atencion">
+            <article class="vehiculo-atencion">
+                <div class="vehiculo-atencion-icono">
+                    <i class="bi bi-car-front-fill"></i>
+                </div>
+                <div class="vehiculo-atencion-info">
+                    <h3>Mazda CX-5 2023</h3>
+                    <span>Unidad VEH-0082 · ABC-123</span>
+                </div>
+                <div class="vehiculo-atencion-detalle">
+                    <span class="estado-atencion estado-critico"><i class="bi bi-exclamation-circle"></i>Mantenimiento</span>
+                    <span class="vehiculo-atencion-descripcion">Requiere revisión mecánica</span>
+                </div>
+                <button class="btn-ver-detalle" type="button" aria-label="Consultar Mazda CX-5"><i class="bi bi-chevron-right"></i></button>
+            </article>
+            <article class="vehiculo-atencion">
+                <div class="vehiculo-atencion-icono">
+                    <i class="bi bi-car-front-fill"></i>
+                </div>
+                <div class="vehiculo-atencion-info">
+                    <h3>Volkswagen Jetta 2024</h3>
+                    <span>Unidad VEH-0091 · DEF-456</span>
+                </div>
+                <div class="vehiculo-atencion-detalle">
+                    <span class="estado-atencion estado-advertencia"><i class="bi bi-clipboard-check"></i>Inspección</span>
+                    <span class="vehiculo-atencion-descripcion">Inspección pendiente</span>
+                </div>
+                <button class="btn-ver-detalle" type="button" aria-label="Consultar Volkswagen Jetta"><i class="bi bi-chevron-right"></i></button>
+            </article>
+            <article class="vehiculo-atencion">
+                <div class="vehiculo-atencion-icono">
+                    <i class="bi bi-car-front-fill"></i>
+                </div>
+                <div class="vehiculo-atencion-info">
+                    <h3>Toyota Corolla 2024</h3>
+                    <span>Unidad VEH-0103 · GHI-789</span>
+                </div>
+                <div class="vehiculo-atencion-detalle">
+                    <span class="estado-atencion estado-advertencia"><i class="bi bi-file-earmark-text"></i>Documentación</span>
+                    <span class="vehiculo-atencion-descripcion">Documentación por actualizar</span>
+                </div>
+                <button class="btn-ver-detalle" type="button" aria-label="Consultar Toyota Corolla"><i class="bi bi-chevron-right"></i></button>
+            </article>
+        </div>
+    </section>
+</section>

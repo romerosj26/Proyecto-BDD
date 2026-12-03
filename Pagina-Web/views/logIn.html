@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/logIn.css">
+    <title>Concesionaria | Login</title>
+</head>
+<body>
+    <main class="contenedor-principal">
+        <section class="tarjeta-login">
+            <section class="panel-imagen">
+                <div class="contenido-imagen">
+                    <div class="marca">
+                        <span class="icono-marca">IPN</span>
+                        <span class="nombre-marca">CONCESIONARIA IPN</span>
+                    </div>
+
+                    <div class="mensaje-institucional">
+                        <p class="etiqueta">GESTIÓN AUTOMOTRIZ</p>
+                </div>
+            </section>
+            <section class="panel-formulario">
+                <div class="contenido-formulario">
+                    <div class="encabezado-formulario">
+                        <p class="subtitulo">BIENVENIDO DE NUEVO</p>
+                        <h2>Iniciar sesión</h2>
+                        <p>
+                            Ingresa tus credenciales para acceder
+                            al sistema.
+                        </p>
+                    </div>
+                    <form id="formulario-login" novalidate>
+                        <div class="grupo-campo">
+                            <div class="campo-flotante">
+                                <input type="email" id="correo" name="correo" placeholder=" " autocomplete="username" required>
+                                <label for="correo">Correo electrónico</label>
+                            </div>
+                            <small class="mensaje-error" id="error-correo"></small>
+                        </div>
+                        <div class="grupo-campo">
+                            <div class="campo-flotante contenedor-contrasena">
+                                <input type="password" id="contrasena" name="contrasena" placeholder=" " autocomplete="current-password" required>
+                                <label for="contrasena">Contraseña</label>
+                                <button type="button" id="mostrar-contrasena-visible" aria-label="Mostrar contraseña"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                                <button type="button" id="mostrar-contrasena-oculto" aria-label="Mostrar contraseña" hidden><i class="bi bi-eye-slash" aria-hidden="true"></i></button>
+                            </div>
+                            <small class="mensaje-error" id="error-contrasena"></small>
+                        </div>
+                        <button type="submit" class="btn-login" id="btn-login">Iniciar sesión</button>
+                        <p class="mensaje-general" id="mensaje-general" role="alert" aria-live="polite"></p>
+                    </form>
+                    <div class="pie-formulario">
+                        <span>Acceso exclusivo para personal autorizado</span>
+                    </div>
+                </div>
+            </section>
+        </section>
+        <footer class="pie-pagina">
+            © 2026 CONCESIONARIA IPN. Sistema de gestión de concesionaria.
+        </footer>
+    </main>
+    <script type="module" src="../js/logIn.js"></script>
+</body>
+</html>

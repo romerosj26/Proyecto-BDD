@@ -1,0 +1,497 @@
+/* ========================================
+   MÓDULO DE VENTAS
+======================================== */
+
+.modulo-ventas {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 28px;
+}
+
+/* INDICADORES */
+
+.indicadores-ventas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.indicador-venta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    background: var(--blanco);
+    border: 1px solid var(--gris-borde);
+    border-radius: 10px;
+    min-width: 0;
+}
+
+.indicador-venta-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.icono-ventas-total {
+    background: #e8f1fc;
+    color: #2563a6;
+}
+
+.icono-ventas-ingresos {
+    background: #e9f5ed;
+    color: #27834b;
+}
+
+.icono-ventas-vehiculos {
+    background: #f1ebfc;
+    color: #7651ad;
+}
+
+.icono-ventas-promedio {
+    background: #e5f5f3;
+    color: #168779;
+}
+
+.indicador-venta div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.indicador-venta span {
+    color: var(--gris-texto);
+    font-size: 12px;
+}
+
+.indicador-venta strong {
+    color: var(--texto-principal);
+    font-size: 23px;
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* BÚSQUEDA Y FILTROS */
+
+.busqueda-ventas {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 220px;
+    padding: 0 13px;
+    background: var(--blanco);
+    border: 1px solid var(--gris-borde);
+    border-radius: 7px;
+}
+
+.busqueda-ventas i {
+    color: var(--gris-texto);
+}
+
+.busqueda-ventas input {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--texto-principal);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.filtros-ventas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filtros-ventas select {
+    min-width: 145px;
+    padding: 11px 12px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 7px;
+    background: var(--blanco);
+    color: var(--texto-principal);
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+/* TABLA */
+
+.contenedor-tabla-ventas {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-ventas {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.tabla-ventas th {
+    padding: 14px 16px;
+    background: var(--gris-fondo);
+    color: var(--gris-texto);
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.tabla-ventas td {
+    padding: 15px 16px;
+    border-bottom: 1px solid var(--gris-borde);
+    color: var(--texto-principal);
+    font-size: 12px;
+}
+
+.tabla-ventas tbody tr:hover {
+    background: var(--gris-fondo);
+}
+
+.folio-venta {
+    color: var(--azul-principal);
+    font-weight: 700;
+}
+
+.informacion-venta {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.informacion-venta strong {
+    color: var(--texto-principal);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.informacion-venta span {
+    color: var(--gris-texto);
+    font-size: 11px;
+}
+
+.importe-venta {
+    font-weight: 700;
+}
+
+/* ACCIONES */
+
+.acciones-venta {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+/* MODAL */
+
+.modal-venta {
+    width: min(850px, calc(100% - 30px));
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--blanco);
+    border-radius: 12px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.18);
+}
+
+.modal-venta-encabezado {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 24px 26px;
+    border-bottom: 1px solid var(--gris-borde);
+}
+
+.modal-venta-encabezado h2 {
+    margin: 7px 0;
+    color: var(--texto-principal);
+    font-size: 20px;
+}
+
+.modal-venta-encabezado p {
+    margin: 0;
+    color: var(--gris-texto);
+    font-size: 12px;
+}
+
+.modal-venta-contenido {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    padding: 24px 26px;
+}
+
+.detalle-venta {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.detalle-venta label {
+    color: var(--gris-texto);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.detalle-venta input,
+.detalle-venta select {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 11px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 7px;
+    outline: none;
+    background: var(--blanco);
+    color: var(--texto-principal);
+    font-family: inherit;
+    font-size: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.detalle-venta input:focus,
+.detalle-venta select:focus {
+    border-color: var(--azul-principal);
+    box-shadow: 0 0 0 3px rgba(0, 82, 160, 0.10);
+}
+
+.detalle-venta input:disabled,
+.detalle-venta select:disabled {
+    background: var(--gris-fondo);
+    color: var(--texto-principal);
+    opacity: 1;
+    cursor: default;
+}
+
+/* VEHÍCULOS DE LA VENTA */
+
+.seccion-vehiculos-venta {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.seccion-vehiculos-encabezado h3 {
+    margin: 0 0 5px;
+    color: var(--texto-principal);
+    font-size: 14px;
+}
+
+.seccion-vehiculos-encabezado p {
+    margin: 0;
+    color: var(--gris-texto);
+    font-size: 11px;
+}
+
+.selector-vehiculo-venta {
+    display: flex;
+    gap: 10px;
+}
+
+.selector-vehiculo-venta select {
+    flex: 1;
+    min-width: 0;
+    padding: 11px 12px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 7px;
+    outline: none;
+    background: var(--blanco);
+    color: var(--texto-principal);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.btn-agregar-vehiculo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 0 16px;
+    border: 1px solid var(--azul-principal);
+    border-radius: 7px;
+    background: var(--azul-principal);
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-agregar-vehiculo:hover {
+    filter: brightness(1.08);
+}
+
+.btn-agregar-vehiculo:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.contenedor-tabla-carrito {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--gris-borde);
+    border-radius: 8px;
+}
+
+.tabla-carrito-venta {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.tabla-carrito-venta th {
+    padding: 12px;
+    background: var(--gris-fondo);
+    color: var(--gris-texto);
+    text-align: left;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.tabla-carrito-venta td {
+    padding: 12px;
+    border-top: 1px solid var(--gris-borde);
+    color: var(--texto-principal);
+    font-size: 11px;
+}
+
+.carrito-vacio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 25px 15px;
+    color: var(--gris-texto);
+    font-size: 11px;
+}
+
+.carrito-vacio i {
+    font-size: 24px;
+}
+
+.btn-quitar-vehiculo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 6px;
+    background: var(--blanco);
+    color: #bd4540;
+    cursor: pointer;
+}
+
+.btn-quitar-vehiculo:hover {
+    background: #fcebea;
+    border-color: #e6b2b2;
+}
+
+/* RESUMEN */
+
+.resumen-venta {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 8px;
+    background: var(--gris-fondo);
+}
+
+.resumen-venta span {
+    color: var(--gris-texto);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.resumen-venta strong {
+    color: var(--texto-principal);
+    font-size: 22px;
+}
+
+/* PIE DEL MODAL */
+
+.modal-venta-pie {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 18px 26px;
+    border-top: 1px solid var(--gris-borde);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .indicadores-ventas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .modulo-ventas {
+        padding: 18px;
+    }
+
+    .indicadores-ventas {
+        grid-template-columns: 1fr;
+    }
+
+    .herramientas-inventario {
+        flex-direction: column;
+    }
+
+    .busqueda-ventas {
+        width: 100%;
+    }
+
+    .filtros-ventas {
+        width: 100%;
+    }
+
+    .filtros-ventas select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .modal-venta-contenido {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .seccion-vehiculos-venta,
+    .resumen-venta {
+        grid-column: auto;
+    }
+
+    .modal-venta-encabezado {
+        padding: 18px;
+    }
+
+    .modal-venta-pie {
+        padding: 18px;
+    }
+
+    .selector-vehiculo-venta {
+        flex-direction: column;
+    }
+
+    .btn-agregar-vehiculo {
+        padding: 11px;
+    }
+}

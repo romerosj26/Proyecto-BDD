@@ -1,0 +1,163 @@
+<div class="contenido-modulo" id="modulo-configuracion" hidden>
+    <section class="configuracion-modulo">
+        <header class="encabezado-modulo">
+            <div>
+                <span class="subtitulo-modulo">ADMINISTRACIÓN DEL SISTEMA</span>
+                <h1>Configuración</h1>
+                <p>Administra la información y las preferencias generales de AUTOMERI.</p>
+            </div>
+        </header>
+        <form id="formulario-configuracion">
+
+            <!-- DATOS DE LA CONCESIONARIA -->
+            <section class="tarjeta-configuracion">
+                <div class="encabezado-configuracion">
+                    <div class="icono-configuracion">
+                        <i class="bi bi-building"></i>
+                    </div>
+                    <div>
+                        <h2>Datos de la concesionaria</h2>
+                        <p>Información general de tu negocio.</p>
+                    </div>
+                </div>
+                <div class="rejilla-configuracion">
+                    <div class="campo-configuracion">
+                        <label for="config-nombre-comercial">Nombre comercial</label>
+                        <input type="text" id="config-nombre-comercial" maxlength="100" placeholder="Ej. AUTOMERI">
+                    </div>
+                    <div class="campo-configuracion">
+                        <label for="config-razon-social">Razón social</label>
+                        <input type="text" id="config-razon-social" maxlength="150" placeholder="Nombre legal de la empresa">
+                    </div>
+                    <div class="campo-configuracion">
+                        <label for="config-rfc">RFC</label>
+                        <input type="text" id="config-rfc" maxlength="13" placeholder="RFC de la concesionaria">
+                    </div>
+                    <div class="campo-configuracion">
+                        <label for="config-telefono">Teléfono</label>
+                        <input type="tel" id="config-telefono"  maxlength="15" placeholder="Teléfono de contacto">
+                    </div>
+                    <div class="campo-configuracion">
+                        <label for="config-correo">Correo electrónico</label>
+                        <input type="email" id="config-correo" maxlength="100" placeholder="contacto@empresa.com">
+                    </div>
+                    <div class="campo-configuracion campo-completo">
+                        <label for="config-direccion">Dirección</label>
+                        <input type="text" id="config-direccion" maxlength="200" placeholder="Dirección de la concesionaria">
+                    </div>
+                </div>
+            </section>
+
+            <!-- PREFERENCIAS REGIONALES -->
+            <section class="tarjeta-configuracion">
+                <div class="encabezado-configuracion">
+                    <div class="icono-configuracion">
+                        <i class="bi bi-globe2"></i>
+                    </div>
+                    <div>
+                        <h2>Preferencias regionales</h2>
+                        <p>Define cómo se representan las fechas y cantidades.</p>
+                    </div>
+                </div>
+                <div class="rejilla-configuracion">
+                    <div class="campo-configuracion">
+                        <label for="config-moneda">Moneda</label>
+                        <select id="config-moneda">
+                            <option value="MXN">Peso mexicano (MXN)</option>
+                            <option value="USD">Dólar estadounidense (USD)</option>
+                            <option value="EUR">Euro (EUR)</option>
+                        </select>
+                    </div>
+                    <div class="campo-configuracion">
+                        <label for="config-formato-fecha">Formato de fecha</label>
+                        <select id="config-formato-fecha">
+                            <option value="DD/MM/YYYY">DD/MM/AAAA</option>
+                            <option value="YYYY-MM-DD">AAAA-MM-DD</option>
+                            <option value="MM/DD/YYYY">MM/DD/AAAA</option>
+                        </select>
+                    </div>
+                    <div class="campo-configuracion campo-completo">
+                        <label for="config-zona-horaria">Zona horaria</label>
+                        <select id="config-zona-horaria">
+                            <option value="America/Mexico_City">Ciudad de México</option>
+                            <option value="America/Cancun">Cancún</option>
+                            <option value="America/Monterrey">Monterrey</option>
+                            <option value="America/Tijuana">Tijuana</option>
+                            <option value="America/Merida">Mérida</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PARÁMETROS OPERATIVOS -->
+            <section class="tarjeta-configuracion">
+                <div class="encabezado-configuracion">
+                    <div class="icono-configuracion">
+                        <i class="bi bi-sliders"></i>
+                    </div>
+                    <div>
+                        <h2>Parámetros operativos</h2>
+                        <p>Establece valores iniciales para las operaciones.</p>
+                    </div>
+                </div>
+                <div class="rejilla-configuracion">
+                    <div class="campo-configuracion">
+                        <label for="config-duracion-renta">Duración predeterminada de una renta</label>
+                        <div class="campo-con-sufijo">
+                            <input type="number" id="config-duracion-renta" min="1" max="365" step="1" value="1">
+                            <span>días</span>
+                        </div>
+                        <small>Se utilizará como duración inicial al crear una renta.</small>
+                    </div>
+                </div>
+            </section>
+
+            <!-- APARIENCIA -->
+            <section class="tarjeta-configuracion">
+                <div class="encabezado-configuracion">
+                    <div class="icono-configuracion">
+                        <i class="bi bi-palette"></i>
+                    </div>
+                    <div>
+                        <h2>Apariencia</h2>
+                        <p>Personaliza la presentación visual del sistema.</p>
+                    </div>
+                </div>
+                <div class="opciones-tema">
+                    <label class="opcion-tema" for="config-tema-claro">
+                        <input type="radio" name="config-tema"
+                            id="config-tema-claro" value="claro">
+                        <span class="vista-tema tema-claro">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </span>
+                        <span class="texto-tema">
+                            <strong>Claro</strong>
+                            <small>Apariencia luminosa tradicional</small>
+                        </span>
+                    </label>
+                    <label class="opcion-tema" for="config-tema-oscuro">
+                        <input type="radio" name="config-tema" id="config-tema-oscuro" value="oscuro">
+                        <span class="vista-tema tema-oscuro">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </span>
+                        <span class="texto-tema">
+                            <strong>Oscuro</strong>
+                            <small>Apariencia de tonos oscuros</small>
+                        </span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- ACCIONES -->
+            <div class="acciones-configuracion">
+                <button type="button" class="btn-restablecer-configuracion" id="btn-restablecer-configuracion"><i class="bi bi-arrow-counterclockwise"></i>Restablecer</button>
+                <button type="submit" class="btn-guardar-configuracion"><i class="bi bi-check2"></i>Guardar configuración</button>
+            </div>
+            <p class="mensaje-configuracion" id="mensaje-configuracion" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+</div>

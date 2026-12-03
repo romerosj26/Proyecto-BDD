@@ -1,0 +1,389 @@
+
+/* ========================================
+   MÓDULO EMPLEADOS
+======================================== */
+
+.modulo-empleados {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.indicadores-empleados {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.indicador-empleado {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px;
+    border-radius: 12px;
+    background: var(--color-panel, #ffffff);
+    border: 1px solid var(--color-borde, #e5e7eb);
+}
+
+.indicador-empleado div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.indicador-empleado span {
+    color: var(--color-texto-secundario, #777);
+    font-size: 13px;
+}
+
+.indicador-empleado strong {
+    font-size: 25px;
+    color: var(--color-texto, #222);
+}
+
+.indicador-empleado > i {
+    font-size: 28px;
+    color: var(--azul-principal, #2563eb);
+}
+
+.busqueda-empleados {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    margin: 18px 0;
+    border: 1px solid var(--color-borde, #ddd);
+    border-radius: 8px;
+}
+
+.busqueda-empleados i {
+    color: var(--color-texto-secundario, #888);
+}
+
+.busqueda-empleados input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+}
+
+.tabla-empleados {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-empleados th,
+.tabla-empleados td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-borde, #e5e7eb);
+}
+
+.tabla-empleados th {
+    font-size: 12px;
+    color: var(--color-texto-secundario, #777);
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.informacion-empleado {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.informacion-empleado strong {
+    color: var(--color-texto, #222);
+    font-weight: 600;
+}
+
+.informacion-empleado span {
+    font-size: 12px;
+    color: var(--color-texto-secundario, #777);
+}
+
+.numero-empleado {
+    font-weight: 600;
+    color: var(--azul-principal, #2563eb);
+    white-space: nowrap;
+}
+
+.acciones-empleado {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.acciones-empleado button {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    background: var(--color-fondo-secundario, #f3f4f6);
+    color: var(--color-texto, #333);
+}
+
+.acciones-empleado button:hover {
+    background: var(--color-borde, #ddd);
+}
+
+.campos-empleado {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.campo-empleado {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.campo-empleado label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.campo-empleado input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid var(--color-borde, #ddd);
+    border-radius: 7px;
+    background: var(--color-panel, #fff);
+    color: var(--color-texto, #222);
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.campo-empleado input:focus {
+    outline: none;
+    border-color: var(--azul-principal, #2563eb);
+}
+
+.campo-empleado input:read-only {
+    background: var(--color-fondo-secundario, #f3f4f6);
+    cursor: not-allowed;
+}
+
+.campo-empleado small {
+    font-size: 11px;
+    color: var(--color-texto-secundario, #777);
+}
+
+.campo-completo {
+    grid-column: 1 / -1;
+}
+
+.acciones-modal-empleado {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+#sin-resultados-empleados {
+    padding: 35px;
+    text-align: center;
+    color: var(--color-texto-secundario, #777);
+}
+
+#sin-resultados-empleados i {
+    font-size: 32px;
+}
+
+@media (max-width: 768px) {
+    .indicadores-empleados {
+        grid-template-columns: 1fr;
+    }
+
+    .campos-empleado {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-completo {
+        grid-column: auto;
+    }
+
+    .contenedor-tabla {
+        overflow-x: auto;
+    }
+}
+
+
+/* ========================================
+   MODAL DE EMPLEADOS
+======================================== */
+
+.modal-empleado {
+    width: min(650px, calc(100% - 32px));
+    max-width: 650px;
+    padding: 28px;
+    border-radius: 14px;
+    background: var(--color-panel, #ffffff);
+    color: var(--color-texto, #222);
+    box-sizing: border-box;
+}
+
+/* Encabezado */
+
+.modal-empleado .encabezado-modal {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--color-borde, #e5e7eb);
+}
+
+.modal-empleado .encabezado-modal span {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    color: var(--color-texto-secundario, #777);
+}
+
+.modal-empleado .encabezado-modal h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.modal-empleado .encabezado-modal p {
+    margin: 7px 0 0;
+    font-size: 13px;
+    color: var(--color-texto-secundario, #777);
+}
+
+#cerrar-modal-empleado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border: none;
+    border-radius: 8px;
+    background: var(--color-fondo-secundario, #f3f4f6);
+    color: var(--color-texto, #333);
+    cursor: pointer;
+}
+
+#cerrar-modal-empleado:hover {
+    background: var(--color-borde, #ddd);
+}
+
+/* Formulario */
+
+.modal-empleado .campos-empleado {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 16px;
+    margin-top: 24px;
+}
+
+.modal-empleado .campo-empleado {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.modal-empleado .campo-empleado label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-texto, #333);
+}
+
+.modal-empleado .campo-empleado input {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-borde, #ddd);
+    border-radius: 7px;
+    background: var(--color-panel, #fff);
+    color: var(--color-texto, #222);
+    font-size: 13px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.modal-empleado .campo-empleado input:focus {
+    outline: none;
+    border-color: var(--azul-principal, #2563eb);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.modal-empleado .campo-empleado input:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+.modal-empleado .campo-empleado input:read-only {
+    background: var(--color-fondo-secundario, #f3f4f6);
+    cursor: not-allowed;
+}
+
+.modal-empleado .campo-empleado small {
+    font-size: 11px;
+    color: var(--color-texto-secundario, #777);
+}
+
+/* Acciones */
+
+.modal-empleado .acciones-modal-empleado {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding-top: 22px;
+    margin-top: 24px;
+    border-top: 1px solid var(--color-borde, #e5e7eb);
+}
+
+.modal-empleado .acciones-modal-empleado button {
+    min-height: 40px;
+    padding: 0 18px;
+    border: 1px solid var(--color-borde, #ddd);
+    border-radius: 7px;
+    background: var(--color-panel, #fff);
+    color: var(--color-texto, #333);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.modal-empleado .acciones-modal-empleado #guardar-empleado {
+    border-color: var(--azul-principal, #2563eb);
+    background: var(--azul-principal, #2563eb);
+    color: #fff;
+}
+
+.modal-empleado .acciones-modal-empleado button:hover {
+    filter: brightness(0.96);
+}
+
+/* Responsividad */
+
+@media (max-width: 600px) {
+
+    .modal-empleado {
+        padding: 20px;
+    }
+
+    .modal-empleado .campos-empleado {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-empleado .campo-completo {
+        grid-column: auto;
+    }
+
+    .modal-empleado .acciones-modal-empleado {
+        flex-wrap: wrap;
+    }
+
+}
