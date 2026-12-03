@@ -260,3 +260,125 @@ Los registros rechazados se almacenan en:
 ### Conclusión
 
 El script permite realizar una carga masiva, validar la información de origen, registrar los errores y evitar duplicados. Las pruebas confirmaron la inserción de los 1,127 registros y la repetibilidad del proceso sin generar duplicados.
+
+## 1.5. Importación masiva de vehículos
+
+### Descripción
+
+Se realizó una importación masiva de vehículos a la base de datos `ProyectoBDD`, utilizando un archivo CSV con 1,127 registros y scripts SQL ejecutados dentro del contenedor Docker de PostgreSQL.
+
+El procedimiento se dividió en dos etapas:
+
+1. Preparación de la estructura de la tabla `vehiculo` mediante una migración SQL.
+2. Importación de los registros del archivo CSV mediante un segundo script SQL.
+
+### Archivos utilizados
+
+| Archivo                                          | Descripción                                                                      |
+| ------------------------------------------------ | -------------------------------------------------------------------------------- |
+| `datos/vehiculos_para_importar.csv`              | Archivo CSV con los 1,127 vehículos que se importarán.                           |
+| `sql/migraciones/002_agregar_datos_vehiculo.sql` | Migración para agregar los campos adicionales requeridos en la tabla `vehiculo`. |
+| `sql/importar_vehiculos.sql`                     | Script encargado de importar y registrar los vehículos en la base de datos.      |
+
+### Requisitos
+
+- Docker en ejecución.
+- Contenedor PostgreSQL `pg-proyectoBDD` activo.
+- Base de datos `ProyectoBDD`.
+- Archivos CSV y SQL disponibles en el proyecto.
+
+### Procedimiento de ejecución
+
+**1. Acceder al directorio del proyecto**
+
+Desde PowerShell, ubicarse en el directorio `proyecto-propio`:
+
+```powershell
+cd proyecto-propio
+```
+
+**2. Copiar y ejecutar la migración**
+
+Primero, se copia el archivo de migración al contenedor Docker:
+
+```powershell
+docker cp .\sql\migraciones\002_agregar_datos_vehiculo.sql pg-proyectoBDD:/tmp/migracion.sql
+```
+
+Posteriormente, se ejecuta sobre la base de datos `ProyectoBDD`:
+
+```powershell
+docker exec -it pg-proyectoBDD psql -U postgres -d ProyectoBDD -v ON_ERROR_STOP=1 -f /tmp/migracion.sql
+```
+
+Durante la ejecución PostgreSQL mostró los siguientes mensajes:
+
+```text
+NOTICE: column "tipo" of relation "vehiculo" already exists, skipping
+NOTICE: column "version" of relation "vehiculo" already exists, skipping
+NOTICE: column "placas" of relation "vehiculo" already exists, skipping
+ALTER TABLE
+DO
+```
+
+Los mensajes `NOTICE` indican que esas columnas ya existían, por lo que PostgreSQL omitió volver a agregarlas. La migración continuó correctamente.
+
+**3. Copiar el archivo CSV al contenedor**
+
+Se transfiere el archivo de vehículos al directorio temporal del contenedor:
+
+```powershell
+docker cp .\datos\vehiculos_para_importar.csv pg-proyectoBDD:/tmp/vehiculos_para_importar.csv
+```
+
+**4. Copiar el script de importación**
+
+Se transfiere el script SQL encargado de realizar la carga:
+
+```powershell
+docker cp .\sql\importar_vehiculos.sql pg-proyectoBDD:/tmp/importar_vehiculos.sql
+```
+
+**5. Ejecutar la importación**
+
+Se ejecuta el script dentro de PostgreSQL:
+
+```powershell
+docker exec -it pg-proyectoBDD psql -U postgres -d ProyectoBDD -v ON_ERROR_STOP=1 -f /tmp/importar_vehiculos.sql
+```
+
+Durante la ejecución se obtuvieron los siguientes resultados:
+
+```text
+BEGIN
+CREATE TABLE
+COPY 1127
+DO
+
+ vehiculos_insertados
+----------------------
+                 1127
+(1 row)
+
+COMMIT
+
+ total_vehiculos | disponibles
+-----------------+-------------
+            1140 |        1139
+```
+
+### Verificación de resultados
+
+La salida de PostgreSQL permitió comprobar lo siguiente:
+
+- `COPY 1127`: se copiaron 1,127 registros desde el archivo CSV.
+- `vehiculos_insertados = 1127`: el script reportó 1,127 vehículos insertados.
+- `COMMIT`: la transacción terminó correctamente y confirmó los cambios.
+- `total_vehiculos = 1140`: la tabla `vehiculo` contiene 1,140 registros al finalizar la operación.
+- `disponibles = 1139`: se registraron 1,139 vehículos con estado disponible.
+
+### Resultado final
+
+La importación masiva se realizó correctamente. Se incorporaron 1,127 vehículos mediante el archivo CSV y se verificó que la tabla `vehiculo` contenía 1,140 registros al finalizar el procedimiento.
+
+La operación se ejecutó dentro de una transacción SQL, confirmada mediante `COMMIT`.
