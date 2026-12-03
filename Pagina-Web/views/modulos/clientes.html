@@ -1,0 +1,187 @@
+<div class="contenido-modulo" id="modulo-clientes" hidden>
+    <section class="modulo-clientes">
+        <!-- ENCABEZADO -->
+        <header class="encabezado-modulo">
+            <div>
+                <span class="etiqueta-modulo">GESTIÓN COMERCIAL</span>
+                <h1>Clientes</h1>
+                <p>Administra la información y los datos de contacto de tus clientes.</p>
+            </div>
+            <button class="btn-primario" id="btn-nuevo-cliente" type="button"><i class="bi bi-plus-lg"></i>Registrar cliente</button>
+        </header>
+        <!-- INDICADORES -->
+        <section class="indicadores-clientes">
+            <article class="indicador-cliente">
+                <div class="indicador-cliente-icono icono-total">
+                    <i class="bi bi-people-fill"></i>
+                </div>
+                <div>
+                    <span>Total de clientes</span>
+                    <strong id="total-clientes">0</strong>
+                </div>
+            </article>
+            <article class="indicador-cliente">
+                <div class="indicador-cliente-icono icono-fisico">
+                    <i class="bi bi-person-fill"></i>
+                </div>
+                <div>
+                    <span>Personas físicas</span>
+                    <strong id="clientes-fisicos">0</strong>
+                </div>
+            </article>
+            <article class="indicador-cliente">
+                <div class="indicador-cliente-icono icono-moral">
+                    <i class="bi bi-building"></i>
+                </div>
+                <div>
+                    <span>Personas morales</span>
+                    <strong id="clientes-morales">0</strong>
+                </div>
+            </article>
+            <article class="indicador-cliente">
+                <div class="indicador-cliente-icono icono-activo">
+                    <i class="bi bi-person-check-fill"></i>
+                </div>
+                <div>
+                    <span>Clientes activos</span>
+                    <strong id="clientes-activos">0</strong>
+                </div>
+            </article>
+        </section>
+        <!-- INVENTARIO -->
+        <section class="panel panel-inventario">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Directorio de clientes</h2>
+                    <p>Consulta y administra los clientes registrados.</p>
+                </div>
+                <span class="contador-registros" id="contador-clientes">0 clientes</span>
+            </div>
+            <!-- BÚSQUEDA Y FILTROS -->
+            <div class="herramientas-inventario">
+                <div class="busqueda-clientes">
+                    <i class="bi bi-search"></i>
+                    <input type="search" id="buscar-cliente" placeholder="Buscar por nombre, RFC, correo o teléfono..." autocomplete="off">
+                </div>
+                <div class="filtros-clientes">
+                    <select id="filtro-tipo-cliente">
+                        <option value="">Todos los tipos</option>
+                        <option value="Fisica">Persona física</option>
+                        <option value="Moral">Persona moral</option>
+                    </select>
+                    <select id="filtro-estado-cliente">
+                        <option value="">Todos los estados</option>
+                        <option value="Activo">Activo</option>
+                        <option value="Inactivo">Inactivo</option>
+                    </select>
+                </div>
+            </div>
+            <!-- TABLA -->
+            <div class="contenedor-tabla-clientes">
+                <table class="tabla-clientes">
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Tipo</th>
+                            <th>RFC</th>
+                            <th>Teléfono</th>
+                            <th>Correo electrónico</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla-clientes"></tbody>
+                </table>
+                <div class="sin-resultados" id="sin-resultados-clientes" hidden>
+                    <i class="bi bi-search"></i>
+                    <strong>No se encontraron clientes</strong>
+                    <span>Prueba modificando los términos de búsqueda o los filtros.</span>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- MODAL DE CLIENTES -->
+    <div class="modal-overlay" id="modal-cliente" hidden>
+        <div class="modal-cliente">
+            <div class="modal-cliente-encabezado">
+                <div>
+                    <span class="modal-subtitulo" id="modal-cliente-subtitulo">INFORMACIÓN DEL CLIENTE</span>
+                    <h2 id="modal-cliente-titulo">Cliente</h2>
+                    <p id="modal-cliente-descripcion"></p>
+                </div>
+                <button type="button" class="btn-cerrar-modal" id="cerrar-modal-cliente" aria-label="Cerrar ventana"><i class="bi bi-x-lg"></i></button>
+            </div>
+            <form id="formulario-cliente">
+                <div class="modal-cliente-contenido">
+                    <div class="detalle-cliente">
+                        <label for="cliente-tipo">Tipo de cliente</label>
+                        <select id="cliente-tipo">
+                            <option value="Fisica">Persona física</option>
+                            <option value="Moral">Persona moral</option>
+                        </select>
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-nombre">Nombre(s)</label>
+                        <input type="text" id="cliente-nombre" maxlength="150" placeholder="Nombre(s)" required>
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-apellido-paterno">Apellido paterno</label>
+                        <input type="text" id="cliente-apellido-paterno" maxlength="100" placeholder="Apellido paterno" required>
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-apellido-materno">Apellido materno</label>
+                        <input type="text" id="cliente-apellido-materno" maxlength="100" placeholder="Apellido materno">
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-rfc">RFC</label>
+                        <input type="text" id="cliente-rfc" maxlength="13" placeholder="Ingresa el RFC" autocomplete="off">
+                    </div>
+                    <div class="detalle-cliente">
+                        <div class="detalle-cliente detalle-completo">
+                            <label>Teléfonos de contacto</label>
+                            <div id="telefonos-container" class="telefonos-container"></div>
+                            <button type="button" id="agregar-telefono" class="btn-agregar-telefono"><i class="bi bi-plus-circle"></i>Agregar teléfono</button>
+                        </div>
+                    </div>
+                    <div class="detalle-cliente detalle-completo">
+                        <label for="cliente-correo">Correo electrónico</label>
+                        <input type="email" id="cliente-correo" maxlength="120" placeholder="correo@ejemplo.com" required>
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-calle">Calle</label>
+                        <input type="text" id="cliente-calle" maxlength="150" placeholder="Nombre de la calle" required>
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-numero">Número</label>
+                        <input type="text" id="cliente-numero" maxlength="20" placeholder="Número exterior o interior" required>
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-colonia">Colonia</label>
+                        <input type="text" id="cliente-colonia" maxlength="100" required>
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-municipio">Municipio o alcaldía</label>
+                        <input type="text" id="cliente-municipio" maxlength="100">
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-codigo-postal">Código postal</label>
+                        <input type="text" id="cliente-codigo-postal" minlength="5" maxlength="5" inputmode="numeric" placeholder="00000" required>
+                    </div>
+                    <div class="detalle-cliente">
+                        <label for="cliente-estado">Estado</label>
+                        <select id="cliente-estado">
+                            <option value="Activo">Activo</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-cliente-pie">
+                    <button type="button" class="btn-cerrar-modal-secundario" id="cerrar-modal-cliente-secundario">Cerrar</button>
+                    <button type="button" class="btn-cancelar-edicion" id="cancelar-cliente" hidden>Cancelar</button>
+                    <button type="submit"class="btn-guardar-vehiculo" id="guardar-cliente" hidden><i class="bi bi-check-lg"></i>Guardar cliente</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

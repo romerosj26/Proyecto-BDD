@@ -1,0 +1,161 @@
+<div class="contenido-modulo" id="modulo-inspecciones" hidden>
+    <section class="modulo-inspecciones">
+        <header class="encabezado-modulo">
+            <div>
+                <span class="etiqueta-modulo">CONTROL VEHICULAR</span>
+                <h1>Inspecciones</h1>
+                <p>Consulta y da seguimiento a las inspecciones de entrega y devolución de vehículos.</p>
+            </div>
+        </header>
+
+        <!-- INDICADORES -->
+        <section class="indicadores-inspecciones">
+            <article class="indicador-inspeccion">
+                <div class="indicador-inspeccion-icono total">
+                    <i class="bi bi-clipboard-check"></i>
+                </div>
+                <div>
+                    <span>Total de inspecciones</span>
+                    <strong id="total-inspecciones">0</strong>
+                </div>
+            </article>
+            <article class="indicador-inspeccion">
+                <div class="indicador-inspeccion-icono entrega">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                </div>
+                <div>
+                    <span>Entregas registradas</span>
+                    <strong id="total-entregas">0</strong>
+                </div>
+            </article>
+            <article class="indicador-inspeccion">
+                <div class="indicador-inspeccion-icono devolucion">
+                    <i class="bi bi-box-arrow-in-left"></i>
+                </div>
+                <div>
+                    <span>Devoluciones registradas</span>
+                    <strong id="total-devoluciones">0</strong>
+                </div>
+            </article>
+            <article class="indicador-inspeccion">
+                <div class="indicador-inspeccion-icono pendientes">
+                    <i class="bi bi-clock-history"></i>
+                </div>
+                <div>
+                    <span>Inspecciones pendientes</span>
+                    <strong id="total-pendientes-inspeccion">0</strong>
+                </div>
+            </article>
+        </section>
+
+        <!-- HISTORIAL -->
+        <section class="panel panel-inspecciones">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Historial de inspecciones</h2>
+                    <p>Registro de las condiciones de los vehículos durante las rentas.</p>
+                </div>
+                <span class="contador-inspecciones" id="contador-inspecciones">0 registros</span>
+            </div>
+
+            <!-- BÚSQUEDA Y FILTROS -->
+            <div class="herramientas-inspecciones">
+                <div class="busqueda-inspecciones">
+                    <i class="bi bi-search"></i>
+                    <input type="search" id="buscar-inspeccion" placeholder="Buscar por folio, cliente o vehículo..." autocomplete="off">
+                </div>
+                <div class="filtros-inspecciones">
+                    <select id="filtro-tipo-inspeccion">
+                        <option value="">Todos los tipos</option>
+                        <option value="Entrega">Entrega</option>
+                        <option value="Devolución">Devolución</option>
+                    </select>
+                    <select id="filtro-estado-inspeccion">
+                        <option value="">Todos los estados de renta</option>
+                        <option value="Reservada">Reservada</option>
+                        <option value="Activa">Activa</option>
+                        <option value="Finalizada">Finalizada</option>
+                        <option value="Cancelada">Cancelada</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- TABLA -->
+            <div class="contenedor-tabla-inspecciones">
+                <table class="tabla-inspecciones">
+                    <thead>
+                        <tr>
+                            <th>Inspección</th>
+                            <th>Renta</th>
+                            <th>Vehículo</th>
+                            <th>Cliente</th>
+                            <th>Tipo</th>
+                            <th>Fecha</th>
+                            <th>Kilometraje</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla-inspecciones">
+                    </tbody>
+                </table>
+                <div class="sin-resultados-inspecciones" id="sin-resultados-inspecciones" hidden>
+                    <i class="bi bi-clipboard-x"></i>
+                    <strong>No se encontraron inspecciones</strong>
+                    <span>Prueba modificando los términos de búsqueda o los filtros.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSPECCIONES PENDIENTES -->
+        <section class="panel panel-pendientes-inspeccion">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Seguimiento de inspecciones</h2>
+                    <p>Rentas que requieren completar su siguiente inspección.</p>
+                </div>
+            </div>
+            <div class="contenedor-tabla-inspecciones">
+                <table class="tabla-inspecciones">
+                    <thead>
+                        <tr>
+                            <th>Renta</th>
+                            <th>Vehículo</th>
+                            <th>Cliente</th>
+                            <th>Estado de renta</th>
+                            <th>Inspección pendiente</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-pendientes-inspeccion">
+                    </tbody>
+                </table>
+                <div class="sin-resultados-inspecciones" id="sin-pendientes-inspeccion" hidden>
+                    <i class="bi bi-check2-circle"></i>
+                    <strong>No hay inspecciones pendientes</strong>
+                    <span>Las rentas actuales no requieren una inspección adicional.</span>
+                </div>
+            </div>
+        </section>
+    </section>
+</div>
+
+<!-- MODAL DETALLE DE INSPECCIÓN -->
+<div class="modal-overlay" id="modal-detalle-inspeccion" hidden>
+    <div class="modal-detalle-inspeccion">
+        <div class="encabezado-detalle-inspeccion">
+            <div>
+                <span class="etiqueta-modulo">REGISTRO DE INSPECCIÓN</span>
+                <h2 id="titulo-detalle-inspeccion">Inspección</h2>
+                <p id="subtitulo-detalle-inspeccion"></p>
+            </div>
+            <button type="button" class="btn-cerrar-detalle-inspeccion" id="cerrar-detalle-inspeccion" aria-label="Cerrar"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <div class="contenido-detalle-inspeccion" id="contenido-detalle-inspeccion">
+        </div>
+        <div class="pie-detalle-inspeccion">
+            <button type="button" class="btn-cerrar-inspeccion" id="cerrar-detalle-inspeccion-secundario">
+                Cerrar
+            </button>
+        </div>
+    </div>
+</div>

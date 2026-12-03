@@ -1,0 +1,391 @@
+:root {
+    --azul-principal: #172033;
+    --azul-secundario: #26354c;
+    --dorado: #c5a15a;
+    --blanco: #ffffff;
+    --gris-fondo: #f7f8fa;
+    --gris-texto: #64748b;
+    --gris-borde: #dce1e8;
+    --rojo-error: #dc3545;
+    --radio: 14px;
+}
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image:
+        linear-gradient(
+            rgba(10, 17, 29, 0.72),
+            rgba(10, 17, 29, 0.82)
+        ),
+        url("../assets/Images/Mercedes-BenzG63.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    /* overflow: hidden; */
+}
+
+.contenedor-principal {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+.tarjeta-login {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 580px;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    background-color: var(--blanco);
+    border-radius: var(--radio);
+    overflow: hidden;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+/* PANEL IMAGEN (IZQUIERDO)*/
+.panel-imagen {
+    position: relative;
+    background-image:
+        linear-gradient(
+            rgba(16, 25, 41, 0.30),
+            rgba(16, 25, 41, 0.88)
+        ),
+        url("../assets/Images/Mercedes-BenzG63.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--blanco);
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contenido-imagen {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icono-marca {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--dorado);
+    color: var(--dorado);
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.nombre-marca {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.mensaje-institucional {
+    padding: 15px;
+    margin-bottom: auto;
+}
+
+.mensaje-institucional h1 {
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    max-width: 420px;
+}
+
+.mensaje-institucional h1 span {
+    color: var(--dorado);
+}
+
+.etiqueta {
+    color: var(--dorado);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    color: #d1d5db;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 360px;
+}
+
+.texto-inferior {
+    color: #cbd5e1;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* PANEL DERECHO (LOGIN)*/
+.panel-formulario {
+    background-color: var(--blanco);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px 60px;
+}
+
+.contenido-formulario {
+    width: 100%;
+    max-width: 360px;
+}
+
+.encabezado-formulario {
+    margin-bottom: 38px;
+}
+
+.subtitulo {
+    color: var(--dorado);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+
+}
+
+.encabezado-formulario h2 {
+    color: var(--azul-principal);
+    font-size: 31px;
+    margin-bottom: 12px;
+}
+
+.encabezado-formulario p:last-child {
+    color: var(--gris-texto);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.grupo-campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-campo label {
+    color: var(--azul-principal);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.grupo-campo input {
+    width: 100%;
+    height: 49px;
+    padding: 0 15px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    color: var(--azul-principal);
+    background-color: var(--gris-fondo);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.grupo-campo input:focus {
+    border-color: var(--dorado);
+    box-shadow: 0 0 0 3px rgba(197, 161, 90, 0.12);
+}
+
+.grupo-campo input::placeholder {
+    color: #a0a8b5;
+}
+
+.grupo-campo a{
+    color: (var(--gris-texto));
+    text-decoration: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.campo-flotante {
+    position: relative;
+    width: 100%;
+}
+
+.campo-flotante input {
+    width: 100%;
+    height: 55px;
+    padding: 20px 15px 8px;
+    border: 1px solid #D5D9E0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.campo-flotante label {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8A94A3;
+    font-size: 14px;
+    pointer-events: none;
+    transition: all 0.2s ease;
+}
+
+.campo-flotante input:focus + label,
+.campo-flotante input:not(:placeholder-shown) + label {
+    top: 9px;
+    transform: none;
+    font-size: 11px;
+    color: #C5A15A;
+}
+
+.campo-flotante input:focus {
+    border-color: #C5A15A;
+}
+
+.campo-error input {
+    border-color: #DC2626;
+}
+
+.campo-error input:focus {
+    border-color: #DC2626;
+}
+
+.contenedor-contrasena {
+    position: relative;
+}
+
+.contenedor-contrasena input {
+    padding-right: 85px;
+}
+
+.contenedor-contrasena button {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    color: var(--gris-texto);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.contenedor-contrasena button:hover {
+    color: var(--dorado);
+}
+
+.mensaje-error {
+    display: block;
+    color: var(--rojo-error);
+    font-size: 11px;
+    margin-top: 5px;
+    min-height: 13px;
+}
+
+.btn-login {
+    width: 100%;
+    height: 50px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 7px;
+    background-color: var(--azul-principal);
+    color: var(--blanco);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-login:hover {
+    background-color: var(--azul-secundario);
+    transform: translateY(-2px);
+}
+
+.btn-login:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.mensaje-general {
+    margin-top: 12px;
+    font-size: 12px;
+    text-align: center;
+    color: var(--rojo-error);
+    min-height: 16px;
+}
+
+.pie-formulario {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0f4;
+    text-align: center;
+    color: var(--gris-texto);
+    font-size: 11px;
+}
+
+.pie-pagina {
+    margin-top: 25px;
+    color: #cbd5e1;
+    font-size: 11px;
+    text-align: center;
+}
+
+/*  DISEÑO RESPONSIVO */
+
+@media (max-width: 850px) {
+    .tarjeta-login {
+        max-width: 600px;
+        grid-template-columns: 1fr;
+    }
+
+    .panel-imagen {
+        min-height: 300px;
+        padding: 30px;
+    }
+
+    .panel-formulario {
+        padding: 45px 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenedor-principal {
+        padding: 15px;
+    }
+
+    .panel-imagen {
+        min-height: 260px;
+        padding: 25px;
+    }
+
+    .panel-formulario {
+        padding: 35px 25px;
+    }
+
+    .encabezado-formulario h2 {
+        font-size: 26px;
+    }
+
+    .pie-pagina {
+        font-size: 9px;
+    }
+}

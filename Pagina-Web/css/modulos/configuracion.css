@@ -1,0 +1,324 @@
+/* =========================================
+   MÓDULO DE CONFIGURACIÓN
+========================================= */
+
+.configuracion-modulo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.configuracion-modulo .encabezado-modulo {
+    margin-bottom: 4px;
+}
+
+.configuracion-modulo .subtitulo-modulo {
+    display: block;
+    color: var(--dorado);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+.configuracion-modulo .encabezado-modulo h1 {
+    color: var(--texto-principal);
+    font-size: 27px;
+    margin: 0 0 7px;
+}
+
+.configuracion-modulo .encabezado-modulo p {
+    color: var(--texto-secundario);
+    margin: 0;
+    font-size: 14px;
+}
+
+/* TARJETAS */
+
+.tarjeta-configuracion {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra-tarjeta);
+    padding: 25px;
+}
+
+.encabezado-configuracion {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 25px;
+}
+
+.icono-configuracion {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: var(--azul-fondo);
+    color: var(--azul-informativo);
+    font-size: 20px;
+}
+
+.encabezado-configuracion h2 {
+    color: var(--texto-principal);
+    font-size: 17px;
+    margin: 0 0 5px;
+}
+
+.encabezado-configuracion p {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* FORMULARIOS */
+
+.rejilla-configuracion {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.campo-configuracion {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.campo-configuracion.campo-completo {
+    grid-column: 1 / -1;
+}
+
+.campo-configuracion label {
+    color: var(--texto-principal);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.campo-configuracion input,
+.campo-configuracion select {
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 12px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 9px;
+    outline: none;
+    background: var(--blanco);
+    color: var(--texto-principal);
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.campo-configuracion input:focus,
+.campo-configuracion select:focus {
+    border-color: var(--dorado);
+    box-shadow: 0 0 0 3px rgba(197, 161, 90, .13);
+}
+
+.campo-configuracion input::placeholder {
+    color: var(--texto-secundario);
+    opacity: .8;
+}
+
+.campo-configuracion small {
+    color: var(--texto-secundario);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.campo-con-sufijo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.campo-con-sufijo input {
+    max-width: 180px;
+}
+
+.campo-con-sufijo span {
+    color: var(--texto-secundario);
+    font-size: 13px;
+}
+
+/* APARIENCIA */
+
+.opciones-tema {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.opcion-tema {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: border-color .2s, background .2s;
+}
+
+.opcion-tema:has(input:checked) {
+    border-color: var(--dorado);
+    background: var(--azul-fondo);
+}
+
+.opcion-tema input {
+    accent-color: var(--dorado);
+    width: 16px;
+    height: 16px;
+}
+
+.vista-tema {
+    width: 65px;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 7px;
+    border-radius: 6px;
+    border: 1px solid var(--gris-borde);
+}
+
+.vista-tema span {
+    display: block;
+    height: 6px;
+    border-radius: 3px;
+}
+
+.tema-claro {
+    background: #f7f8fa;
+}
+
+.tema-claro span:first-child {
+    background: #172033;
+    width: 100%;
+}
+
+.tema-claro span:nth-child(2) {
+    background: #c5a15a;
+    width: 65%;
+}
+
+.tema-claro span:nth-child(3) {
+    background: #dce1e8;
+    width: 85%;
+}
+
+.tema-oscuro {
+    background: #151c2b;
+}
+
+.tema-oscuro span:first-child {
+    background: #c5a15a;
+    width: 100%;
+}
+
+.tema-oscuro span:nth-child(2) {
+    background: #46536b;
+    width: 65%;
+}
+
+.tema-oscuro span:nth-child(3) {
+    background: #303b50;
+    width: 85%;
+}
+
+.texto-tema {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.texto-tema strong {
+    color: var(--texto-principal);
+    font-size: 13px;
+}
+
+.texto-tema small {
+    color: var(--texto-secundario);
+    font-size: 11px;
+}
+
+/* ACCIONES */
+
+.acciones-configuracion {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+
+.acciones-configuracion button {
+    min-height: 43px;
+    padding: 0 18px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform .2s, opacity .2s;
+}
+
+.acciones-configuracion button:hover {
+    transform: translateY(-1px);
+}
+
+.btn-restablecer-configuracion {
+    border: 1px solid var(--gris-borde);
+    background: var(--blanco);
+    color: var(--texto-principal);
+}
+
+.btn-guardar-configuracion {
+    border: 1px solid var(--azul-principal);
+    background: var(--azul-principal);
+    color: var(--blanco);
+}
+
+.mensaje-configuracion {
+    min-height: 18px;
+    margin: -12px 0 0;
+    text-align: right;
+    font-size: 12px;
+    color: var(--verde-exito);
+}
+
+.mensaje-configuracion.error {
+    color: var(--rojo-critico);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .tarjeta-configuracion {
+        padding: 18px;
+    }
+
+    .rejilla-configuracion,
+    .opciones-tema {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-configuracion.campo-completo {
+        grid-column: auto;
+    }
+
+    .acciones-configuracion {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .acciones-configuracion button {
+        width: 100%;
+    }
+}

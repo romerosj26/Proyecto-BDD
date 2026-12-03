@@ -1,0 +1,187 @@
+<div class="contenido-modulo" id="modulo-vehiculos" hidden>
+    <section class="modulo-vehiculos">
+        <header class="encabezado-modulo">
+            <div>
+                <span class="etiqueta-modulo">INVENTARIO</span>
+                <h1>Vehículos</h1>
+                <p>Administra, consulta y controla los vehículos de la concesionaria.</p>
+            </div>
+            <button class="btn-primario" id="btn-nuevo-vehiculo" type="button"><i class="bi bi-plus-lg"></i>Registrar vehículo</button>
+        </header>
+        <section class="indicadores-vehiculos">
+            <article class="indicador-vehiculo">
+                <div class="indicador-vehiculo-icono icono-total">
+                    <i class="bi bi-car-front-fill"></i>
+                </div>
+                <div>
+                    <span>Total de vehículos</span>
+                    <strong id="total-vehiculos"></strong>
+                </div>
+            </article>
+            <article class="indicador-vehiculo">
+                <div class="indicador-vehiculo-icono icono-disponible">
+                    <i class="bi bi-check-circle-fill"></i>
+                </div>
+                <div>
+                    <span>Disponibles</span>
+                    <strong id="vehiculos-disponibles"></strong>
+                </div>
+            </article>
+            <article class="indicador-vehiculo">
+                <div class="indicador-vehiculo-icono icono-vendido">
+                    <i class="bi bi-currency-dollar"></i>
+                </div>
+                <div>
+                    <span>Vendidos</span>
+                    <strong id="vehiculos-vendidos"></strong>
+                </div>
+            </article>
+            <article class="indicador-vehiculo">
+                <div class="indicador-vehiculo-icono icono-mantenimiento">
+                    <i class="bi bi-tools"></i>
+                </div>
+                <div>
+                    <span>En mantenimiento</span>
+                    <strong id="vehiculos-mantenimiento"></strong>
+                </div>
+            </article>
+        </section>
+        <section class="panel panel-inventario">
+            <div class="panel-encabezado">
+                <div>
+                    <h2>Inventario de vehículos</h2>
+                    <p>Consulta y administra los vehículos registrados.</p>
+                </div>
+                <span class="contador-registros" id="contador-registros">6 vehículos</span>
+            </div>
+            <div class="herramientas-inventario">
+                <div class="busqueda-vehiculos">
+                    <i class="bi bi-search"></i>
+                    <input type="search" id="buscar-vehiculo" placeholder="Buscar por marca, modelo, VIN o placa..." autocomplete="off">
+                </div>
+                <div class="filtros-vehiculos">
+                    <select id="filtro-tipo-vehiculo">
+                        <option value="">Todos los tipos</option>
+                        <option value="Sedán">Sedán</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Pickup">Pickup</option>
+                        <option value="Deportivo">Deportivo</option>
+                    </select>
+                    <select id="filtro-estado-vehiculo">
+                        <option value="">Todos los estados</option>
+                        <option value="Disponible">Disponible</option>
+                        <option value="Rentado">Rentado</option>
+                        <option value="Vendido">Vendido</option>
+                        <option value="Mantenimiento">Mantenimiento</option>
+                    </select>
+                </div>
+            </div>
+            <div class="contenedor-tabla-vehiculos">
+                <table class="tabla-vehiculos">
+                    <thead>
+                        <tr>
+                            <th>Vehículo</th>
+                            <th>Tipo</th>
+                            <th>Año</th>
+                            <th>Placas</th>
+                            <th>VIN</th>
+                            <th>Precio</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla-vehiculos"></tbody>
+                </table>
+                <div class="sin-resultados" id="sin-resultados" hidden>
+                    <i class="bi bi-search"></i>
+                    <strong>No se encontraron vehículos</strong>
+                    <span>Prueba modificando los términos de búsqueda o los filtros.</span>
+                </div>
+            </div>
+        </section>
+    </section>
+</div>
+
+<!-- Modal: Consultar / Editar vehículo -->
+<div class="modal-overlay" id="modal-consultar-vehiculo" hidden>
+    <div class="modal-vehiculo">
+        <div class="modal-vehiculo-encabezado">
+            <div>
+                <span class="modal-subtitulo" id="modal-subtitulo">INFORMACIÓN DEL VEHÍCULO</span>
+                <h2 id="modal-nombre-vehiculo">Vehículo</h2>
+                <p id="modal-version-vehiculo"></p>
+            </div>
+            <button type="button" class="btn-cerrar-modal" id="cerrar-modal-vehiculo" aria-label="Cerrar ventana"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <form id="formulario-vehiculo">
+            <div class="modal-vehiculo-contenido">
+                <div class="detalle-vehiculo">
+                    <label for="detalle-marca">Marca</label>
+                    <input type="text" id="detalle-marca" maxlength="40" required>
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-modelo">Modelo</label>
+                    <input type="text" id="detalle-modelo" maxlength="40" required>
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-version">Versión</label>
+                    <input type="text" id="detalle-version">
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-tipo">Tipo de vehículo</label>
+                    <select id="detalle-tipo">
+                        <option value="Sedán">Sedán</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Pickup">Pickup</option>
+                        <option value="Hatchback">Hatchback</option>
+                        <option value="Coupé">Coupé</option>
+                        <option value="Deportivo">Deportivo</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-anio">Año</label>
+                    <input type="number" id="detalle-anio" min="1900" max="2100" required>
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-color">Color</label>
+                    <input type="text" id="detalle-color" required>
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-placas">Placas</label>
+                    <input type="text" id="detalle-placas" maxlength="10">
+                </div>
+                <div class="detalle-vehiculo detalle-completo">
+                    <label for="detalle-vin">Número de identificación vehicular (VIN)</label>
+                    <input type="text" id="detalle-vin" minlength="17" maxlength="17" required>
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-precio">Precio</label>
+                    <input type="number" id="detalle-precio" min="0" step="0.01" required>
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-condicion">Condición</label>
+                    <select id="detalle-condicion" required>
+                        <option value="">Selecciona una condición</option>
+                        <option value="Nuevo">Nuevo</option>
+                        <option value="Usado">Usado</option>
+                    </select>
+                </div>
+                <div class="detalle-vehiculo">
+                    <label for="detalle-estado">Estado</label>
+                    <select id="detalle-estado" required>
+                        <option value="Disponible">Disponible</option>
+                        <option value="Rentado">Rentado</option>
+                        <option value="Vendido">Vendido</option>
+                        <option value="Mantenimiento">Mantenimiento</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-vehiculo-pie">
+                <button type="button" class="btn-cerrar-modal-secundario" id="cerrar-modal-secundario">Cerrar</button>
+                <button type="button" class="btn-cancelar-edicion" id="cancelar-edicion" hidden>Cancelar</button>
+                <button type="submit" class="btn-guardar-vehiculo" id="guardar-vehiculo" hidden><i class="bi bi-check-lg"></i>Guardar cambios</button>
+            </div>
+        </form>
+    </div>
+</div>
