@@ -28,6 +28,9 @@ Requirements: Docker Engine with Docker Compose v2. Nothing else needs to be ins
 
 Claude (Anthropic) helped draft`, the migrations, the import scripts, the SQL queries, the RelaX export script, the test data generator. The team reviewed the material, ran it, and is responsible for it. The earlier practices were assisted by Gemini (Google), as declared in section 5 below.
 
+## Clean-clone test
+
+Tested on 2026-12-02 from a fresh clone of branch `Practica6-8` at commit `b2ff006` with `docker compose up --abort-on-container-exit --exit-code-from runner`. All 16 queries returned `equivalencia | 0`, `relax/grupo.txt` was regenerated (187 rows in 10 relations) and the run ended with exit code 0.
 ---
 
 
