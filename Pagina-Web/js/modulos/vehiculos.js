@@ -28,7 +28,7 @@ function inicializarModuloVehiculos() {
 
         filas.forEach(fila => {
             const textoFila = fila.textContent.toLowerCase();
-            const tipoVehiculo = fila.cells[1].textContent.trim();
+            const tipoVehiculo = fila.dataset.tipo || "";
             const estadoVehiculo = fila.cells[6].textContent.trim();
 
             const coincideBusqueda = textoFila.includes(busqueda);
@@ -114,10 +114,10 @@ async function inicializarConsultaVehiculo() {
             return {
                 id: Number(fila.dataset.id),
                 nombre: informacion?.querySelector("strong")?.textContent.trim() || "",
-                version: informacion?.querySelector("span")?.textContent.trim() || "",
-                tipo: fila.cells[1].textContent.trim(),
+                version: fila.dataset.version || "",
+                tipo: fila.dataset.tipo || "",
                 anio: Number(fila.cells[2].textContent.trim()),
-                placas: fila.cells[3].textContent.trim(),
+                placas: fila.dataset.placas || "",
                 vin: fila.dataset.vin || fila.cells[4].textContent.trim(),
                 precio: Number(fila.cells[5].textContent.replace(/[^\d.-]/g, "")),
                 condicion: fila.dataset.condicion || "",
@@ -211,18 +211,15 @@ async function inicializarConsultaVehiculo() {
         const nombre =
             informacion?.querySelector("strong")?.textContent.trim() || "";
 
-        const versionColor =
-            informacion?.querySelector("span")?.textContent.trim() || "";
-
-        const partes = versionColor.split("·");
+        const versionColor = informacion?.querySelector("span")?.textContent.trim() || "";
 
         campos.marca.value = fila.dataset.marca || "";
         campos.modelo.value = fila.dataset.modelo || "";
-        campos.version.value = partes[0]?.trim() || "";
-        campos.color.value = partes[1]?.trim() || "";
-        campos.tipo.value = celdas[1].textContent.trim();
+        campos.version.value = fila.dataset.version || "";
+        campos.color.value = fila.dataset.color || "";
+        campos.tipo.value = fila.dataset.tipo || "";
         campos.anio.value = celdas[2].textContent.trim();
-        campos.placas.value = celdas[3].textContent.trim();
+        campos.placas.value = fila.dataset.placas || "";
         campos.vin.value = fila.dataset.vin || celdas[4].textContent.trim();
         campos.precio.value = celdas[5].textContent.replace(/[$,\s]/g, "");
         campos.condicion.value = fila.dataset.condicion || "";
@@ -240,7 +237,7 @@ async function inicializarConsultaVehiculo() {
 
             filaSeleccionada = null;
 
-            campos.tipo.value = "Sedán";
+            campos.tipo.value = "";
             campos.condicion.value = "";
             campos.estado.value = "Disponible";
 
@@ -266,20 +263,20 @@ async function inicializarConsultaVehiculo() {
         nombre.textContent = datos.nombre;
 
         const versionColor = document.createElement("span");
-        versionColor.textContent = `${datos.version} · ${datos.color}`;
+        versionColor.textContent = datos.version ? `${datos.version} · ${datos.color}` : datos.color;
 
         informacion.append(nombre, versionColor);
         celdaVehiculo.appendChild(informacion);
 
         // Datos generales.
         const celdaTipo = document.createElement("td");
-        celdaTipo.textContent = datos.tipo;
+        celdaTipo.textContent = datos.tipo || "No especificada";
 
         const celdaAnio = document.createElement("td");
         celdaAnio.textContent = datos.anio;
 
         const celdaPlacas = document.createElement("td");
-        celdaPlacas.textContent = datos.placas;
+        celdaPlacas.textContent = datos.placas || "Sin placas";
 
         const celdaVin = document.createElement("td");
         celdaVin.className = "dato-vin";
@@ -367,6 +364,10 @@ async function inicializarConsultaVehiculo() {
         fila.dataset.marca = datos.marca;
         fila.dataset.modelo = datos.modelo;
         fila.dataset.id = String(datos.id);
+        fila.dataset.version = datos.version || "";
+        fila.dataset.tipo = datos.tipo || "";
+        fila.dataset.placas = datos.placas || "";
+        fila.dataset.color = datos.color || "";
 
         return fila;
     }
@@ -623,23 +624,27 @@ async function inicializarConsultaVehiculo() {
                 // Actualizar únicamente los campos respaldados por PostgreSQL.
                 const celdas = filaSeleccionada.cells;
 
-                // Conservar la versión que ya estaba registrada visualmente.
-                const textoSecundario = celdas[0].querySelector(
-                    ".informacion-vehiculo span"
-                );
-
-                const versionActual = textoSecundario.textContent
-                    .split("·")[0]
-                    .trim();
-
                 // Marca y modelo.
                 celdas[0].querySelector(
                     ".informacion-vehiculo strong"
                 ).textContent = `${vehiculoActualizado.marca} ${vehiculoActualizado.modelo}`;
 
-                // Color actualizado, sin modificar la versión.
-                textoSecundario.textContent =
-                    `${versionActual} · ${vehiculoActualizado.color}`;
+                // Actualizar versión y color.
+                const textoSecundario = celdas[0].querySelector(
+                    ".informacion-vehiculo span"
+                );
+
+                textoSecundario.textContent = vehiculoActualizado.version
+                    ? `${vehiculoActualizado.version} · ${vehiculoActualizado.color}`
+                    : vehiculoActualizado.color;
+
+                // Actualizar transmisión.
+                celdas[1].textContent =
+                    vehiculoActualizado.tipo || "No especificada";
+
+                // Actualizar placas.
+                celdas[3].textContent =
+                    vehiculoActualizado.placas || "Sin placas";
 
                 // Año.
                 celdas[2].textContent = vehiculoActualizado.anio;
@@ -671,9 +676,13 @@ async function inicializarConsultaVehiculo() {
                 // Sincronizar los datos internos de la fila.
                 filaSeleccionada.dataset.marca = vehiculoActualizado.marca;
                 filaSeleccionada.dataset.modelo = vehiculoActualizado.modelo;
+                filaSeleccionada.dataset.version = vehiculoActualizado.version || "";
+                filaSeleccionada.dataset.tipo = vehiculoActualizado.tipo || "";
+                filaSeleccionada.dataset.placas = vehiculoActualizado.placas || "";
+                filaSeleccionada.dataset.color = vehiculoActualizado.color || "";
                 filaSeleccionada.dataset.vin = vehiculoActualizado.vin;
-                filaSeleccionada.dataset.condicion =
-                    vehiculoActualizado.condicion;
+                filaSeleccionada.dataset.condicion = vehiculoActualizado.condicion;
+                
 
                 // Recuperar los valores reales de la fila en el formulario.
                 cargarDatosFila(filaSeleccionada);

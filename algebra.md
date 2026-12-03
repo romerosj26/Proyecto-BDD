@@ -18,10 +18,10 @@ Reglas de muestreo, cada una con su motivo:
 
 | Regla | Motivo |
 |---|---|
-| Si una tabla tiene 30 filas o menos, se exportan todas. | Con la base de datos de prueba del contenedor, el grupo es la base completa y los resultados de RelaX coinciden con los de PostgreSQL. |
+| Si una tabla tiene 30 filas o menos, se exportan todas. | Con la base del contenedor, todas las tablas salvo `vehiculo` se exportan completas, y los resultados de RelaX coinciden con los de PostgreSQL. |
 | Si `venta` o `renta` tienen más de 30 filas, se toman las primeras 8 ventas y las primeras 12 rentas por identificador. | Mantener cada relación entre 10 y 30 filas. |
 | `detalleVenta` e `inspeccionRenta` se limitan a las filas de las ventas y rentas elegidas (máximo 30 inspecciones). | Una fila hija sólo se exporta si su padre se exporta. |
-| `cliente`, `empleado`, `vehiculo`, `vehiculoVenta` y `vehiculoRenta` incluyen todo lo que las filas elegidas referencian, completado hasta 10 filas por identificador. | Integridad referencial: ninguna llave foránea queda sin su fila padre. |
+| `cliente`, `empleado`, `vehiculoVenta` y `vehiculoRenta` incluyen todo lo que las filas elegidas referencian, completado hasta 10 filas por identificador. `vehiculo` (1,127 unidades importadas) exporta sólo las que figuran en `vehiculoVenta` o `vehiculoRenta`. | Integridad referencial: ninguna llave foránea queda sin su fila padre, y las consultas sólo usan unidades de esas dos ofertas. |
 | `telefonoCliente` incluye los teléfonos de los clientes exportados (máximo 30). | Integridad referencial. |
 
 Las fechas y horas se exportan como cadenas ISO (`YYYY-MM-DD` y `YYYY-MM-DD HH:MM`), que se comparan correctamente en orden. Las columnas `tipo`, `version` y `placas` de `vehiculo` no se exportan porque ninguna consulta las usa.
@@ -36,13 +36,14 @@ Las consultas usan semántica de conjuntos, como RelaX: las proyecciones elimina
 
 #### Consulta 01: vehiculos recientes disponibles
 
-**Pregunta del dominio:** ¿Qué vehículos disponibles en inventario son modelo 2027 o posterior?
+**Pregunta del dominio:** ¿Qué vehículos del catálogo de venta son modelo 2026 o posterior y cuestan menos de 600,000 pesos?
 
 **Álgebra relacional (sintaxis de RelaX):**
 
 ```text
-R1 = σ estadoInventario = 'Disponible' ∧ anio >= 2027 (vehiculo)
-R2 = π VIN, marca, modelo, anio (R1)
+R1 = vehiculo ⋈ vehiculoVenta
+R2 = σ anio >= 2026 ∧ precioVenta < 600000 (R1)
+R3 = π VIN, marca, modelo, anio, precioVenta, estadoInventario (R2)
 ```
 
 **Árbol y resultado en RelaX:**
@@ -54,18 +55,22 @@ R2 = π VIN, marca, modelo, anio (R1)
 **SQL equivalente** (`consultas/01-vehiculos-recientes-disponibles.sql`):
 
 ```sql
-SELECT DISTINCT VIN, marca, modelo, anio FROM vehiculo WHERE estadoInventario = 'Disponible' AND anio >= 2027
+SELECT DISTINCT v.VIN, v.marca, v.modelo, v.anio, vv.precioVenta, v.estadoInventario
+FROM vehiculo v JOIN vehiculoVenta vv ON vv.idVehiculo = v.idVehiculo
+WHERE v.anio >= 2026 AND vv.precioVenta < 600000
 ORDER BY marca, modelo, VIN;
 ```
 
-**Resultado en PostgreSQL** (4 filas):
+**Resultado en PostgreSQL** (6 filas):
 
-| vin | marca | modelo | anio |
-|---|---|---|---|
-| SYN00000000000081 | BMW | Serie 4 Convertible | 2027 |
-| SYN00000000000257 | Fiat | Pulse Abarth | 2027 |
-| SYN00000000000448 | Hyundai | Grand i10 | 2027 |
-| SYN00000000000988 | Suzuki | Dzire | 2027 |
+| vin | marca | modelo | anio | precioventa | estadoinventario |
+|---|---|---|---|---|---|
+| SYN00000000000153 | Changan | Eado Plus iDD | 2026 | 499900.00 | Vendido |
+| SYN00000000000227 | Chirey | Tiggo 2 Pro | 2026 | 364900.00 | Vendido |
+| SYN00000000000365 | Geely | GX3 Pro | 2026 | 329990.00 | Vendido |
+| SYN00000000000444 | Hyundai | Creta Grand | 2027 | 566200.00 | Vendido |
+| SYN00000000000788 | Nissan | Sentra | 2026 | 518100.00 | Vendido |
+| SYN00000000000988 | Suzuki | Dzire | 2027 | 364990.00 | Disponible |
 
 **Equivalencia comprobada:** la consulta SQL y la traducción literal de cada asignación del álgebra devuelven las mismas filas (0 filas distintas en `EXCEPT` en ambos sentidos).
 
@@ -99,12 +104,12 @@ ORDER BY idRenta;
 
 | idrenta | idcliente | importetotal |
 |---|---|---|
-| 4 | 12 | 10500.00 |
-| 6 | 6 | 14500.00 |
-| 8 | 17 | 19600.00 |
-| 10 | 13 | 28350.00 |
-| 11 | 1 | 14300.00 |
-| 12 | 2 | 49200.00 |
+| 4 | 11 | 10500.00 |
+| 6 | 4 | 14500.00 |
+| 8 | 10 | 19600.00 |
+| 10 | 3 | 28350.00 |
+| 11 | 6 | 14300.00 |
+| 12 | 9 | 49200.00 |
 
 **Equivalencia comprobada:** la consulta SQL y la traducción literal de cada asignación del álgebra devuelven las mismas filas (0 filas distintas en `EXCEPT` en ambos sentidos).
 
@@ -193,14 +198,14 @@ ORDER BY idCliente;
 | 4 |
 | 5 |
 | 6 |
+| 7 |
 | 8 |
 | 9 |
 | 10 |
 | 11 |
-| 12 |
 | 13 |
-| 14 |
 | 15 |
+| 16 |
 | 17 |
 | 18 |
 | 19 |
@@ -242,10 +247,10 @@ ORDER BY idCliente;
 
 | idcliente |
 |---|
-| 2 |
 | 4 |
-| 6 |
-| 15 |
+| 7 |
+| 9 |
+| 17 |
 | 19 |
 | 20 |
 | 21 |
@@ -288,12 +293,12 @@ ORDER BY idCliente;
 | 1 |
 | 3 |
 | 5 |
+| 6 |
 | 8 |
 | 10 |
-| 12 |
-| 13 |
-| 14 |
-| 17 |
+| 11 |
+| 15 |
+| 16 |
 
 **Equivalencia comprobada:** la consulta SQL y la traducción literal de cada asignación del álgebra devuelven las mismas filas (0 filas distintas en `EXCEPT` en ambos sentidos).
 
@@ -332,12 +337,12 @@ ORDER BY idCliente, categoria;
 
 | idcliente | nombre | apellidopaterno | categoria |
 |---|---|---|---|
-| 5 | Guadalupe | García | Económico |
-| 5 | Guadalupe | García | Estándar |
-| 5 | Guadalupe | García | Premium |
-| 18 | Ximena | Torres | Económico |
-| 18 | Ximena | Torres | Estándar |
-| 18 | Ximena | Torres | Premium |
+| 1 | Guadalupe | García | Económico |
+| 1 | Guadalupe | García | Estándar |
+| 1 | Guadalupe | García | Premium |
+| 13 | Ximena | Torres | Económico |
+| 13 | Ximena | Torres | Estándar |
+| 13 | Ximena | Torres | Premium |
 
 **Equivalencia comprobada:** la consulta SQL y la traducción literal de cada asignación del álgebra devuelven las mismas filas (0 filas distintas en `EXCEPT` en ambos sentidos).
 
@@ -435,16 +440,16 @@ ORDER BY idVehiculo, idRenta_a;
 
 | idrenta_a | idrenta_b | idvehiculo |
 |---|---|---|
-| 6 | 21 | 17 |
-| 8 | 13 | 19 |
-| 2 | 17 | 20 |
-| 3 | 18 | 21 |
-| 4 | 19 | 22 |
-| 1 | 16 | 23 |
-| 9 | 14 | 24 |
-| 5 | 20 | 26 |
-| 10 | 15 | 27 |
-| 7 | 22 | 28 |
+| 6 | 21 | 24 |
+| 8 | 13 | 122 |
+| 2 | 17 | 200 |
+| 3 | 18 | 251 |
+| 4 | 19 | 257 |
+| 1 | 16 | 448 |
+| 9 | 14 | 593 |
+| 5 | 20 | 702 |
+| 10 | 15 | 869 |
+| 7 | 22 | 1121 |
 
 **Equivalencia comprobada:** la consulta SQL y la traducción literal de cada asignación del álgebra devuelven las mismas filas (0 filas distintas en `EXCEPT` en ambos sentidos).
 
@@ -479,24 +484,24 @@ ORDER BY idCliente, idVenta;
 
 | idcliente | nombre | apellidopaterno | idventa | importetotal |
 |---|---|---|---|---|
-| 1 | Alejandro | Vázquez | 2 | 1608651.00 |
-| 2 | Andrea | Gómez | NULL | NULL |
-| 3 | Diego | González | 6 | 560538.00 |
-| 4 | Fernanda | Castillo | NULL | NULL |
-| 5 | Guadalupe | García | 1 | 729900.00 |
-| 6 | Iván | Silva | NULL | NULL |
-| 7 | José | Cruz | NULL | NULL |
-| 8 | Karla | Rodríguez | 9 | 5722000.00 |
-| 9 | Luis | Pérez | 8 | 867374.00 |
-| 10 | Mariana | Sánchez | 11 | 2516640.00 |
-| 11 | Miguel | Ramírez | 12 | 1477989.00 |
-| 12 | Natalia | Martínez | 3 | 489902.00 |
-| 13 | Paola | Reyes | 5 | 329990.00 |
-| 14 | Raúl | Jiménez | 4 | 1526198.00 |
-| 15 | Regina | Ortiz | NULL | NULL |
-| 16 | Ricardo | Hernández | NULL | NULL |
-| 17 | Sergio | Mendoza | 10 | 512919.00 |
-| 18 | Ximena | Torres | 7 | 1126902.00 |
+| 1 | Guadalupe | García | 1 | 729900.00 |
+| 2 | Miguel | Ramírez | 12 | 1477989.00 |
+| 3 | Paola | Reyes | 5 | 329990.00 |
+| 4 | Iván | Silva | NULL | NULL |
+| 5 | Karla | Rodríguez | 9 | 5722000.00 |
+| 6 | Alejandro | Vázquez | 2 | 1608651.00 |
+| 7 | Fernanda | Castillo | NULL | NULL |
+| 8 | Diego | González | 6 | 560538.00 |
+| 9 | Andrea | Gómez | NULL | NULL |
+| 10 | Sergio | Mendoza | 10 | 512919.00 |
+| 11 | Natalia | Martínez | 3 | 489902.00 |
+| 12 | José | Cruz | NULL | NULL |
+| 13 | Ximena | Torres | 7 | 1126902.00 |
+| 14 | Ricardo | Hernández | NULL | NULL |
+| 15 | Mariana | Sánchez | 11 | 2516640.00 |
+| 16 | Raúl | Jiménez | 4 | 1526198.00 |
+| 17 | Regina | Ortiz | NULL | NULL |
+| 18 | Luis | Pérez | 8 | 867374.00 |
 | 19 | Jorge | Aguilar | NULL | NULL |
 | 20 | Renata | López | NULL | NULL |
 | 21 | Valeria | Morales | NULL | NULL |
@@ -536,19 +541,19 @@ ORDER BY idCliente;
 
 | idcliente | numrentas | totalrentas |
 |---|---|---|
-| 1 | 1 | 14300.00 |
-| 2 | 1 | 49200.00 |
-| 3 | 1 | 3600.00 |
-| 4 | 1 | 6860.00 |
-| 5 | 3 | 16600.00 |
-| 6 | 2 | 14500.00 |
-| 8 | 2 | 7700.00 |
-| 10 | 1 | 2320.00 |
-| 12 | 1 | 10500.00 |
-| 13 | 2 | 28350.00 |
-| 14 | 1 | 7700.00 |
-| 15 | 1 | 3600.00 |
-| 17 | 1 | 19600.00 |
+| 1 | 3 | 16600.00 |
+| 3 | 2 | 28350.00 |
+| 4 | 2 | 14500.00 |
+| 5 | 2 | 7700.00 |
+| 6 | 1 | 14300.00 |
+| 7 | 1 | 6860.00 |
+| 8 | 1 | 3600.00 |
+| 9 | 1 | 49200.00 |
+| 10 | 1 | 19600.00 |
+| 11 | 1 | 10500.00 |
+| 15 | 1 | 2320.00 |
+| 16 | 1 | 7700.00 |
+| 17 | 1 | 3600.00 |
 | 19 | 1 | 4880.00 |
 | 20 | 1 | 14500.00 |
 | 21 | 1 | 10500.00 |
@@ -646,164 +651,11 @@ ORDER BY idCliente;
 
 | idcliente |
 |---|
-| 5 |
+| 1 |
 
 **Equivalencia comprobada:** la consulta SQL y la traducción literal de cada asignación del álgebra devuelven las mismas filas (0 filas distintas en `EXCEPT` en ambos sentidos).
 
 ---
-
-## Ejercicio 2.3. El álgebra del proyecto asignado
-
-A continuación se presentan tres consultas analíticas reales extraídas del código fuente del sistema asignado (*Data Warehouse for Water Management in Mexico City*, archivos `scripts/benchmark_consultas.py` y `warehouse/scripts/consulta.sql`).
-
----
-
-### Consulta 1: Agregación total y no doméstica del consumo de agua por alcaldía
-
-* **Origen en el sistema:** `scripts/benchmark_consultas.py` (*"Full aggregation by borough"*).
-* **Pregunta del dominio:** ¿Cuál es el total de registros, el consumo total de agua, el consumo promedio y el consumo total no doméstico por cada alcaldía de la Ciudad de México?
-
-**SQL real del sistema:**
-
-```sql
-SELECT u.alcaldia, COUNT(*), SUM(f.consumo_total),
-       AVG(f.consumo_prom), SUM(f.consumo_total_no_dom)
-FROM fact_consumo_agua f
-JOIN dim_ubicacion u USING (id_ubicacion)
-GROUP BY u.alcaldia;
-```
-
-**Expresión en álgebra relacional:**
-
-$$R_1 \leftarrow \text{fact\_consumo\_agua} \bowtie_{\text{id\_ubicacion}} \text{dim\_ubicacion}$$
-
-$$\text{Resultado}_1 \leftarrow {}_{\text{alcaldia}} \gamma_{\text{COUNT(id\_fact)} \rightarrow \text{total\_reg}, \ \text{SUM(consumo\_total)} \rightarrow \text{total\_consumo}, \ \text{AVG(consumo\_prom)} \rightarrow \text{prom\_consumo}, \ \text{SUM(consumo\_total\_no\_dom)} \rightarrow \text{total\_no\_dom}} (R_1)$$
-
-**Árbol de operadores:**
-
-```text
-[γ] Agrupación por: alcaldia
-    Funciones: COUNT(id_fact), SUM(consumo_total), AVG(consumo_prom), SUM(consumo_total_no_dom)
-     |
-    [⋈] Reunión natural (id_ubicacion)
-     ├── fact_consumo_agua
-     └── dim_ubicacion
-```
-
-* **Operador que hace el trabajo pesado:** La **reunión ($\bowtie$)** entre la tabla de hechos `fact_consumo_agua` y la dimensión `dim_ubicacion`, seguida de la **agrupación ($\gamma$)**, ya que `fact_consumo_agua` concentra la mayor cardinalidad del almacén y debe emparejarse fila por fila con `dim_ubicacion` antes de ejecutar el agrupamiento por alcaldía.
-
----
-
-### Consulta 2: Consumo total y promedio por colonia y bimestre
-
-* **Origen en el sistema:** `scripts/benchmark_consultas.py` (*"Aggregation by neighbourhood and bimestre"*).
-* **Pregunta del dominio:** ¿Cuál es el consumo total y el consumo promedio de agua por alcaldía, colonia, año y bimestre?
-
-**SQL real del sistema:**
-
-```sql
-SELECT u.alcaldia, u.colonia, t.anio, t.bimestre,
-       SUM(f.consumo_total), AVG(f.consumo_prom)
-FROM fact_consumo_agua f
-JOIN dim_ubicacion u USING (id_ubicacion)
-JOIN dim_tiempo    t USING (id_tiempo)
-GROUP BY u.alcaldia, u.colonia, t.anio, t.bimestre;
-```
-
-**Expresión en álgebra relacional:**
-
-$$R_2 \leftarrow (\text{fact\_consumo\_agua} \bowtie_{\text{id\_ubicacion}} \text{dim\_ubicacion}) \bowtie_{\text{id\_tiempo}} \text{dim\_tiempo}$$
-
-$$\text{Resultado}_2 \leftarrow {}_{\text{alcaldia, colonia, anio, bimestre}} \gamma_{\text{SUM(consumo\_total)} \rightarrow \text{total\_consumo}, \ \text{AVG(consumo\_prom)} \rightarrow \text{prom\_consumo}} (R_2)$$
-
-**Árbol de operadores:**
-
-```text
-[γ] Agrupación por: alcaldia, colonia, anio, bimestre
-    Funciones: SUM(consumo_total), AVG(consumo_prom)
-     |
-    [⋈] Reunión natural (id_tiempo)
-     ├── [⋈] Reunión natural (id_ubicacion)
-     │    ├── fact_consumo_agua
-     │    └── dim_ubicacion
-     └── dim_tiempo
-```
-
-* **Operador que hace el trabajo pesado:** La **agrupación con funciones agregadas ($\gamma$)** sobre los cuatro atributos compuestos (`alcaldia, colonia, anio, bimestre`), junto con la doble **reunión ($\bowtie$)** sobre `fact_consumo_agua`, debido a que la granularidad fina (colonia + bimestre) genera una gran cantidad de grupos distintos que requieren ordenamiento o tablas *hash* extensas en memoria.
-
----
-
-### Consulta 3: Correlación bimestral entre consumo de agua y variables climáticas en CDMX
-
-* **Origen en el sistema:** `warehouse/scripts/consulta.sql` y `scripts/exportar_estatico.py`.
-* **Pregunta del dominio:** ¿Cómo se comportan conjuntamente el consumo total de agua, la temperatura promedio, los días con ola de calor ($\ge 28^\circ\text{C}$), los días fríos ($\le 10^\circ\text{C}$) y la lluvia total acumulada por año y bimestre?
-
-**SQL real del sistema:**
-
-```sql
-WITH ClimaBimestral AS (
-    SELECT t.anio, t.bimestre,
-           ROUND(AVG(fc.temp_promedio), 2) AS temp_promedio,
-           COUNT(CASE WHEN fc.temp_maxima >= 28 THEN 1 END) AS dias_ola_calor,
-           COUNT(CASE WHEN fc.temp_minima <= 10 THEN 1 END) AS dias_frio,
-           SUM(fc.lluvia_total) AS total_lluvia
-    FROM fact_clima fc
-    JOIN dim_tiempo t ON fc.id_tiempo = t.id_tiempo
-    GROUP BY t.anio, t.bimestre
-),
-AguaBimestral AS (
-    SELECT t.anio, t.bimestre,
-           SUM(fca.consumo_total) AS total_agua
-    FROM fact_consumo_agua fca
-    JOIN dim_tiempo t ON fca.id_tiempo = t.id_tiempo
-    GROUP BY t.anio, t.bimestre
-)
-SELECT a.anio, a.bimestre, a.total_agua,
-       c.temp_promedio, c.dias_ola_calor, c.dias_frio, c.total_lluvia
-FROM AguaBimestral a
-JOIN ClimaBimestral c ON a.anio = c.anio AND a.bimestre = c.bimestre;
-```
-
-**Expresión en álgebra relacional:**
-
-$$\text{OlaCalor} \leftarrow {}_{\text{anio, bimestre}} \gamma_{\text{COUNT(id\_fact\_clima)} \rightarrow \text{dias\_ola\_calor}} \left( \sigma_{\text{temp\_maxima} \ge 28} (\text{fact\_clima} \bowtie_{\text{id\_tiempo}} \text{dim\_tiempo}) \right)$$
-
-$$\text{DiasFrio} \leftarrow {}_{\text{anio, bimestre}} \gamma_{\text{COUNT(id\_fact\_clima)} \rightarrow \text{dias\_frio}} \left( \sigma_{\text{temp\_minima} \le 10} (\text{fact\_clima} \bowtie_{\text{id\_tiempo}} \text{dim\_tiempo}) \right)$$
-
-$$\text{ClimaBase} \leftarrow {}_{\text{anio, bimestre}} \gamma_{\text{AVG(temp\_promedio)} \rightarrow \text{temp\_promedio}, \ \text{SUM(lluvia\_total)} \rightarrow \text{total\_lluvia}} (\text{fact\_clima} \bowtie_{\text{id\_tiempo}} \text{dim\_tiempo})$$
-
-$$\text{ClimaBimestral} \leftarrow (\text{ClimaBase} \bowtie \text{OlaCalor}) \bowtie \text{DiasFrio}$$
-
-$$\text{AguaBimestral} \leftarrow {}_{\text{anio, bimestre}} \gamma_{\text{SUM(consumo\_total)} \rightarrow \text{total\_agua}} (\text{fact\_consumo\_agua} \bowtie_{\text{id\_tiempo}} \text{dim\_tiempo})$$
-
-$$\text{Resultado}_3 \leftarrow \pi_{\text{anio, bimestre, total\_agua, temp\_promedio, dias\_ola\_calor, dias\_frio, total\_lluvia}} \left( \text{AguaBimestral} \bowtie_{\text{anio, bimestre}} \text{ClimaBimestral} \right)$$
-
-**Árbol de operadores:**
-
-```text
-[π] Proyección: anio, bimestre, total_agua, temp_promedio, dias_ola_calor, dias_frio, total_lluvia
- |
-[⋈] Reunión (anio = anio AND bimestre = bimestre)
- ├── [γ] AguaBimestral: GROUP BY anio, bimestre -> SUM(consumo_total)
- │    └── [⋈] Reunión (id_tiempo)
- │         ├── fact_consumo_agua
- │         └── dim_tiempo
- │
- └── [⋈] ClimaBimestral (anio, bimestre)
-      ├── [⋈] Reunión (anio, bimestre)
-      │    ├── [γ] ClimaBase: GROUP BY anio, bimestre -> AVG(temp_promedio), SUM(lluvia_total)
-      │    │    └── [⋈] fact_clima ⋈ dim_tiempo
-      │    └── [γ] OlaCalor: GROUP BY anio, bimestre -> COUNT(*)
-      │         └── [σ] temp_maxima >= 28
-      │              └── [⋈] fact_clima ⋈ dim_tiempo
-      └── [γ] DiasFrio: GROUP BY anio, bimestre -> COUNT(*)
-           └── [σ] temp_minima <= 10
-                └── [⋈] fact_clima ⋈ dim_tiempo
-```
-
-* **Operador que hace el trabajo pesado:** La **agrupación con funciones agregadas ($\gamma$)** sobre las dos tablas de hechos (`fact_consumo_agua` y `fact_clima`) previa a la **reunión ($\bowtie$)** final por `(anio, bimestre)`. Aunque el cruce final ocurre entre dos relaciones ya resumidas de baja cardinalidad, la mayor carga computacional recae en los escaneos y agrupamientos completos de ambas tablas de hechos contra `dim_tiempo`.
-
-
 
 ## Ejercicio 2.3. El álgebra del proyecto asignado
 

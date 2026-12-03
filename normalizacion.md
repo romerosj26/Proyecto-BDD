@@ -390,7 +390,7 @@ Agregar una llave sustituta no cambia la forma normal, porque las dependencias o
 
 ### 1.3.4. Migraciones numeradas
 
-La normalización se implementa sobre la base de datos poblada, sin recargar datos a mano:
+La normalización se implementa sobre la base de datos poblada, sin recargar datos a mano. Entre la 003 y la 004 se cargan los históricos planos con `proyecto-propio/sql/importar_rentas_historicas.sql`:
 
 | Migración | Archivo | Qué hace |
 |---|---|---|
@@ -408,4 +408,4 @@ La migración 004 trabaja en una sola transacción:
 6. Comprueba la reunión sin pérdida con los datos: calcula `rentaPlana EXCEPT (reunión de renta, cliente, empleado, vehiculo y vehiculoRenta)` y verifica que no haya filas perdidas ni sobrantes; si las hay, la transacción se cancela con un error.
 7. Elimina `rentaPlana`.
 
-Con los datos de prueba, `rentaPlana` tiene 22 filas y la migración produce 22 filas en `renta`, 4 clientes nuevos (los 13 restantes ya existían), 2 empleados nuevos y 12 vehículos con su fila en `vehiculoRenta`.
+Con los datos de prueba, `rentaPlana` tiene 22 filas y la migración produce 22 filas en `renta`, 4 clientes nuevos (los otros 13 ya estaban en `cliente`), 2 empleados nuevos y 12 unidades que ya existían en `vehiculo` (importación de la práctica 4) y reciben su fila en `vehiculoRenta`.

@@ -61,11 +61,9 @@
                 </div>
                 <div class="filtros-vehiculos">
                     <select id="filtro-tipo-vehiculo">
-                        <option value="">Todos los tipos</option>
-                        <option value="Sedán">Sedán</option>
-                        <option value="SUV">SUV</option>
-                        <option value="Pickup">Pickup</option>
-                        <option value="Deportivo">Deportivo</option>
+                        <option value="">Todas las transmisiones</option>
+                        <option value="Automatico">Automático</option>
+                        <option value="Estandar">Estándar</option>
                     </select>
                     <select id="filtro-estado-vehiculo">
                         <option value="">Todos los estados</option>
@@ -81,7 +79,7 @@
                     <thead>
                         <tr>
                             <th>Vehículo</th>
-                            <th>Tipo</th>
+                            <th>Transmisión</th>
                             <th>Año</th>
                             <th>Placas</th>
                             <th>VIN</th>
@@ -128,15 +126,11 @@
                     <input type="text" id="detalle-version">
                 </div>
                 <div class="detalle-vehiculo">
-                    <label for="detalle-tipo">Tipo de vehículo</label>
+                    <label for="detalle-tipo">Transmisión</label>
                     <select id="detalle-tipo">
-                        <option value="Sedán">Sedán</option>
-                        <option value="SUV">SUV</option>
-                        <option value="Pickup">Pickup</option>
-                        <option value="Hatchback">Hatchback</option>
-                        <option value="Coupé">Coupé</option>
-                        <option value="Deportivo">Deportivo</option>
-                        <option value="Otro">Otro</option>
+                        <option value="">No especificada</option>
+                        <option value="Automatico">Automática</option>
+                        <option value="Estandar">Estándar</option>
                     </select>
                 </div>
                 <div class="detalle-vehiculo">
@@ -149,7 +143,7 @@
                 </div>
                 <div class="detalle-vehiculo">
                     <label for="detalle-placas">Placas</label>
-                    <input type="text" id="detalle-placas" maxlength="10">
+                    <input type="text" id="detalle-placas" maxlength="15">
                 </div>
                 <div class="detalle-vehiculo detalle-completo">
                     <label for="detalle-vin">Número de identificación vehicular (VIN)</label>

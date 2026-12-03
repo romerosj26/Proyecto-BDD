@@ -15,6 +15,9 @@ def obtener_todos():
         v.anio,
         v.color,
         v.kilometraje,
+        v.tipo,
+        v.version,
+        v.placas,
         v.estadoinventario AS estado_inventario,
 
         vv.precioventa AS precio_venta,
@@ -55,9 +58,12 @@ def crear_vehiculo(datos):
             anio,
             color,
             kilometraje,
+            tipo,
+            version,
+            placas,
             estadoinventario
         )
-        VALUES (%s, %s, %s, %s, %s, %s, %s)
+        VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
         RETURNING idvehiculo;
     """
 
@@ -84,6 +90,9 @@ def crear_vehiculo(datos):
                     datos.anio,
                     datos.color,
                     datos.kilometraje,
+                    datos.tipo,
+                    datos.version,
+                    datos.placas,
                     "Fuera de servicio"
                     if datos.estado == "Mantenimiento"
                     else "Disponible"
@@ -110,6 +119,9 @@ def crear_vehiculo(datos):
                 "anio": datos.anio,
                 "color": datos.color,
                 "kilometraje": datos.kilometraje,
+                "tipo": datos.tipo,
+                "version": datos.version,
+                "placas": datos.placas,
                 "estado_inventario": (
                     "Fuera de servicio"
                     if datos.estado == "Mantenimiento"
@@ -132,6 +144,9 @@ def actualizar_vehiculo(id_vehiculo, datos):
         "anio": "anio",
         "color": "color",
         "kilometraje": "kilometraje",
+        "tipo": "tipo",
+        "version": "version",
+        "placas": "placas",
         "precio_venta": "precioventa",
         "condicion": "condicion",
         "estado": "estadoinventario"
@@ -180,8 +195,16 @@ def actualizar_vehiculo(id_vehiculo, datos):
                 clave: valor
                 for clave, valor in campos.items()
                 if clave in (
-                    "vin", "marca", "modelo", "anio",
-                    "color", "kilometraje", "estado"
+                    "vin",
+                    "marca",
+                    "modelo",
+                    "anio",
+                    "color",
+                    "kilometraje",
+                    "tipo",
+                    "version",
+                    "placas",
+                    "estado"
                 )
             }
 
@@ -252,6 +275,9 @@ def actualizar_vehiculo(id_vehiculo, datos):
                     v.anio,
                     v.color,
                     v.kilometraje,
+                    v.tipo,
+                    v.version,
+                    v.placas,
                     v.estadoinventario AS estado_inventario,
                     vv.precioventa AS precio_venta,
                     vv.condicion,
@@ -464,6 +490,9 @@ def obtener_habilitados_renta():
             v.anio,
             v.color,
             v.kilometraje,
+            v.tipo,
+            v.version,
+            v.placas,
             v.estadoinventario AS estado_inventario,
 
             vv.precioventa AS precio_venta,

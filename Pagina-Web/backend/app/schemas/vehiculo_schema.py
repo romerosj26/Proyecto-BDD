@@ -23,6 +23,9 @@ class VehiculoRespuesta(BaseModel):
     anio: int
     color: str
     kilometraje: int
+    tipo: Literal["Automatico", "Estandar"] | None = None
+    version: str | None = None
+    placas: str | None = None
     estado_inventario: str
 
     precio_venta: Decimal | None = None
@@ -50,6 +53,10 @@ class VehiculoCrear(BaseModel):
     color: str = Field(min_length=1, max_length=30)
 
     kilometraje: int = Field(default=0, ge=0)
+
+    tipo: Literal["Automatico", "Estandar"] | None = None
+    version: str | None = Field(default=None, max_length=100)
+    placas: str | None = Field(default=None, max_length=15)
 
     precio_venta: Decimal = Field(
         gt=0,
@@ -112,6 +119,18 @@ class VehiculoActualizar(BaseModel):
     kilometraje: int | None = Field(
         default=None,
         ge=0
+    )
+
+    tipo: Literal["Automatico", "Estandar"] | None = None
+        
+    version: str | None = Field(
+        default=None, 
+        max_length=100
+    )
+    
+    placas: str | None = Field(
+        default=None, 
+        max_length=15
     )
 
     precio_venta: Decimal | None = Field(

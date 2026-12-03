@@ -1,3 +1,35 @@
+# Concesionaria database: Practices 6, 7 and 8
+
+Start everything with one command from the repository root (no prompts, no extra setup):
+
+```bash
+docker compose up --abort-on-container-exit --exit-code-from runner
+```
+
+What you should see, in this order:
+
+1. PostgreSQL 16 starts and runs the init scripts in `initdb/`: baseline schema, migration 002, the project's own import scripts (`importar_vehiculos.sql`, `importar_clientes.sql`, `importar_empleados.sql`, `importar_telefonos.sql`, `importar_ofertas_venta.sql`), migration 003 (creates the denormalized `rentaPlana`), `importar_rentas_historicas.sql`, migration 004 (moves its rows into the normalized tables and drops it), `importar_ventas.sql` and `importar_inspecciones.sql`.
+2. The `runner` service prints the row count of every table.
+3. For each of the 13 team queries and the 3 individual queries, it prints the question, the relational algebra expression and the result, followed by `equivalencia | 0` (the SQL and the literal translation of the algebra return the same rows).
+4. It regenerates `relax/grupo.txt` from the database (`187 filas en 10 relaciones`) and ends with `Todas las consultas coinciden con su traduccion literal del algebra.` and exit code 0.
+
+Requirements: Docker Engine with Docker Compose v2. Nothing else needs to be installed.
+
+## Details
+
+- **Credentials:** test-only values in `.env.example` (never real ones). The database is not published on a host port.
+- **Persistence:** data lives in the named volume `pgdata` and survives `docker compose down` and restarts. The init scripts only run when the volume is empty. To start from scratch: `docker compose down -v`.
+- **Init scripts:** `initdb/` is mounted into `/docker-entrypoint-initdb.d`, so they run by themselves in numeric order. `initdb/05-copiar-datos.sh` copies the CSV files of `proyecto-propio/datos/` to `/tmp`, where the import scripts read them with `\copy`. The same scripts are used to load a local database by hand.
+- **Data:** vehicles come from the project's own catalog (`vehiculos_para_importar.csv`, built from `practica4/datos/precios-autos-nuevos-mexico.csv`) and clients from `clientes.csv`. Employees, phones, sale offers, historical rentals and sales are test data written by `proyecto-propio/datos/generar_datos.py` (fixed random seed, example.com e-mail addresses, fictitious phone numbers). Inspections are derived from the rentals by `importar_inspecciones.sql`. None of these are real people.
+- **Relational algebra queries:** `consultas/*.sql`; the algebra, RelaX screenshots and explanations are in `algebra.md`. The RelaX group is `relax/grupo.txt`, regenerated with `bash relax/exportar-grupo.sh`.
+- **Normalization:** `normalizacion.md`. Numbered migrations are in `migraciones/`.
+
+## Use of generative AI
+
+Claude (Anthropic) helped draft`, the migrations, the import scripts, the SQL queries, the RelaX export script, the test data generator. The team reviewed the material, ran it, and is responsible for it. The earlier practices were assisted by Gemini (Google), as declared in section 5 below.
+
+---
+
 
 
 # Proyecto-BDD
@@ -69,6 +101,9 @@ En apego a los lineamientos de integridad académica:
 * **Herramienta:** Gemini (Google).
 * **Uso:** Configuración de mapeo de puertos concurrentes en Docker para PostgreSQL (5432 y 5433), estructuración técnica de bitácoras de levantamiento y redacción de propuestas de mejora conforme a los requerimientos de la práctica.  
 
+
+* **Herramienta:** Claude (Anthropic).
+* **Uso:** Prácticas 6, 7 y 8: redacción de borradores de la normalización, las migraciones numeradas, los scripts de importación, las consultas de álgebra relacional con su SQL, el script de exportación a RelaX, los datos de prueba, el archivo `compose.yaml` y el README en inglés.
 
 ### Documentación y Entregables del Repositorio
 
@@ -257,3 +292,126 @@ Los registros rechazados se almacenan en:
 ### Conclusión
 
 El script permite realizar una carga masiva, validar la información de origen, registrar los errores y evitar duplicados. Las pruebas confirmaron la inserción de los 1,127 registros y la repetibilidad del proceso sin generar duplicados.
+
+
+## 1.5. Importación masiva de vehículos
+
+### Descripción
+
+Se realizó una importación masiva de vehículos a la base de datos `ProyectoBDD`, utilizando un archivo CSV con 1,127 registros y scripts SQL ejecutados dentro del contenedor Docker de PostgreSQL.
+
+El procedimiento se dividió en dos etapas:
+
+1. Preparación de la estructura de la tabla `vehiculo` mediante una migración SQL.
+2. Importación de los registros del archivo CSV mediante un segundo script SQL.
+
+### Archivos utilizados
+
+| Archivo                                          | Descripción                                                                      |
+| ------------------------------------------------ | -------------------------------------------------------------------------------- |
+| `datos/vehiculos_para_importar.csv`              | Archivo CSV con los 1,127 vehículos que se importarán.                           |
+| `sql/migraciones/002_agregar_datos_vehiculo.sql` | Migración para agregar los campos adicionales requeridos en la tabla `vehiculo`. |
+| `sql/importar_vehiculos.sql`                     | Script encargado de importar y registrar los vehículos en la base de datos.      |
+
+### Requisitos
+
+- Docker en ejecución.
+- Contenedor PostgreSQL `pg-proyectoBDD` activo.
+- Base de datos `ProyectoBDD`.
+- Archivos CSV y SQL disponibles en el proyecto.
+
+### Procedimiento de ejecución
+
+**1. Acceder al directorio del proyecto**
+
+Desde PowerShell, ubicarse en el directorio `proyecto-propio`:
+
+```powershell
+cd proyecto-propio
+```
+
+**2. Copiar y ejecutar la migración**
+
+Primero, se copia el archivo de migración al contenedor Docker:
+
+```powershell
+docker cp .\sql\migraciones\002_agregar_datos_vehiculo.sql pg-proyectoBDD:/tmp/migracion.sql
+```
+
+Posteriormente, se ejecuta sobre la base de datos `ProyectoBDD`:
+
+```powershell
+docker exec -it pg-proyectoBDD psql -U postgres -d ProyectoBDD -v ON_ERROR_STOP=1 -f /tmp/migracion.sql
+```
+
+Durante la ejecución PostgreSQL mostró los siguientes mensajes:
+
+```text
+NOTICE: column "tipo" of relation "vehiculo" already exists, skipping
+NOTICE: column "version" of relation "vehiculo" already exists, skipping
+NOTICE: column "placas" of relation "vehiculo" already exists, skipping
+ALTER TABLE
+DO
+```
+
+Los mensajes `NOTICE` indican que esas columnas ya existían, por lo que PostgreSQL omitió volver a agregarlas. La migración continuó correctamente.
+
+**3. Copiar el archivo CSV al contenedor**
+
+Se transfiere el archivo de vehículos al directorio temporal del contenedor:
+
+```powershell
+docker cp .\datos\vehiculos_para_importar.csv pg-proyectoBDD:/tmp/vehiculos_para_importar.csv
+```
+
+**4. Copiar el script de importación**
+
+Se transfiere el script SQL encargado de realizar la carga:
+
+```powershell
+docker cp .\sql\importar_vehiculos.sql pg-proyectoBDD:/tmp/importar_vehiculos.sql
+```
+
+**5. Ejecutar la importación**
+
+Se ejecuta el script dentro de PostgreSQL:
+
+```powershell
+docker exec -it pg-proyectoBDD psql -U postgres -d ProyectoBDD -v ON_ERROR_STOP=1 -f /tmp/importar_vehiculos.sql
+```
+
+Durante la ejecución se obtuvieron los siguientes resultados:
+
+```text
+BEGIN
+CREATE TABLE
+COPY 1127
+DO
+
+ vehiculos_insertados
+----------------------
+                 1127
+(1 row)
+
+COMMIT
+
+ total_vehiculos | disponibles
+-----------------+-------------
+            1140 |        1139
+```
+
+### Verificación de resultados
+
+La salida de PostgreSQL permitió comprobar lo siguiente:
+
+- `COPY 1127`: se copiaron 1,127 registros desde el archivo CSV.
+- `vehiculos_insertados = 1127`: el script reportó 1,127 vehículos insertados.
+- `COMMIT`: la transacción terminó correctamente y confirmó los cambios.
+- `total_vehiculos = 1140`: la tabla `vehiculo` contiene 1,140 registros al finalizar la operación.
+- `disponibles = 1139`: se registraron 1,139 vehículos con estado disponible.
+
+### Resultado final
+
+La importación masiva se realizó correctamente. Se incorporaron 1,127 vehículos mediante el archivo CSV y se verificó que la tabla `vehiculo` contenía 1,140 registros al finalizar el procedimiento.
+
+La operación se ejecutó dentro de una transacción SQL, confirmada
