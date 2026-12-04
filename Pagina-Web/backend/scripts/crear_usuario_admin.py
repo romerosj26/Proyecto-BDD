@@ -1,8 +1,6 @@
 
 from getpass import getpass
-
 from argon2 import PasswordHasher
-
 from app.database.connection import obtener_conexion
 
 

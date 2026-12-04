@@ -3,15 +3,20 @@ name: concesionaria
 services:
   db:
     image: postgres:16
+    container_name: pg-proyectoBDD
+    restart: unless-stopped
     env_file: .env.example
+    ports:
+      - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./initdb:/docker-entrypoint-initdb.d:ro
       - ./proyecto-propio/sql:/sql:ro
       - ./proyecto-propio/datos:/datos:ro
       - ./migraciones:/migraciones:ro
+      - ./Pagina-Web/backend/migrations:/web:ro
     healthcheck:
-      test: ["CMD-SHELL", "psql -U $$POSTGRES_USER -d $$POSTGRES_DB -tAc 'SELECT count(*) FROM inspeccionRenta' 2>/dev/null | grep -qE '^[1-9]'"]
+      test: ["CMD-SHELL", "psql -U $$POSTGRES_USER -d $$POSTGRES_DB -tAc 'SELECT count(*) FROM usuario' 2>/dev/null | grep -qE '^[0-9]'"]
       interval: 3s
       timeout: 5s
       retries: 40
