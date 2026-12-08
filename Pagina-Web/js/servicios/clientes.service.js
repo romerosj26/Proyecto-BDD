@@ -18,28 +18,41 @@ function transformarCliente(cliente) {
         numero: cliente.numero,
         colonia: cliente.colonia,
         codigoPostal: cliente.codigo_postal,
+        alcaldiaMunicipio: cliente.alcaldia_municipio,
+        estadoCliente: cliente.estado_cliente,
         telefonos
     };
 }
 
 function prepararDatosCliente(cliente) {
-    const telefonos = Array.isArray(cliente.telefonos)
-        ? cliente.telefonos
-        : [];
-
-    return {
-        nombre: cliente.nombre,
-        apellido_paterno: cliente.apellido_paterno,
-        apellido_materno: cliente.apellido_materno || null,
-        correo: cliente.correo,
-        calle: cliente.calle,
-        numero: cliente.numero,
-        colonia: cliente.colonia,
-        codigo_postal: cliente.codigoPostal,
-        telefonos: telefonos
-            .map(telefono => String(telefono).trim())
-            .filter(Boolean)
+    const equivalencias = {
+        nombre: "nombre",
+        apellido_paterno: "apellido_paterno",
+        apellido_materno: "apellido_materno",
+        correo: "correo",
+        calle: "calle",
+        numero: "numero",
+        colonia: "colonia",
+        codigoPostal: "codigo_postal",
+        alcaldiaMunicipio: "alcaldia_municipio",
+        estadoCliente: "estado_cliente"
     };
+
+    const datos = {};
+
+    for (const [origen, destino] of Object.entries(equivalencias)) {
+        if (cliente[origen] !== undefined) {
+            datos[destino] = cliente[origen] || null;
+        }
+    }
+
+    if (Array.isArray(cliente.telefonos)) {
+        datos.telefonos = cliente.telefonos
+            .map(telefono => String(telefono).trim())
+            .filter(Boolean);
+    }
+
+    return datos;
 }
 
 export async function obtenerClientesAPI() {

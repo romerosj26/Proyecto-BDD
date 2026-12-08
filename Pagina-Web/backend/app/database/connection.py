@@ -13,6 +13,11 @@ load_dotenv(RUTA_ENV)
 
 def obtener_conexion():
 
+    url = os.getenv("DATABASE_URL")
+
+    if url:
+        return psycopg.connect(url, prepare_threshold=None)
+
     return psycopg.connect(
         host=os.getenv("DB_HOST"),
         port=os.getenv("DB_PORT"),

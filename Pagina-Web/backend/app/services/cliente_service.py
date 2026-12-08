@@ -48,6 +48,7 @@ def actualizar_cliente(id_cliente, datos, usuario):
             "numero",
             "colonia",
             "codigo_postal",
+            "alcaldia_municipio",
             "telefonos"
         }
 

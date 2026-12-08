@@ -9,6 +9,7 @@
     --rojo-error: #dc3545;
     --radio: 14px;
 }
+
 /* GENERAL */
 * {
     margin: 0;
@@ -124,19 +125,6 @@ body {
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 20px;
-}
-
-.descripcion {
-    color: #d1d5db;
-    font-size: 15px;
-    line-height: 1.8;
-    max-width: 360px;
-}
-
-.texto-inferior {
-    color: #cbd5e1;
-    font-size: 10px;
-    letter-spacing: 2px;
 }
 
 /* PANEL DERECHO (LOGIN)*/

@@ -39,3 +39,13 @@ desktop.ini
 # =========================
 .vscode/
 .idea/
+
+# Entornos virtuales
+**/.venv/
+
+# Archivos compilados de Python
+**/__pycache__/
+*.py[cod]
+
+# Archivos temporales
+*.pyo

@@ -1,5 +1,8 @@
+const SERVIDOR_ESTATICO_LOCAL =
+    ["127.0.0.1", "localhost"].includes(window.location.hostname) &&
+    ["5500", "5501"].includes(window.location.port);
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = SERVIDOR_ESTATICO_LOCAL ? "http://127.0.0.1:8000" : "";
 
 /**
  * Elimina los datos de sesión y devuelve al usuario al login.
@@ -9,7 +12,7 @@ export function cerrarSesion() {
     sessionStorage.removeItem("usuario");
     sessionStorage.removeItem("modulo_actual");
 
-    window.location.replace("../views/login.html");
+    window.location.replace("../views/logIn.html");
 }
 
 /**
@@ -63,6 +66,19 @@ export async function solicitarAPI(
                 detail: contenido
             };
         }
+    }
+
+    // FastAPI devuelve los errores de validación como una lista.
+    if (Array.isArray(resultado.detail)) {
+        resultado.detail = resultado.detail
+            .map(error => {
+                const campo = Array.isArray(error.loc)
+                    ? error.loc[error.loc.length - 1]
+                    : "";
+
+                return campo ? `${campo}: ${error.msg}` : error.msg;
+            })
+            .join("\n");
     }
 
     return {

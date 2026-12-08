@@ -1,24 +1,4 @@
-
-// import {
-//     obtenerClientesAPI,
-//     registrarClienteAPI,
-//     actualizarClienteAPI,
-//     eliminarClienteAPI
-// } from "../servicios/clientes.service.js";
-
-// import { obtenerUsuarioSesion } from "../servicios/sesion.service.js";
-
 // async function inicializarModuloClientes() {
-//     const usuario = obtenerUsuarioSesion();
-//     const esAdministrador = String(usuario?.rol ?? "").trim().toLowerCase() === "administrador";
-//     const CAMPOS_EDITABLES_EMPLEADO = [
-//         "correo",
-//         "calle",
-//         "numero",
-//         "colonia",
-//         "codigoPostal"
-//     ];
-
 //     const cuerpoTabla = document.getElementById("cuerpo-tabla-clientes");
 //     const formulario = document.getElementById("formulario-cliente");
 //     const modal = document.getElementById("modal-cliente");
@@ -728,7 +708,8 @@ async function inicializarModuloClientes() {
         "calle",
         "numero",
         "colonia",
-        "codigoPostal"
+        "codigoPostal",
+        "alcaldiaMunicipio"
     ];
 
     const cuerpoTabla = document.getElementById("cuerpo-tabla-clientes");
@@ -761,13 +742,15 @@ async function inicializarModuloClientes() {
         nombre: document.getElementById("cliente-nombre"),
         apellidoPaterno: document.getElementById("cliente-apellido-paterno"),
         apellidoMaterno: document.getElementById("cliente-apellido-materno"),
-        tipo: document.getElementById("cliente-tipo"),
-        rfc: document.getElementById("cliente-rfc"),
+        // tipo: document.getElementById("cliente-tipo"),
+        // rfc: document.getElementById("cliente-rfc"),
         correo: document.getElementById("cliente-correo"),
         calle: document.getElementById("cliente-calle"),
         numero: document.getElementById("cliente-numero"),
         colonia: document.getElementById("cliente-colonia"),
-        codigoPostal: document.getElementById("cliente-codigo-postal")
+        codigoPostal: document.getElementById("cliente-codigo-postal"),
+        alcaldiaMunicipio: document.getElementById("cliente-municipio"),
+        estadoCliente: document.getElementById("cliente-estado")
     };
 
     // =====================================
@@ -919,11 +902,11 @@ async function inicializarModuloClientes() {
         const celdaNombre = document.createElement("td");
         celdaNombre.appendChild(informacion);
 
-        const celdaTipo = document.createElement("td");
-        celdaTipo.textContent = "—";
+        // const celdaTipo = document.createElement("td");
+        // celdaTipo.textContent = "—";
 
-        const celdaRfc = document.createElement("td");
-        celdaRfc.textContent = "—";
+        // const celdaRfc = document.createElement("td");
+        // celdaRfc.textContent = "—";
 
         const celdaTelefono = document.createElement("td");
         celdaTelefono.textContent =
@@ -995,7 +978,14 @@ async function inicializarModuloClientes() {
     function actualizarIndicadores() {
         const total = clientes.length;
         const indicadorTotal = document.getElementById("total-clientes");
+        const indicadorActivos = document.getElementById("clientes-activos");
         const contador = document.getElementById("contador-clientes");
+
+        if (indicadorActivos) {
+            indicadorActivos.textContent = clientes.filter(
+                cliente => (cliente.estadoCliente || "Activo") === "Activo"
+            ).length;
+        }
 
         if (indicadorTotal) {
             indicadorTotal.textContent = total;
@@ -1015,7 +1005,17 @@ async function inicializarModuloClientes() {
             ? buscar.value.trim().toLowerCase()
             : "";
 
+        const selectorEstado = document.getElementById("filtro-estado-cliente");
+        const estadoElegido = selectorEstado ? selectorEstado.value : "";
+
         const filtrados = clientes.filter(cliente => {
+            if (
+                estadoElegido &&
+                (cliente.estadoCliente || "Activo") !== estadoElegido
+            ) {
+                return false;
+            }
+
             const valores = [
                 obtenerNombreCompleto(cliente),
                 cliente.correo || "",
@@ -1044,8 +1044,14 @@ async function inicializarModuloClientes() {
         actualizarIndicadores();
     }
 
+    const filtroEstado = document.getElementById("filtro-estado-cliente");
+
     if (buscar) {
         buscar.addEventListener("input", renderizarClientes);
+    }
+
+    if (filtroEstado) {
+        filtroEstado.addEventListener("change", renderizarClientes);
     }
 
     // =====================================
@@ -1064,6 +1070,8 @@ async function inicializarModuloClientes() {
         campos.numero.value = cliente.numero || "";
         campos.colonia.value = cliente.colonia || "";
         campos.codigoPostal.value = cliente.codigoPostal || "";
+        campos.alcaldiaMunicipio.value = cliente.alcaldiaMunicipio || "";
+        campos.estadoCliente.value = cliente.estadoCliente || "Activo";
 
         establecerTelefonos(cliente.telefonos || []);
     }
@@ -1283,6 +1291,8 @@ async function inicializarModuloClientes() {
             numero: campos.numero.value.trim(),
             colonia: campos.colonia.value.trim(),
             codigoPostal,
+            alcaldiaMunicipio: campos.alcaldiaMunicipio.value.trim(),
+            estadoCliente: campos.estadoCliente.value,
             telefonos
         };
 
@@ -1294,6 +1304,7 @@ async function inicializarModuloClientes() {
                 numero: datos.numero,
                 colonia: datos.colonia,
                 codigoPostal: datos.codigoPostal,
+                alcaldiaMunicipio: datos.alcaldiaMunicipio,
                 telefonos: datos.telefonos
             }
             : datos;
@@ -1408,7 +1419,6 @@ async function inicializarModuloClientes() {
     // =====================================
     // CARGA INICIAL DESDE EL BACKEND
     // =====================================
-
     cuerpoTabla.innerHTML = `
         <tr>
             <td colspan="4">Cargando clientes...</td>
@@ -1418,7 +1428,6 @@ async function inicializarModuloClientes() {
     try {
         clientes = await obtenerClientesAPI();
         renderizarClientes();
-
     } catch (error) {
         console.error("Error al cargar los clientes:", error);
 

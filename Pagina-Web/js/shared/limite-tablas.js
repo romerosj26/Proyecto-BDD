@@ -88,8 +88,13 @@ export function limitarTabla(cuerpo) {
 
     function aplicar() {
 
-        const filas = Array.from(cuerpo.children);
+        const todas = Array.from(cuerpo.children);
+        const filas = todas.filter(fila => !fila.hidden);
         const total = filas.length;
+
+        todas.forEach(fila => {
+            if (fila.hidden) fila.style.display = "none";
+        });
 
         const porPagina = filasPorPagina === Infinity
             ? Math.max(total, 1)
@@ -140,6 +145,17 @@ export function limitarTabla(cuerpo) {
     // Solo se observa el alta/baja de filas; los cambios de estilo
     // que hace esta función no la vuelven a disparar.
     new MutationObserver(aplicar).observe(cuerpo, { childList: true });
+
+    // Cuando un buscador oculta o muestra filas (atributo hidden),
+    // se vuelve a paginar sobre todos los resultados y se regresa a la página 1.
+    new MutationObserver(() => {
+        pagina = 0;
+        aplicar();
+    }).observe(cuerpo, {
+        attributes: true,
+        subtree: true,
+        attributeFilter: ["hidden"]
+    });
 
     aplicar();
 }

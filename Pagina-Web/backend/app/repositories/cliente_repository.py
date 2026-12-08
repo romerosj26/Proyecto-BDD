@@ -21,6 +21,8 @@ def _obtener_cliente(cursor, id_cliente):
             c.numero,
             c.colonia,
             c.codigopostal AS codigo_postal,
+            c.alcaldiamunicipio AS alcaldia_municipio,
+            c.estadocliente AS estado_cliente,
 
             ARRAY(
                 SELECT tc.telefono
@@ -55,6 +57,8 @@ def obtener_todos():
             c.numero,
             c.colonia,
             c.codigopostal AS codigo_postal,
+            c.alcaldiamunicipio AS alcaldia_municipio,
+            c.estadocliente AS estado_cliente,
 
             ARRAY(
                 SELECT tc.telefono
@@ -104,9 +108,11 @@ def crear_cliente(datos):
             calle,
             numero,
             colonia,
-            codigopostal
+            codigopostal,
+            alcaldiamunicipio,
+            estadocliente
         )
-        VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+        VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
         RETURNING idcliente;
     """
 
@@ -132,7 +138,9 @@ def crear_cliente(datos):
                     datos["calle"],
                     datos["numero"],
                     datos["colonia"],
-                    datos["codigo_postal"]
+                    datos["codigo_postal"],
+                    datos["alcaldia_municipio"],
+                    datos.get("estado_cliente") or "Activo"
                 )
             )
 
@@ -167,7 +175,9 @@ def actualizar_cliente(id_cliente, datos):
         "calle": "calle",
         "numero": "numero",
         "colonia": "colonia",
-        "codigo_postal": "codigopostal"
+        "codigo_postal": "codigopostal",
+        "alcaldia_municipio": "alcaldiamunicipio",
+        "estado_cliente": "estadocliente"
     }
 
     with obtener_conexion() as conexion:

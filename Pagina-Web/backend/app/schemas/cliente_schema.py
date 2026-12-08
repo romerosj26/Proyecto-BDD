@@ -1,5 +1,6 @@
 
 import re
+from typing import Literal
 
 from pydantic import (
     BaseModel,
@@ -27,6 +28,9 @@ class ClienteRespuesta(BaseModel):
     numero: str
     colonia: str
     codigo_postal: str
+
+    alcaldia_municipio: str
+    estado_cliente: str
 
     telefonos: list[str]
 
@@ -65,6 +69,13 @@ class ClienteCrear(BaseModel):
         max_length=5
     )
 
+    alcaldia_municipio: str = Field(
+        min_length=1,
+        max_length=60
+    )
+
+    estado_cliente: Literal["Activo", "Inactivo"] = "Activo"
+
     telefonos: list[str] = Field(default_factory=list)
 
     @field_validator(
@@ -74,7 +85,8 @@ class ClienteCrear(BaseModel):
         "correo",
         "calle",
         "numero",
-        "colonia"
+        "colonia",
+        "alcaldia_municipio"
     )
     @classmethod
     def quitar_espacios(cls, valor):
@@ -191,6 +203,14 @@ class ClienteActualizar(BaseModel):
         max_length=5
     )
 
+    alcaldia_municipio: str | None = Field(
+        default=None,
+        min_length=1,
+        max_length=60
+    )
+
+    estado_cliente: Literal["Activo", "Inactivo"] | None = None
+
     telefonos: list[str] | None = None
 
     @field_validator(
@@ -200,7 +220,8 @@ class ClienteActualizar(BaseModel):
         "correo",
         "calle",
         "numero",
-        "colonia"
+        "colonia",
+        "alcaldia_municipio"
     )
     @classmethod
     def quitar_espacios(cls, valor):
