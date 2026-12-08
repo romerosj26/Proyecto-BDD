@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, practica9-12]
+
+jobs:
+  base-de-datos:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: ci_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGHOST: localhost
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ci_password
+      POSTGRES_DB: ProyectoBDD
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enlazar las rutas que usan los scripts
+        run: |
+          sudo ln -s "$PWD/initdb" /initdb
+          sudo ln -s "$PWD/proyecto-propio/sql" /sql
+          sudo ln -s "$PWD/proyecto-propio/datos" /datos
+          sudo ln -s "$PWD/migraciones" /migraciones
+          sudo ln -s "$PWD/practica9-12/migraciones" /migraciones912
+          sudo ln -s "$PWD/Pagina-Web/backend/migrations" /web
+
+      - name: Reconstruir el esquema y cargar los datos desde los scripts versionados
+        run: bash scripts/construir-base.sh
+
+      - name: Verificar una consulta
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -d "$POSTGRES_DB" -tA -c "SELECT count(*) > 1000 FROM vehiculo" | grep -qx t
+          psql -X -v ON_ERROR_STOP=1 -d "$POSTGRES_DB" -f practica9-12/consultas/09-correlacionada-exists.sql
+
+      - name: Consultas y pruebas completas
+        run: RAIZ="$PWD" bash scripts/ejecutar.sh
