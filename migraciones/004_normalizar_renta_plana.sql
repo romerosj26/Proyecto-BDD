@@ -5,9 +5,11 @@ SELECT DISTINCT p.numeroEmpleado, p.nombreEmpleado, p.apellidoPaternoEmpleado, p
 FROM rentaPlana p
 WHERE NOT EXISTS (SELECT 1 FROM empleado e WHERE e.numeroEmpleado = p.numeroEmpleado);
 
-INSERT INTO cliente (nombre, apellidoPaterno, apellidoMaterno, correo, calle, numero, colonia, codigoPostal)
+INSERT INTO cliente (nombre, apellidoPaterno, apellidoMaterno, correo, calle, numero, colonia, codigoPostal,
+                     alcaldiaMunicipio, estadoCliente)
 SELECT DISTINCT p.nombreCliente, p.apellidoPaternoCliente, p.apellidoMaternoCliente, p.correoCliente,
-       p.calleCliente, p.numeroCliente, p.coloniaCliente, p.codigoPostalCliente
+       p.calleCliente, p.numeroCliente, p.coloniaCliente, p.codigoPostalCliente,
+       p.alcaldiaMunicipioCliente, p.estadoCliente
 FROM rentaPlana p
 WHERE NOT EXISTS (SELECT 1 FROM cliente c WHERE c.correo = p.correoCliente);
 

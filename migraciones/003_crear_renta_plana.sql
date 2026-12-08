@@ -16,6 +16,8 @@ CREATE TABLE rentaPlana (
     numeroCliente           VARCHAR(10)   NOT NULL,
     coloniaCliente          VARCHAR(60)   NOT NULL,
     codigoPostalCliente     CHAR(5)       NOT NULL,
+	alcaldiamunicipiocliente       VARCHAR(60),
+    estadoCliente                  VARCHAR(10)   NOT NULL,
     numeroEmpleado          VARCHAR(20)   NOT NULL,
     nombreEmpleado          VARCHAR(60)   NOT NULL,
     apellidoPaternoEmpleado VARCHAR(60)   NOT NULL,
