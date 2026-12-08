@@ -1,0 +1,5 @@
+*
+!Pagina-Web
+Pagina-Web/backend/.env
+Pagina-Web/backend/.venv
+**/__pycache__

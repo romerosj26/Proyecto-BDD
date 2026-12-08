@@ -15,8 +15,9 @@ services:
       - ./proyecto-propio/datos:/datos:ro
       - ./migraciones:/migraciones:ro
       - ./Pagina-Web/backend/migrations:/web:ro
+      - ./practica9-12/migraciones:/migraciones912:ro
     healthcheck:
-      test: ["CMD-SHELL", "psql -U $$POSTGRES_USER -d $$POSTGRES_DB -tAc 'SELECT count(*) FROM usuario' 2>/dev/null | grep -qE '^[0-9]'"]
+      test: ["CMD-SHELL", "psql -U $$POSTGRES_USER -d $$POSTGRES_DB -tAc \"SELECT NOT has_table_privilege('rol_aplicacion', 'renta', 'INSERT')\" 2>/dev/null | grep -qx t"]
       interval: 3s
       timeout: 5s
       retries: 40
@@ -30,9 +31,31 @@ services:
     env_file: .env.example
     volumes:
       - ./consultas:/app/consultas:ro
+      - ./practica9-12:/app/practica9-12:ro
       - ./scripts:/app/scripts:ro
       - ./relax:/app/relax
+      - ./initdb:/initdb:ro
+      - ./proyecto-propio/sql:/sql:ro
+      - ./proyecto-propio/datos:/datos:ro
+      - ./migraciones:/migraciones:ro
+      - ./Pagina-Web/backend/migrations:/web:ro
+      - ./practica9-12/migraciones:/migraciones912:ro
     entrypoint: ["bash", "/app/scripts/ejecutar.sh"]
+
+  cargar-nube:
+    image: postgres:16
+    profiles: ["nube"]
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-}
+      RECREAR: ${RECREAR:-0}
+    volumes:
+      - ./scripts:/app/scripts:ro
+      - ./initdb:/initdb:ro
+      - ./proyecto-propio/sql:/sql:ro
+      - ./proyecto-propio/datos:/datos:ro
+      - ./migraciones:/migraciones:ro
+      - ./Pagina-Web/backend/migrations:/web:ro
+    entrypoint: ["bash", "/app/scripts/cargar-nube.sh"]
 
 volumes:
   pgdata:

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: concesionaria-ipn
+    runtime: docker
+    plan: free
+    healthCheckPath: /salud
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: JWT_EXPIRE_MINUTES
+        value: "30"

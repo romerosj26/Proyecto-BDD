@@ -151,8 +151,8 @@ ORDER BY vv.precioventa DESC, v.vin;
 ```text
         vin        | marca  |      modelo      | precioventa
 -------------------+--------+------------------+-------------
- SYN00000000000587 | Kia    | Sportage Híbrida |   894200.00
- SYN00000000000788 | Nissan | Sentra           |   518100.00
+ 5FNRL5H29EB018166 | Kia    | Sportage Híbrida |   894200.00
+ JTDKB20U553110064 | Nissan | Sentra           |   518100.00
 ```
 
 **Por qué es correcto:** BETWEEN incluye los dos extremos y IN equivale a una cadena de OR: se reescribió con >=, <= y OR, y el conteo coincide.
@@ -452,20 +452,20 @@ ORDER BY d.idventa NULLS LAST, v.vin;
 ```text
         vin        |     marca     |      modelo      | precioventa | idventa
 -------------------+---------------+------------------+-------------+---------
- SYN00000000000008 | Audi          | A3 Sportback     |   729900.00 |       1
- SYN00000000000083 | BMW           | Serie 4 Coupé    |  1624900.00 |       2
- SYN00000000000153 | Changan       | Eado Plus iDD    |   499900.00 |       3
- SYN00000000000227 | Chirey        | Tiggo 2 Pro      |   364900.00 |       4
- SYN00000000000298 | Ford          | F-150            |  1208500.00 |       4
- SYN00000000000365 | Geely         | GX3 Pro          |   329990.00 |       5
- SYN00000000000444 | Hyundai       | Creta Grand      |   566200.00 |       6
- SYN00000000000521 | Jeep          | JT               |  1149900.00 |       7
- SYN00000000000587 | Kia           | Sportage Híbrida |   894200.00 |       8
- SYN00000000000654 | Mercedes-Benz | Clase G          |  4999000.00 |       9
- SYN00000000000722 | MINI          | Cooper 5 Puertas |   723000.00 |       9
- SYN00000000000788 | Nissan        | Sentra           |   518100.00 |      10
- SYN00000000000854 | Porsche       | Cayenne          |  2568000.00 |      11
- SYN00000000000921 | Ram           | 5500             |  1523700.00 |      12
+ JM1BJ225220625089 | Audi          | A3 Sportback     |   729900.00 |       1
+ 3FA6P0K91ER235764 | BMW           | Serie 4 Coupé    |  1624900.00 |       2
+ 1FTYR82E6SVA62847 | Changan       | Eado Plus iDD    |   499900.00 |       3
+ 3GYEK63N42G240946 | Chirey        | Tiggo 2 Pro      |   364900.00 |       4
+ 1HSHBATR2TH228446 | Ford          | F-150            |  1208500.00 |       4
+ 1D7HA16N94J263148 | Geely         | GX3 Pro          |   329990.00 |       5
+ 1C3CCBBB8DN734428 | Hyundai       | Creta Grand      |   566200.00 |       6
+ 2G1WG5E34D1242251 | Jeep          | JT               |  1149900.00 |       7
+ 5FNRL5H29EB018166 | Kia           | Sportage Híbrida |   894200.00 |       8
+ 1FADP3K22DL138968 | Mercedes-Benz | Clase G          |  4999000.00 |       9
+ 1G6AD4788D9243233 | MINI          | Cooper 5 Puertas |   723000.00 |       9
+ JTDKB20U553110064 | Nissan        | Sentra           |   518100.00 |      10
+ 3D7KS29A28G195624 | Porsche       | Cayenne          |  2568000.00 |      11
+ 4T4BF3EK6BR203684 | Ram           | 5500             |  1523700.00 |      12
 ... (se muestran 14 de 16 filas)
 ```
 
@@ -588,11 +588,11 @@ ORDER BY vv.precioventa DESC;
 ```text
         vin        |     marca     |    modelo     | precioventa
 -------------------+---------------+---------------+-------------
- SYN00000000000654 | Mercedes-Benz | Clase G       |  4999000.00
- SYN00000000000854 | Porsche       | Cayenne       |  2568000.00
- SYN00000000001066 | Toyota        | Tundra        |  1660500.00
- SYN00000000000083 | BMW           | Serie 4 Coupé |  1624900.00
- SYN00000000000921 | Ram           | 5500          |  1523700.00
+ 1FADP3K22DL138968 | Mercedes-Benz | Clase G       |  4999000.00
+ 3D7KS29A28G195624 | Porsche       | Cayenne       |  2568000.00
+ 1N4AL2AP8CC185278 | Toyota        | Tundra        |  1660500.00
+ 3FA6P0K91ER235764 | BMW           | Serie 4 Coupé |  1624900.00
+ 4T4BF3EK6BR203684 | Ram           | 5500          |  1523700.00
 ```
 
 **Por qué es correcto:** La subconsulta devuelve una sola fila (el promedio). Se comprobó con la condición equivalente precio × n > suma, sin usar AVG.

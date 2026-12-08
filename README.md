@@ -1,4 +1,6 @@
-# Concesionaria database: Practices 6, 7 and 8
+# Concesionaria database: Practices 6 to 12
+
+![CI](https://github.com/romerosj26/Proyecto-BDD/actions/workflows/ci.yml/badge.svg)
 
 Start everything with one command from the repository root (no prompts, no extra setup):
 
@@ -8,29 +10,46 @@ docker compose up --abort-on-container-exit --exit-code-from runner
 
 What you should see, in this order:
 
-1. PostgreSQL 16 starts and runs the init scripts in `initdb/`: baseline schema, migration 002, the project's own import scripts (`importar_vehiculos.sql`, `importar_clientes.sql`, `importar_empleados.sql`, `importar_telefonos.sql`, `importar_ofertas_venta.sql`), migration 003 (creates the denormalized `rentaPlana`), `importar_rentas_historicas.sql`, migration 004 (moves its rows into the normalized tables and drops it), `importar_ventas.sql` and `importar_inspecciones.sql`.
-2. The `runner` service prints the row count of every table.
-3. For each of the 13 team queries and the 3 individual queries, it prints the question, the relational algebra expression and the result, followed by `equivalencia | 0` (the SQL and the literal translation of the algebra return the same rows).
-4. It regenerates `relax/grupo.txt` from the database (`187 filas en 10 relaciones`) and ends with `Todas las consultas coinciden con su traduccion literal del algebra.` and exit code 0.
+1. PostgreSQL 16 starts and runs the init scripts in `initdb/` (baseline schema, the numbered migrations 002 to 004, the project's own imports, the users import, and the Practice 9-12 migrations 005 to 011 in `practica9-12/migraciones/`).
+2. **Step 1.** The `runner` service drops and recreates the database (`DROP DATABASE` and `CREATE DATABASE`), runs every script again in order, does it a second time, and prints the row count of every table.
+3. **Step 2.** The 13 team queries and 3 individual queries of Practices 6 to 8: question, relational algebra, result, and `equivalencia | 0`.
+4. **Step 3.** The 28 team queries and the 3 individual queries of Practices 10 and 11 in `practica9-12/consultas/`, in order, each with its question and result, checked against the row count written in the file.
+5. **Step 4.** The tests in `practica9-12/pruebas/`: views, triggers, stored procedures, permissions, batch edit with transaction, and the relational calculus expressions compared with their SQL. Any failure ends the run with exit code 1.
+6. It regenerates `relax/grupo.txt` from the database (`180 filas en 10 relaciones`) and ends with `Todas las consultas y todas las pruebas pasaron.` and exit code 0.
 
 Requirements: Docker Engine with Docker Compose v2. Nothing else needs to be installed.
 
+## Keep the database running
+
+After the run above, start only the database (with all tables, data, views, indexes, triggers and procedures already loaded) and leave it running:
+
+```bash
+docker compose up -d db
+docker exec -it pg-proyectoBDD psql -U postgres -d ProyectoBDD
+```
+
+The database `ProyectoBDD` is published on `localhost:5432` (user `postgres`, password in `.env.example`).
+
 ## Details
 
-- **Credentials:** test-only values in `.env.example` (never real ones). The database is not published on a host port.
+- **Credentials:** test-only values in `.env.example` and in `practica9-12/migraciones/005_roles_y_permisos_base.sql` (roles `app_carga`, `usr_consulta` and `usr_admin`); never real ones.
 - **Persistence:** data lives in the named volume `pgdata` and survives `docker compose down` and restarts. The init scripts only run when the volume is empty. To start from scratch: `docker compose down -v`.
-- **Init scripts:** `initdb/` is mounted into `/docker-entrypoint-initdb.d`, so they run by themselves in numeric order. `initdb/05-copiar-datos.sh` copies the CSV files of `proyecto-propio/datos/` to `/tmp`, where the import scripts read them with `\copy`. The same scripts are used to load a local database by hand.
-- **Data:** vehicles come from the project's own catalog (`vehiculos_para_importar.csv`, built from `practica4/datos/precios-autos-nuevos-mexico.csv`) and clients from `clientes.csv`. Employees, phones, sale offers, historical rentals and sales are test data written by `proyecto-propio/datos/generar_datos.py` (fixed random seed, example.com e-mail addresses, fictitious phone numbers). Inspections are derived from the rentals by `importar_inspecciones.sql`. None of these are real people.
-- **Relational algebra queries:** `consultas/*.sql`; the algebra, RelaX screenshots and explanations are in `algebra.md`. The RelaX group is `relax/grupo.txt`, regenerated with `bash relax/exportar-grupo.sh`.
-- **Normalization:** `normalizacion.md`. Numbered migrations are in `migraciones/`.
+- **Init scripts:** `initdb/` is mounted into `/docker-entrypoint-initdb.d`. `initdb/05-copiar-datos.sh` copies the CSV files of `proyecto-propio/datos/` to `/tmp`, where the import scripts read them with `\copy`. `scripts/construir-base.sh` runs the same scripts in the same order after dropping the database; it is what Step 1 and the CI workflow use.
+- **Data:** vehicles come from the project's own catalog and clients from `clientes.csv`. Employees, users, phones, sale offers, historical rentals and sales are test data (fixed random seed, example.com addresses, fictitious phone numbers and password hashes). None of these are real people.
+- **Schema changes:** every change is a numbered migration: `migraciones/` (002 to 004, Practices 6 to 8) and `practica9-12/migraciones/` (005 roles, 006 views, 007 indexes, 008 audit table and triggers, 009 archive tables, 010 stored procedures, 011 permissions on procedures).
+- **Practices 6 to 8:** `normalizacion.md`, `algebra.md`, `consultas/`, `relax/`.
+- **Practices 9 to 12** (in `practica9-12/`): `calculo.md` (tuple and domain calculus), `consultas.md` and `consultas/`, `portabilidad.md` (second DBMS: SQLite), `rendimiento.md` and `rendimiento/rendimiento.sql` (index effect; run it with `docker exec -i pg-proyectoBDD psql -U postgres -d ProyectoBDD < practica9-12/rendimiento/rendimiento.sql`), `disparadores.md`, `procedimientos.md`, `permisos.md`, `pruebas/`, and `integrantes/` for the individual files.
+- **Continuous integration:** `.github/workflows/ci.yml` runs on every pull request with a PostgreSQL 16 service: it rebuilds the schema from the versioned scripts, loads the test data, checks a query, and runs all the queries and tests.
+
+## Clean-clone test
+
+Practices 6 to 8: tested on 2026-12-02 from a fresh clone of branch `Practica6-8` at commit `b2ff006` with `docker compose up --abort-on-container-exit --exit-code-from runner`. All 16 queries returned `equivalencia | 0`, `relax/grupo.txt` was regenerated (187 rows in 10 relations) and the run ended with exit code 0.
 
 ## Use of generative AI
 
-Claude (Anthropic) helped draft`, the migrations, the import scripts, the SQL queries, the RelaX export script, the test data generator. The team reviewed the material, ran it, and is responsible for it. The earlier practices were assisted by Gemini (Google), as declared in section 5 below.
+Claude (Anthropic) helped draft the migrations (002 to 011), the import scripts, the SQL queries and tests, the RelaX export script, the test data generator, `scripts/`. The team reviewed the material, ran it, and is responsible for it. The results reported in the documents are the ones the database returned. The earlier practices were assisted by Gemini (Google), as declared in section 5 below.
 
 ---
-
-
 
 # Proyecto-BDD
 

@@ -9,7 +9,7 @@ Registra una venta con una o más unidades. **Toca** `venta`, `detalleventa` y, 
 **Llamada exitosa** (dos vehículos disponibles, 5 % de descuento):
 
 ```sql
-CALL sp_registrar_venta('guadalupe.garcia1@example.com', 'EMP-001', ARRAY['SYN00000000000988', 'SYN00000000001066'], 5);
+CALL sp_registrar_venta('guadalupe.garcia1@example.com', 'EMP-001', ARRAY['5J8TB3H51EL003067', '1N4AL2AP8CC185278'], 5);
 ```
 
 ```text
@@ -22,11 +22,11 @@ Una venta y dos líneas nuevas; el total de la venta quedó en la suma de los pr
 **Llamada rechazada** (la segunda línea es un vehículo ya vendido; la venta y la primera línea ya estaban insertadas cuando falló):
 
 ```sql
-CALL sp_registrar_venta('guadalupe.garcia1@example.com', 'EMP-001', ARRAY['SYN00000000000988', 'SYN00000000000008'], 0);
+CALL sp_registrar_venta('guadalupe.garcia1@example.com', 'EMP-001', ARRAY['5J8TB3H51EL003067', 'JM1BJ225220625089'], 0);
 ```
 
 ```text
-ERROR:  El vehiculo con VIN SYN00000000000008 no esta disponible (estado: Vendido).
+ERROR:  El vehiculo con VIN JM1BJ225220625089 no esta disponible (estado: Vendido).
 antes:   venta=12 detalleventa=14 renta(Activa)=3 renta(Finalizada)=12 inspeccionrenta=27
 despues: venta=12 detalleventa=14 renta(Activa)=3 renta(Finalizada)=12 inspeccionrenta=27
 ```

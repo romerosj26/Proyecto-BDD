@@ -65,12 +65,12 @@ ORDER BY marca, modelo, VIN;
 
 | vin | marca | modelo | anio | precioventa | estadoinventario |
 |---|---|---|---|---|---|
-| SYN00000000000153 | Changan | Eado Plus iDD | 2026 | 499900.00 | Vendido |
-| SYN00000000000227 | Chirey | Tiggo 2 Pro | 2026 | 364900.00 | Vendido |
-| SYN00000000000365 | Geely | GX3 Pro | 2026 | 329990.00 | Vendido |
-| SYN00000000000444 | Hyundai | Creta Grand | 2027 | 566200.00 | Vendido |
-| SYN00000000000788 | Nissan | Sentra | 2026 | 518100.00 | Vendido |
-| SYN00000000000988 | Suzuki | Dzire | 2027 | 364990.00 | Disponible |
+| 1FTYR82E6SVA62847 | Changan | Eado Plus iDD | 2026 | 499900.00 | Vendido |
+| 3GYEK63N42G240946 | Chirey | Tiggo 2 Pro | 2026 | 364900.00 | Vendido |
+| 1D7HA16N94J263148 | Geely | GX3 Pro | 2026 | 329990.00 | Vendido |
+| 1C3CCBBB8DN734428 | Hyundai | Creta Grand | 2027 | 566200.00 | Vendido |
+| JTDKB20U553110064 | Nissan | Sentra | 2026 | 518100.00 | Vendido |
+| 5J8TB3H51EL003067 | Suzuki | Dzire | 2027 | 364990.00 | Disponible |
 
 **Equivalencia comprobada:** la consulta SQL y la traducción literal de cada asignación del álgebra devuelven las mismas filas (0 filas distintas en `EXCEPT` en ambos sentidos).
 
