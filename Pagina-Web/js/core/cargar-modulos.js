@@ -1,4 +1,5 @@
 import { limitarTablas } from "../shared/limite-tablas.js";
+import { activarSelectoresBuscables } from "../shared/selector-buscable.js";
 
 const contenedorModulo = document.getElementById("contenedor-modulo");
 
@@ -101,7 +102,7 @@ async function cargarHtmlModulo(modulo) {                                       
 
     // Máximo 8 filas por página en las tablas del módulo.
     limitarTablas(seccion);
-
+    activarSelectoresBuscables(seccion);
     return seccion;
 }
 
