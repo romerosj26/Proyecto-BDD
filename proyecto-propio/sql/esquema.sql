@@ -229,3 +229,6 @@ INSERT INTO configuracion (idconfiguracion)
 VALUES (1)
 ON CONFLICT (idconfiguracion) DO NOTHING;
 
+ALTER TABLE cliente
+ADD COLUMN alcaldiaMunicipio VARCHAR(60)   NOT NULL,
+ADD COLUMN estadoCliente VARCHAR(10) NOT NULL;

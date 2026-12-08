@@ -19,6 +19,8 @@ CREATE TEMP TABLE staging_renta (
     numerocliente TEXT,
     coloniacliente TEXT,
     codigopostalcliente TEXT,
+    alcaldiaMunicipioCliente TEXT,
+    estadoCliente TEXT,
     numeroempleado TEXT,
     nombreempleado TEXT,
     apellidopaternoempleado TEXT,
@@ -51,6 +53,7 @@ BEGIN
             OR estado NOT IN ('Reservada', 'Activa', 'Finalizada', 'Cancelada')
             OR correocliente IS NULL OR TRIM(correocliente) = ''
             OR codigopostalcliente !~ '^[0-9]{5}$'
+            OR estadoCliente NOT IN ('Activo', 'Inactivo')
             OR numeroempleado IS NULL OR TRIM(numeroempleado) = ''
             OR anio !~ '^[0-9]{4}$'
             OR kilometraje !~ '^[0-9]+$'
@@ -78,7 +81,7 @@ WITH insertadas AS (
     INSERT INTO rentaplana (
         vin, fechahorainicio, fechahoradevprevista, fechahoradevreal, tarifaaplicada, importetotal, estado,
         correocliente, nombrecliente, apellidopaternocliente, apellidomaternocliente, callecliente,
-        numerocliente, coloniacliente, codigopostalcliente, numeroempleado, nombreempleado,
+        numerocliente, coloniacliente, codigopostalcliente, alcaldiaMunicipioCliente, estadoCliente,  numeroempleado, nombreempleado,
         apellidopaternoempleado, telefonoempleado, correoempleado, marca, modelo, anio, color,
         kilometraje, categoria, tarifadiaria
     )
@@ -86,7 +89,7 @@ WITH insertadas AS (
         vin, fechahorainicio::TIMESTAMP, fechahoradevprevista::TIMESTAMP,
         NULLIF(fechahoradevreal, '')::TIMESTAMP, tarifaaplicada::NUMERIC(10,2), importetotal::NUMERIC(12,2), estado,
         correocliente, nombrecliente, apellidopaternocliente, NULLIF(apellidomaternocliente, ''), callecliente,
-        numerocliente, coloniacliente, codigopostalcliente, numeroempleado, nombreempleado,
+        numerocliente, coloniacliente, codigopostalcliente, alcaldiaMunicipioCliente, estadoCliente, numeroempleado, nombreempleado,
         apellidopaternoempleado, telefonoempleado, correoempleado, marca, modelo, anio::SMALLINT, color,
         kilometraje::INTEGER, categoria, tarifadiaria::NUMERIC(10,2)
     FROM staging_renta

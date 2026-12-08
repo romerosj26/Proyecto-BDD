@@ -60,7 +60,7 @@ empleados = []
 for i in range(10):
     n, p, m = persona(i + 40)
     empleados.append([f"EMP-{i + 1:03d}", n, p, m,
-                      f"55550{i + 1:05d}"[:10], f"{sin_acentos(n)}.{sin_acentos(p)}@automeri.example"])
+                      f"55550{i + 1:05d}"[:10], f"{sin_acentos(n)}.{sin_acentos(p)}@concesionaria.com"])
 
 # clientes (22): 18 directos, 4 solo en el archivo plano
 clientes = []

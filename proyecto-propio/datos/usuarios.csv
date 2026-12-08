@@ -1,0 +1,2 @@
+numeroEmpleado,nombreUsuario,passwordHash,rol,activo
+EMP-011,romerosj,"$argon2id$v=19$m=65536,t=3,p=4$S4qc/Vu9a0hI+ChXB6iTFw$U25hkA2BfOlZABb9nycGlq49BjHOdiOLklBXF7GZ39k",Administrador,true

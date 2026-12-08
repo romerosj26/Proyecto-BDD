@@ -9,10 +9,12 @@ CREATE TEMP TABLE staging_cliente (
     calle VARCHAR(80),
     numero VARCHAR(10),
     colonia VARCHAR(60),
-    codigoPostal CHAR(5)
+    codigoPostal CHAR(5),
+    alcaldiaMunicipio VARCHAR(60),
+    estado VARCHAR(10)
 );
 
-\copy staging_cliente (correo, nombre, apellidoPaterno, apellidoMaterno, calle, numero, colonia, codigoPostal) FROM '/tmp/clientes.csv' WITH (FORMAT CSV, HEADER TRUE, ENCODING 'UTF8')
+\copy staging_cliente (correo, nombre, apellidoPaterno, apellidoMaterno, calle, numero, colonia, codigoPostal, alcaldiaMunicipio, estado) FROM '/tmp/clientes.csv' WITH (FORMAT CSV, HEADER TRUE, ENCODING 'UTF8')
 
 INSERT INTO cliente (
     nombre,
@@ -22,7 +24,9 @@ INSERT INTO cliente (
     calle,
     numero,
     colonia,
-    codigoPostal
+    codigoPostal,
+    alcaldiaMunicipio,
+    estadoCliente
 )
 SELECT
     TRIM(nombre),
@@ -32,7 +36,9 @@ SELECT
     TRIM(calle),
     TRIM(numero),
     TRIM(colonia),
-    TRIM(codigoPostal)
+    TRIM(codigoPostal),
+    TRIM(alcaldiaMunicipio),
+    TRIM(estado)
 FROM staging_cliente
 ON CONFLICT (correo) DO UPDATE SET
     nombre = EXCLUDED.nombre,
@@ -41,10 +47,12 @@ ON CONFLICT (correo) DO UPDATE SET
     calle = EXCLUDED.calle,
     numero = EXCLUDED.numero,
     colonia = EXCLUDED.colonia,
-    codigoPostal = EXCLUDED.codigoPostal;
+    codigoPostal = EXCLUDED.codigoPostal,
+    alcaldiaMunicipio = EXCLUDED.alcaldiaMunicipio,
+    estadoCliente = EXCLUDED.estadoCliente;
 
 COMMIT;
 
-SELECT idcliente, nombre, apellidoPaterno, apellidoMaterno, correo, codigoPostal
+SELECT idcliente, nombre, apellidoPaterno, apellidoMaterno, correo, codigoPostal, alcaldiaMunicipio, estadoCliente
 FROM cliente
 ORDER BY idcliente;
