@@ -1,0 +1,228 @@
+group: Concesionaria
+
+cliente = {
+    idCliente:number, nombre:string, apellidoPaterno:string, apellidoMaterno:string, correo:string, calle:string, numero:string, colonia:string, codigoPostal:string
+    1, 'Guadalupe', 'García', 'Salazar', 'guadalupe.garcia1@example.com', 'Av. Insurgentes', '10', 'Roma Norte', '06700'
+    2, 'Miguel', 'Ramírez', 'Medina', 'miguel.ramirez2@example.com', 'Av. Universidad', '47', 'Condesa', '06140'
+    3, 'Paola', 'Reyes', 'Campos', 'paola.reyes3@example.com', 'Av. Revolución', '84', 'Del Valle Centro', '03100'
+    4, 'Iván', 'Silva', 'Delgado', 'ivan.silva4@example.com', 'Calle Colima', '121', 'Narvarte Poniente', '03020'
+    5, 'Karla', 'Rodríguez', 'Santos', 'karla.rodriguez5@example.com', 'Calle Orizaba', '158', 'Polanco', '11560'
+    6, 'Alejandro', 'Vázquez', null, 'alejandro.vazquez6@example.com', 'Calle Tonalá', '195', 'Coyoacán', '04000'
+    7, 'Fernanda', 'Castillo', 'Cabrera', 'fernanda.castillo7@example.com', 'Av. Chapultepec', '232', 'Santa María la Ribera', '06400'
+    8, 'Diego', 'González', 'Soto', 'diego.gonzalez8@example.com', 'Calle Durango', '269', 'Lindavista', '07300'
+    9, 'Andrea', 'Gómez', 'Rojas', 'andrea.gomez9@example.com', 'Calle Sonora', '306', 'Nápoles', '03810'
+    10, 'Sergio', 'Mendoza', 'Pineda', 'sergio.mendoza10@example.com', 'Calle Querétaro', '343', 'Juárez', '06600'
+    11, 'Natalia', 'Martínez', 'Luna', 'natalia.martinez11@example.com', 'Av. Insurgentes', '380', 'Anzures', '11590'
+    12, 'José', 'Cruz', null, 'jose.cruz12@example.com', 'Av. Universidad', '417', 'Escandón', '11800'
+    13, 'Ximena', 'Torres', 'Guerrero', 'ximena.torres13@example.com', 'Av. Revolución', '454', 'Roma Norte', '06700'
+    14, 'Ricardo', 'Hernández', 'Vega', 'ricardo.hernandez14@example.com', 'Calle Colima', '11', 'Condesa', '06140'
+    15, 'Mariana', 'Sánchez', 'Ibarra', 'mariana.sanchez15@example.com', 'Calle Orizaba', '48', 'Del Valle Centro', '03100'
+    16, 'Raúl', 'Jiménez', 'Valdez', 'raul.jimenez16@example.com', 'Calle Tonalá', '85', 'Narvarte Poniente', '03020'
+    17, 'Regina', 'Ortiz', 'Salazar', 'regina.ortiz17@example.com', 'Av. Chapultepec', '122', 'Polanco', '11560'
+    18, 'Luis', 'Pérez', null, 'luis.perez18@example.com', 'Calle Durango', '159', 'Coyoacán', '04000'
+    19, 'Jorge', 'Aguilar', 'Delgado', 'jorge.aguilar20@example.com', 'Calle Querétaro', '233', 'Lindavista', '07300'
+    20, 'Óscar', 'Flores', 'Ríos', 'oscar.flores22@example.com', 'Av. Universidad', '307', 'Juárez', '06600'
+    21, 'Renata', 'López', 'Santos', 'renata.lopez21@example.com', 'Av. Insurgentes', '270', 'Nápoles', '03810'
+    22, 'Valeria', 'Morales', 'Campos', 'valeria.morales19@example.com', 'Calle Sonora', '196', 'Santa María la Ribera', '06400'
+}
+
+empleado = {
+    idEmpleado:number, numeroEmpleado:string, nombre:string, apellidoPaterno:string, apellidoMaterno:string, telefono:string, correo:string
+    1, 'EMP-001', 'Ximena', 'Pérez', 'Rojas', '5555000001', 'ximena.perez@automeri.example'
+    2, 'EMP-002', 'Ricardo', 'Morales', null, '5555000002', 'ricardo.morales@automeri.example'
+    3, 'EMP-003', 'Mariana', 'Aguilar', 'Luna', '5555000003', 'mariana.aguilar@automeri.example'
+    4, 'EMP-004', 'Raúl', 'López', 'Navarro', '5555000004', 'raul.lopez@automeri.example'
+    5, 'EMP-005', 'Regina', 'Flores', 'Guerrero', '5555000005', 'regina.flores@automeri.example'
+    6, 'EMP-006', 'Luis', 'Ruiz', 'Vega', '5555000006', 'luis.ruiz@automeri.example'
+    7, 'EMP-007', 'Valeria', 'García', 'Ibarra', '5555000007', 'valeria.garcia@automeri.example'
+    8, 'EMP-008', 'Jorge', 'Ramírez', null, '5555000008', 'jorge.ramirez@automeri.example'
+    9, 'EMP-009', 'Renata', 'Reyes', null, '5555000009', 'renata.reyes@automeri.example'
+    10, 'EMP-010', 'Óscar', 'Silva', null, '5555000010', 'oscar.silva@automeri.example'
+}
+
+vehiculo = {
+    idVehiculo:number, VIN:string, marca:string, modelo:string, anio:number, color:string, kilometraje:number, estadoInventario:string
+    8, 'SYN00000000000008', 'Audi', 'A3 Sportback', 2026, 'Gris', 67, 'Vendido'
+    24, 'SYN00000000000024', 'Audi', 'Q2', 2026, 'Plata', 31, 'Disponible'
+    81, 'SYN00000000000081', 'BMW', 'Serie 4 Convertible', 2027, 'Rojo', 1, 'Disponible'
+    83, 'SYN00000000000083', 'BMW', 'Serie 4 Coupé', 2027, 'Gris Grafito', 39, 'Vendido'
+    122, 'SYN00000000000122', 'BYD', 'M9', 2026, 'Verde', 52, 'Disponible'
+    153, 'SYN00000000000153', 'Changan', 'Eado Plus iDD', 2026, 'Blanco', 4, 'Vendido'
+    200, 'SYN00000000000200', 'Chevrolet', 'Onix', 2026, 'Beige', 1, 'Disponible'
+    227, 'SYN00000000000227', 'Chirey', 'Tiggo 2 Pro', 2026, 'Gris Grafito', 57, 'Vendido'
+    251, 'SYN00000000000251', 'Dodge', 'Attitude', 2026, 'Plata', 79, 'Disponible'
+    257, 'SYN00000000000257', 'Fiat', 'Pulse Abarth', 2027, 'Rojo', 38, 'Disponible'
+    298, 'SYN00000000000298', 'Ford', 'F-150', 2026, 'Rojo', 52, 'Vendido'
+    365, 'SYN00000000000365', 'Geely', 'GX3 Pro', 2026, 'Blanco Perla', 55, 'Vendido'
+    444, 'SYN00000000000444', 'Hyundai', 'Creta Grand', 2027, 'Verde', 42, 'Vendido'
+    448, 'SYN00000000000448', 'Hyundai', 'Grand i10', 2027, 'Gris Grafito', 31, 'Disponible'
+    521, 'SYN00000000000521', 'Jeep', 'JT', 2026, 'Negro', 71, 'Vendido'
+    587, 'SYN00000000000587', 'Kia', 'Sportage Híbrida', 2027, 'Blanco', 44, 'Vendido'
+    593, 'SYN00000000000593', 'Lexus', 'IS', 2026, 'Negro', 12, 'Disponible'
+    595, 'SYN00000000000595', 'Lexus', 'LX', 2026, 'Gris', 16, 'Disponible'
+    654, 'SYN00000000000654', 'Mercedes-Benz', 'Clase G', 2026, 'Plata', 35, 'Vendido'
+    702, 'SYN00000000000702', 'MG', 'MG4 Electric', 2025, 'Rojo', 13, 'Disponible'
+    722, 'SYN00000000000722', 'MINI', 'Cooper 5 Puertas', 2026, 'Gris', 1, 'Vendido'
+    788, 'SYN00000000000788', 'Nissan', 'Sentra', 2026, 'Azul', 26, 'Vendido'
+    854, 'SYN00000000000854', 'Porsche', 'Cayenne', 2027, 'Gris Grafito', 39, 'Vendido'
+    869, 'SYN00000000000869', 'Porsche', 'Macan', 2026, 'Plata', 69, 'Disponible'
+    921, 'SYN00000000000921', 'Ram', '5500', 2027, 'Blanco', 32, 'Vendido'
+    988, 'SYN00000000000988', 'Suzuki', 'Dzire', 2027, 'Blanco Perla', 2, 'Disponible'
+    1066, 'SYN00000000001066', 'Toyota', 'Tundra', 2025, 'Gris', 32, 'Disponible'
+    1121, 'SYN00000000001121', 'Volvo', 'XC40', 2026, 'Verde', 44, 'Disponible'
+}
+
+telefonoCliente = {
+    idCliente:number, telefono:string
+    1, '5550100001'
+    1, '5550200001'
+    2, '5550100002'
+    3, '5550100003'
+    4, '5550100004'
+    4, '5550200004'
+    5, '5550100005'
+    6, '5550100006'
+    7, '5550100007'
+    7, '5550200007'
+    8, '5550100008'
+    9, '5550100009'
+    10, '5550100010'
+    10, '5550200010'
+    11, '5550100011'
+    12, '5550100012'
+    13, '5550100013'
+    13, '5550200013'
+    14, '5550100014'
+    15, '5550100015'
+    16, '5550100016'
+    16, '5550200016'
+    17, '5550100017'
+    18, '5550100018'
+}
+
+vehiculoVenta = {
+    idVehiculo:number, precioVenta:number, condicion:string
+    8, 729900.00, 'Nuevo'
+    83, 1624900.00, 'Nuevo'
+    153, 499900.00, 'Nuevo'
+    227, 364900.00, 'Nuevo'
+    298, 1208500.00, 'Nuevo'
+    365, 329990.00, 'Nuevo'
+    444, 566200.00, 'Nuevo'
+    521, 1149900.00, 'Nuevo'
+    587, 894200.00, 'Nuevo'
+    654, 4999000.00, 'Nuevo'
+    722, 723000.00, 'Nuevo'
+    788, 518100.00, 'Nuevo'
+    854, 2568000.00, 'Nuevo'
+    921, 1523700.00, 'Nuevo'
+    988, 364990.00, 'Nuevo'
+    1066, 1660500.00, 'Nuevo'
+}
+
+vehiculoRenta = {
+    idVehiculo:number, tarifaDiaria:number, categoria:string
+    24, 2900.00, 'Estándar'
+    81, 7150.00, 'Premium'
+    122, 3920.00, 'Estándar'
+    200, 1540.00, 'Económico'
+    251, 1800.00, 'Económico'
+    257, 2100.00, 'Económico'
+    448, 1160.00, 'Económico'
+    593, 4700.00, 'Premium'
+    595, 9840.00, 'Premium'
+    702, 2440.00, 'Estándar'
+    869, 5670.00, 'Premium'
+    1121, 3430.00, 'Estándar'
+}
+
+venta = {
+    idVenta:number, idCliente:number, idEmpleado:number, fecha:string, importeTotal:number
+    1, 1, 1, '2026-03-02', 729900.00
+    2, 6, 4, '2026-03-24', 1608651.00
+    3, 11, 7, '2026-04-15', 489902.00
+    4, 16, 10, '2026-05-07', 1526198.00
+    5, 3, 3, '2026-05-25', 329990.00
+    6, 8, 6, '2026-06-16', 560538.00
+    7, 13, 9, '2026-07-08', 1126902.00
+    8, 18, 2, '2026-07-30', 867374.00
+    9, 5, 5, '2026-08-17', 5722000.00
+    10, 10, 8, '2026-09-08', 512919.00
+    11, 15, 1, '2026-09-30', 2516640.00
+    12, 2, 4, '2026-10-22', 1477989.00
+}
+
+detalleVenta = {
+    idVenta:number, numLinea:number, idVehiculo:number, precioAplicado:number
+    1, 1, 8, 729900.00
+    2, 1, 83, 1608651.00
+    3, 1, 153, 489902.00
+    4, 1, 227, 353953.00
+    4, 2, 298, 1172245.00
+    5, 1, 365, 329990.00
+    6, 1, 444, 560538.00
+    7, 1, 521, 1126902.00
+    8, 1, 587, 867374.00
+    9, 1, 654, 4999000.00
+    9, 2, 722, 723000.00
+    10, 1, 788, 512919.00
+    11, 1, 854, 2516640.00
+    12, 1, 921, 1477989.00
+}
+
+renta = {
+    idRenta:number, idCliente:number, idEmpleado:number, idVehiculo:number, fechaHoraInicio:string, fechaHoraDevPrevista:string, fechaHoraDevReal:string, tarifaAplicada:number, importeTotal:number, estado:string
+    1, 1, 1, 448, '2026-08-03 09:00', '2026-08-05 09:00', '2026-08-05 07:00', 1160.00, 2320.00, 'Finalizada'
+    2, 5, 2, 200, '2026-08-13 10:00', '2026-08-18 10:00', '2026-08-18 09:00', 1540.00, 7700.00, 'Finalizada'
+    3, 8, 3, 251, '2026-08-23 11:00', '2026-08-25 11:00', '2026-08-25 11:00', 1800.00, 3600.00, 'Finalizada'
+    4, 11, 4, 257, '2026-08-30 12:00', '2026-09-04 12:00', '2026-09-04 13:00', 2100.00, 10500.00, 'Finalizada'
+    5, 1, 5, 702, '2026-09-09 13:00', '2026-09-11 13:00', '2026-09-11 15:00', 2440.00, 4880.00, 'Finalizada'
+    6, 4, 6, 24, '2026-09-19 14:00', '2026-09-24 14:00', '2026-09-24 12:00', 2900.00, 14500.00, 'Finalizada'
+    7, 7, 7, 1121, '2026-09-26 15:00', '2026-09-28 15:00', '2026-09-28 14:00', 3430.00, 6860.00, 'Finalizada'
+    8, 10, 8, 122, '2026-10-06 16:00', '2026-10-11 16:00', '2026-10-11 16:00', 3920.00, 19600.00, 'Finalizada'
+    9, 1, 9, 593, '2026-10-16 09:00', '2026-10-18 09:00', '2026-10-18 10:00', 4700.00, 9400.00, 'Finalizada'
+    10, 3, 10, 869, '2026-10-23 10:00', '2026-10-28 10:00', '2026-10-28 12:00', 5670.00, 28350.00, 'Finalizada'
+    11, 6, 1, 81, '2026-11-02 11:00', '2026-11-04 11:00', '2026-11-04 09:00', 7150.00, 14300.00, 'Finalizada'
+    12, 9, 2, 595, '2026-11-12 12:00', '2026-11-17 12:00', '2026-11-17 11:00', 9840.00, 49200.00, 'Finalizada'
+    13, 3, 9, 122, '2026-11-23 11:00', '2026-11-28 11:00', null, 3920.00, 0.00, 'Cancelada'
+    14, 4, 10, 593, '2026-11-24 11:00', '2026-11-26 11:00', null, 4700.00, 0.00, 'Cancelada'
+    15, 5, 1, 869, '2026-11-25 11:00', '2026-11-30 11:00', null, 5670.00, 0.00, 'Cancelada'
+    16, 15, 4, 448, '2026-11-30 10:00', '2026-12-02 10:00', null, 1160.00, 2320.00, 'Activa'
+    17, 16, 5, 200, '2026-11-30 11:00', '2026-12-05 11:00', null, 1540.00, 7700.00, 'Activa'
+    18, 17, 6, 251, '2026-11-30 12:00', '2026-12-02 12:00', null, 1800.00, 3600.00, 'Activa'
+    19, 22, 9, 257, '2026-12-16 12:00', '2026-12-21 12:00', null, 2100.00, 10500.00, 'Reservada'
+    20, 19, 10, 702, '2026-12-18 13:00', '2026-12-20 13:00', null, 2440.00, 4880.00, 'Reservada'
+    21, 21, 1, 24, '2026-12-20 14:00', '2026-12-25 14:00', null, 2900.00, 14500.00, 'Reservada'
+    22, 20, 2, 1121, '2026-12-22 09:00', '2026-12-24 09:00', null, 3430.00, 6860.00, 'Reservada'
+}
+
+inspeccionRenta = {
+    idInspeccion:number, idRenta:number, tipo:string, fechaHora:string, kilometraje:number, nivelCombustible:number, observaciones:string
+    1, 1, 'Entrega', '2026-08-03 09:00', 31, 100, null
+    2, 2, 'Entrega', '2026-08-13 10:00', 1, 100, null
+    3, 3, 'Entrega', '2026-08-23 11:00', 79, 100, null
+    4, 4, 'Entrega', '2026-08-30 12:00', 38, 100, null
+    5, 5, 'Entrega', '2026-09-09 13:00', 13, 100, null
+    6, 6, 'Entrega', '2026-09-19 14:00', 31, 100, null
+    7, 7, 'Entrega', '2026-09-26 15:00', 44, 100, null
+    8, 8, 'Entrega', '2026-10-06 16:00', 52, 100, null
+    9, 9, 'Entrega', '2026-10-16 09:00', 12, 100, null
+    10, 10, 'Entrega', '2026-10-23 10:00', 69, 100, null
+    11, 11, 'Entrega', '2026-11-02 11:00', 1, 100, null
+    12, 12, 'Entrega', '2026-11-12 12:00', 16, 100, null
+    13, 16, 'Entrega', '2026-11-30 10:00', 31, 100, null
+    14, 17, 'Entrega', '2026-11-30 11:00', 1, 100, null
+    15, 18, 'Entrega', '2026-11-30 12:00', 79, 100, null
+    16, 1, 'Devolución', '2026-08-05 07:00', 151, 37, null
+    17, 2, 'Devolución', '2026-08-18 09:00', 301, 44, null
+    18, 3, 'Devolución', '2026-08-25 11:00', 199, 51, null
+    19, 4, 'Devolución', '2026-09-04 13:00', 398, 58, null
+    20, 5, 'Devolución', '2026-09-11 15:00', 193, 65, 'Rayón leve en defensa trasera'
+    21, 6, 'Devolución', '2026-09-24 12:00', 331, 72, null
+    22, 7, 'Devolución', '2026-09-28 14:00', 164, 79, null
+    23, 8, 'Devolución', '2026-10-11 16:00', 352, 86, null
+    24, 9, 'Devolución', '2026-10-18 10:00', 192, 32, null
+    25, 10, 'Devolución', '2026-10-28 12:00', 429, 39, 'Rayón leve en defensa trasera'
+    26, 11, 'Devolución', '2026-11-04 09:00', 121, 46, null
+    27, 12, 'Devolución', '2026-11-17 11:00', 316, 53, null
+}

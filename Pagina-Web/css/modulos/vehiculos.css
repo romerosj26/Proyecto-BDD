@@ -1,0 +1,740 @@
+
+.seccion-vehiculos {
+    margin-top: 35px;
+}
+
+.contenedor-vehiculos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-vehiculo {
+    min-width: 0;
+    overflow: hidden;
+    background-color: var(--blanco);
+    border: 1px solid var(--gris-borde);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra-tarjeta);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.imagen-vehiculo {
+    position: relative;
+    width: 100%;
+    height: 185px;
+    overflow: hidden;
+    background-color: #e9edf2;
+}
+
+.imagen-vehiculo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-vehiculo:hover .imagen-vehiculo img {
+    transform: scale(1.05);
+}
+
+.tarjeta-vehiculo:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(23, 32, 51, 0.09);
+}
+
+.estado-vehiculo.disponible {
+    background-color: #e5f4eb;
+    color: #267447;
+}
+
+.estado-vehiculo.rentado {
+    background-color: #fff2d9;
+    color: #946515;
+}
+
+.informacion-vehiculo {
+    padding: 18px;
+}
+
+.marca-vehiculo {
+    color: var(--dorado);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.informacion-vehiculo h3 {
+    margin: 7px 0 14px;
+    color: var(--azul-principal);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.detalles-vehiculo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--gris-borde);
+}
+
+.detalles-vehiculo span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--gris-texto);
+    font-size: 11px;
+}
+
+.detalles-vehiculo i {
+    color: var(--azul-secundario);
+    font-size: 14px;
+}
+
+.precio-vehiculo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 15px;
+}
+
+.precio-vehiculo div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.precio-vehiculo span {
+    color: var(--gris-texto);
+    font-size: 10px;
+}
+
+.precio-vehiculo strong {
+    color: var(--azul-principal);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+    .contenedor-vehiculos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.modulo-vehiculos {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Encabezado */
+
+.modulo-vehiculos .encabezado-modulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.etiqueta-modulo {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--dorado);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.modulo-vehiculos .encabezado-modulo h1 {
+    margin: 0;
+    color: var(--azul-principal);
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.modulo-vehiculos .encabezado-modulo p {
+    margin: 6px 0 0;
+    color: var(--gris-texto);
+    font-size: 14px;
+}
+
+/* Indicadores */
+
+.indicadores-vehiculos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.indicador-vehiculo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid var(--gris-borde);
+    border-radius: var(--radio);
+    background: var(--blanco);
+    box-shadow: var(--sombra-tarjeta);
+}
+
+.indicador-vehiculo-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    font-size: 19px;
+}
+
+.icono-total {
+    background: var(--azul-fondo);
+    color: var(--azul-informativo);
+}
+
+.icono-disponible {
+    background: var(--verde-fondo);
+    color: var(--verde-exito);
+}
+
+.icono-vendido {
+    background: var(--ambar-fondo);
+    color: var(--ambar-advertencia);
+}
+
+.icono-mantenimiento {
+    background: var(--rojo-fondo);
+    color: var(--rojo-critico);
+}
+
+.indicador-vehiculo div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.indicador-vehiculo span {
+    color: var(--gris-texto);
+    font-size: 12px;
+}
+
+.indicador-vehiculo strong {
+    color: var(--azul-principal);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+/* Panel de inventario */
+
+.panel-inventario {
+    min-width: 0;
+    padding: 22px;
+    border: 1px solid var(--gris-borde);
+    border-radius: var(--radio);
+    background: var(--blanco);
+    box-shadow: var(--sombra-tarjeta);
+}
+
+.panel-inventario .panel-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.panel-inventario .panel-encabezado h2 {
+    margin: 0;
+    color: var(--azul-principal);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.panel-inventario .panel-encabezado p {
+    margin: 5px 0 0;
+    color: var(--gris-texto);
+    font-size: 12px;
+}
+
+.contador-registros {
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: var(--gris-fondo);
+    color: var(--gris-texto);
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Búsqueda y filtros */
+.busqueda-vehiculos {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    max-width: 480px;
+    padding: 0 13px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 8px;
+    background: var(--blanco);
+    color: var(--gris-texto);
+}
+
+.busqueda-vehiculos:focus-within {
+    border-color: var(--dorado);
+    box-shadow: 0 0 0 3px rgba(197, 161, 90, 0.12);
+}
+
+.busqueda-vehiculos input {
+    width: 100%;
+    min-width: 0;
+    padding: 11px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--texto-principal);
+    font-size: 12px;
+}
+
+.busqueda-vehiculos input::placeholder {
+    color: #9aa3af;
+}
+
+.filtros-vehiculos {
+    display: flex;
+    gap: 10px;
+}
+
+.filtros-vehiculos select {
+    min-width: 145px;
+    padding: 10px 12px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 8px;
+    outline: none;
+    background: var(--blanco);
+    color: var(--texto-principal);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.filtros-vehiculos select:focus {
+    border-color: var(--dorado);
+}
+
+/* Tabla */
+
+.contenedor-tabla-vehiculos {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-vehiculos {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.tabla-vehiculos thead {
+    background: var(--gris-fondo);
+}
+
+.tabla-vehiculos th {
+    padding: 13px 12px;
+    color: var(--gris-texto);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.tabla-vehiculos td {
+    padding: 15px 12px;
+    border-bottom: 1px solid var(--gris-borde);
+    color: var(--texto-principal);
+    font-size: 12px;
+}
+
+.tabla-vehiculos tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tabla-vehiculos tbody tr:hover {
+    background: #fafbfd;
+}
+
+.informacion-vehiculo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.informacion-vehiculo strong {
+    color: var(--azul-principal);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.informacion-vehiculo span {
+    color: var(--gris-texto);
+    font-size: 11px;
+}
+
+.dato-vin {
+    color: var(--gris-texto) !important;
+    font-family: monospace;
+    font-size: 11px !important;
+}
+
+/* Estados */
+
+.estado-vehiculo {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.estado-vehiculo.disponible {
+    background: var(--verde-fondo);
+    color: var(--verde-exito);
+}
+
+.estado-vehiculo.rentado {
+    background: var(--azul-fondo);
+    color: var(--azul-informativo);
+}
+
+.estado-vehiculo.vendido {
+    background: var(--ambar-fondo);
+    color: var(--ambar-advertencia);
+}
+
+.estado-vehiculo.mantenimiento {
+    background: var(--rojo-fondo);
+    color: var(--rojo-critico);
+}
+
+/* Acciones */
+
+.acciones-vehiculo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-accion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--gris-texto);
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-accion:hover {
+    background: var(--azul-fondo);
+    color: var(--azul-informativo);
+}
+
+.btn-accion-eliminar:hover {
+    background: var(--rojo-fondo);
+    color: var(--rojo-critico);
+}
+
+/* Sin resultados */
+
+.sin-resultados {
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    padding: 45px 15px;
+    color: var(--gris-texto);
+    text-align: center;
+}
+
+.sin-resultados:not([hidden]) {
+    display: flex;
+}
+
+.sin-resultados i {
+    font-size: 25px;
+}
+
+.sin-resultados strong {
+    color: var(--azul-principal);
+    font-size: 14px;
+}
+
+.sin-resultados span {
+    font-size: 12px;
+}
+
+/* Adaptación a pantallas medianas */
+
+@media (max-width: 1100px) {
+    .indicadores-vehiculos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .herramientas-inventario {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .busqueda-vehiculos {
+        max-width: none;
+    }
+
+    .filtros-vehiculos select {
+        flex: 1;
+    }
+}
+
+.contenido-modulo[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .modulo-vehiculos .encabezado-modulo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .indicadores-vehiculos {
+        grid-template-columns: 1fr;
+    }
+
+    .panel-inventario {
+        padding: 15px;
+    }
+
+    .panel-inventario .panel-encabezado {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .filtros-vehiculos {
+        flex-direction: column;
+    }
+
+    .filtros-vehiculos select {
+        width: 100%;
+    }
+}
+
+/* ================================
+   MODAL CONSULTAR VEHÍCULO
+================================ */
+
+.modal-overlay {
+    background: rgba(15, 23, 42, 0.50);
+}
+
+.modal-vehiculo {
+    width: 100%;
+    max-width: 620px;
+    background: var(--blanco);
+    border: 1px solid var(--gris-borde);
+    border-radius: 14px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+    animation: aparecer-modal 0.2s ease;
+}
+
+@keyframes aparecer-modal {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-vehiculo-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 24px;
+    border-bottom: 1px solid var(--gris-borde);
+}
+
+.modal-subtitulo {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--gris-texto);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.modal-vehiculo-encabezado h2 {
+    margin: 0;
+    color: var(--azul-principal);
+    font-size: 21px;
+}
+
+.modal-vehiculo-encabezado p {
+    margin: 6px 0 0;
+    color: var(--gris-texto);
+    font-size: 12px;
+}
+
+.btn-cerrar-modal {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 8px;
+    background: var(--gris-fondo);
+    color: var(--gris-texto);
+    cursor: pointer;
+}
+
+.btn-cerrar-modal:hover {
+    background: var(--gris-borde);
+}
+
+.modal-vehiculo-contenido {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    padding: 24px;
+}
+
+.detalle-vehiculo {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.detalle-vehiculo span {
+    color: var(--gris-texto);
+    font-size: 11px;
+}
+
+.detalle-vehiculo strong {
+    color: var(--texto-principal);
+    font-size: 13px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.btn-cerrar-modal-secundario {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    background: var(--azul-principal);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-cerrar-modal-secundario:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 480px) {
+    .modal-vehiculo-contenido {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-vehiculo-encabezado,
+    .modal-vehiculo-contenido {
+        padding: 18px;
+    }
+}
+
+
+/* Campos del modal de vehículos */
+
+.detalle-vehiculo label {
+    color: var(--gris-texto);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.detalle-vehiculo input,
+.detalle-vehiculo select {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 11px;
+    border: 1px solid var(--gris-borde);
+    border-radius: 7px;
+    outline: none;
+    background: var(--blanco);
+    color: var(--texto-principal);
+    font-family: inherit;
+    font-size: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.detalle-vehiculo input:focus,
+.detalle-vehiculo select:focus {
+    border-color: var(--azul-principal);
+    box-shadow: 0 0 0 3px rgba(0, 82, 160, 0.10);
+}
+
+.detalle-vehiculo input:disabled,
+.detalle-vehiculo select:disabled {
+    background: var(--gris-fondo);
+    color: var(--texto-principal);
+    opacity: 1;
+    cursor: default;
+}
+
+.btn-cancelar-edicion,
+.btn-guardar-vehiculo {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-cancelar-edicion {
+    background: var(--gris-fondo);
+    color: var(--texto-principal);
+}
+
+.btn-guardar-vehiculo {
+    background: var(--azul-principal);
+    color: white;
+}
+
+.btn-guardar-vehiculo:hover {
+    opacity: 0.9;
+}
+
+.modal-vehiculo-pie {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px 24px;
+    border-top: 1px solid var(--gris-borde);
+}
+
+.btn-cerrar-modal-secundario[hidden],
+.btn-cancelar-edicion[hidden],
+.btn-guardar-vehiculo[hidden] {
+    display: none;
+}

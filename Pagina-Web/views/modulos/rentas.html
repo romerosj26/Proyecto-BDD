@@ -1,0 +1,304 @@
+<div class="contenido-modulo" id="modulo-rentas" hidden>
+    <section class="modulo-rentas">
+
+        <!-- ENCABEZADO -->
+        <header class="encabezado-modulo">
+            <div>
+                <span class="etiqueta-modulo">GESTIÓN DE OPERACIONES</span>
+                <h1>Rentas</h1>
+                <p>Administra las reservaciones, entregas y devoluciones de vehículos.</p>
+            </div>
+            <button class="btn-accion-principal" id="btn-nueva-renta"><i class="bi bi-plus-lg"></i>Nueva renta</button>
+        </header>
+
+        <!-- INDICADORES -->
+        <section class="indicadores-rentas">
+            <article class="indicador-renta">
+                <div class="indicador-renta-icono azul">
+                    <i class="bi bi-calendar-check"></i>
+                </div>
+                <div>
+                    <span>Total de rentas</span>
+                    <strong id="total-rentas">0</strong>
+                    <small>Registros realizados</small>
+                </div>
+            </article>
+            <article class="indicador-renta">
+                <div class="indicador-renta-icono verde">
+                    <i class="bi bi-currency-dollar"></i>
+                </div>
+                <div>
+                    <span>Ingresos por rentas</span>
+                    <strong id="ingresos-rentas">$0.00</strong>
+                    <small>Rentas finalizadas</small>
+                </div>
+            </article>
+            <article class="indicador-renta">
+                <div class="indicador-renta-icono naranja">
+                    <i class="bi bi-car-front"></i>
+                </div>
+                <div>
+                    <span>Vehículos rentados</span>
+                    <strong id="vehiculos-rentados">0</strong>
+                    <small>Rentas activas</small>
+                </div>
+            </article>
+            <article class="indicador-renta">
+                <div class="indicador-renta-icono morado">
+                    <i class="bi bi-clock-history"></i>
+                </div>
+                <div>
+                    <span>Reservaciones</span>
+                    <strong id="rentas-reservadas">0</strong>
+                    <small>Pendientes de entrega</small>
+                </div>
+            </article>
+        </section>
+
+        <!-- VEHÍCULOS HABILITADOS -->
+        <section class="seccion-rentas">
+            <div class="encabezado-seccion-rentas">
+                <div>
+                    <span class="etiqueta-modulo">INVENTARIO DE RENTA</span>
+                    <h2>Vehículos habilitados</h2>
+                    <p>Administra los vehículos que pueden ofrecerse para renta.</p>
+                </div>
+                <button class="btn-accion-secundaria" id="btn-habilitar-vehiculo"><i class="bi bi-plus-lg"></i>Habilitar vehículo</button>
+            </div>
+            <div class="tabla-contenedor-rentas">
+                <table class="tabla-rentas">
+                    <thead>
+                        <tr>
+                            <th>Vehículo</th>
+                            <th>Categoría</th>
+                            <th>Tarifa diaria</th>
+                            <th>Estado del inventario</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-vehiculos-renta"></tbody>
+                </table>
+                <div class="estado-vacio-rentas" id="vacio-vehiculos-renta">
+                    <i class="bi bi-car-front"></i>
+                    <strong>No hay vehículos habilitados</strong>
+                    <span>Habilita vehículos de tu inventario para comenzar a rentarlos.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORIAL DE RENTAS -->
+        <section class="seccion-rentas">
+            <div class="encabezado-seccion-rentas">
+                <div>
+                    <span class="etiqueta-modulo">CONTROL DE OPERACIONES</span>
+                    <h2>Historial de rentas</h2>
+                    <p>Consulta y administra todas las operaciones de renta.</p>
+                </div>
+            </div>
+            <div class="filtros-rentas">
+                <div class="buscador-rentas">
+                    <i class="bi bi-search"></i>
+                    <input type="search" id="buscar-renta" placeholder="Buscar por cliente, vehículo o folio...">
+                </div>
+                <select id="filtro-estado-renta">
+                    <option value="">Todos los estados</option>
+                    <option value="Reservada">Reservadas</option>
+                    <option value="Activa">Activas</option>
+                    <option value="Finalizada">Finalizadas</option>
+                    <option value="Cancelada">Canceladas</option>
+                </select>
+            </div>
+            <div class="tabla-contenedor-rentas">
+                <table class="tabla-rentas">
+                    <thead>
+                        <tr>
+                            <th>Folio</th>
+                            <th>Cliente</th>
+                            <th>Vehículo</th>
+                            <th>Periodo</th>
+                            <th>Importe</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla-rentas"></tbody>
+                </table>
+                <div class="estado-vacio-rentas" id="vacio-tabla-rentas">
+                    <i class="bi bi-calendar-x"></i>
+                    <strong>No hay rentas registradas</strong>
+                    <span>Cuando registres una renta, aparecerá en este apartado.</span>
+                </div>
+            </div>
+        </section>
+    </section>
+</div>
+
+<!-- MODAL: HABILITAR VEHÍCULO -->
+<div class="modal-overlay" id="modal-habilitar-renta" hidden>
+    <div class="modal-rentas">
+        <header class="modal-rentas-encabezado">
+            <div>
+                <span class="etiqueta-modulo">INVENTARIO</span>
+                <h2>Habilitar vehículo para renta</h2>
+                <p>Selecciona un vehículo y configura sus condiciones de renta.</p>
+            </div>
+            <button type="button" class="btn-cerrar-modal-rentas" data-cerrar-modal="modal-habilitar-renta"><i class="bi bi-x-lg"></i></button>
+        </header>
+        <form id="formulario-habilitar-renta">
+            <div class="campo-rentas">
+                <label for="vehiculo-habilitar">Vehículo</label>
+                <select id="vehiculo-habilitar" required>
+                    <option value="">Selecciona un vehículo</option>
+                </select>
+                <small>Solo se muestran vehículos disponibles que aún no están habilitados.</small>
+            </div>
+            <div class="campos-rentas-dobles">
+                <div class="campo-rentas">
+                    <label for="categoria-renta">Categoría</label>
+                    <select id="categoria-renta" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="Economico">Económico</option>
+                        <option value="Compacto">Compacto</option>
+                        <option value="Sedan">Sedán</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Pickup">Pickup</option>
+                        <option value="Deportivo">Deportivo</option>
+                        <option value="Lujo">Lujo</option>
+                    </select>
+                </div>
+                <div class="campo-rentas">
+                    <label for="tarifa-diaria-renta">Tarifa diaria</label>
+                    <div class="campo-con-prefijo-rentas">
+                        <span>$</span>
+                        <input type="number" id="tarifa-diaria-renta" min="0.01" step="0.01" placeholder="0.00" required>
+                    </div>
+                </div>
+            </div>
+            <footer class="modal-rentas-acciones">
+                <button type="button" class="btn-cancelar-rentas" data-cerrar-modal="modal-habilitar-renta">Cancelar</button>
+                <button type="submit" class="btn-guardar-rentas">Habilitar vehículo</button>
+            </footer>
+        </form>
+    </div>
+</div>
+
+<!-- MODAL: NUEVA RENTA -->
+<div class="modal-overlay" id="modal-nueva-renta" hidden>
+    <div class="modal-rentas modal-rentas-amplio">
+        <header class="modal-rentas-encabezado">
+            <div>
+                <span class="etiqueta-modulo">NUEVA OPERACIÓN</span>
+                <h2>Registrar renta</h2>
+                <p>Completa los datos de la reservación.</p>
+            </div>
+            <button type="button" class="btn-cerrar-modal-rentas" data-cerrar-modal="modal-nueva-renta"><i class="bi bi-x-lg"></i></button>
+        </header>
+        <form id="formulario-nueva-renta">
+            <div class="campos-rentas-dobles">
+                <div class="campo-rentas">
+                    <label for="renta-cliente">Cliente</label>
+                    <select id="renta-cliente" required>
+                        <option value="">Selecciona un cliente</option>
+                    </select>
+                </div>
+                <div class="campo-rentas">
+                    <label for="renta-empleado">Empleado responsable</label>
+                    <select id="renta-empleado" required>
+                        <option value="">Selecciona un empleado</option>
+                    </select>
+                </div>
+            </div>
+            <div class="campo-rentas">
+                <label for="renta-vehiculo">Vehículo</label>
+                <select id="renta-vehiculo" required>
+                    <option value="">Selecciona un vehículo</option>
+                </select>
+                <small id="informacion-vehiculo-renta">Selecciona un vehículo habilitado para consultar su tarifa.</small>
+            </div>
+            <div class="campos-rentas-dobles">
+                <div class="campo-rentas">
+                    <label for="renta-fecha-inicio">Fecha y hora de inicio</label>
+                    <input type="datetime-local" id="renta-fecha-inicio" required>
+                </div>
+                <div class="campo-rentas">
+                    <label for="renta-fecha-fin">Devolución prevista</label>
+                    <input type="datetime-local" id="renta-fecha-fin" required>
+                </div>
+            </div>
+            <div class="resumen-renta">
+                <div>
+                    <span>Duración estimada</span>
+                    <strong id="renta-duracion">—</strong>
+                </div>
+                <div>
+                    <span>Tarifa diaria</span>
+                    <strong id="renta-tarifa-resumen">$0.00</strong>
+                </div>
+                <div class="resumen-renta-total">
+                    <span>Importe estimado</span>
+                    <strong id="renta-total-resumen">$0.00</strong>
+                </div>
+            </div>
+            <footer class="modal-rentas-acciones">
+                <button type="button" class="btn-cancelar-rentas" data-cerrar-modal="modal-nueva-renta">Cancelar</button>
+                <button type="submit" class="btn-guardar-rentas" id="guardar-renta">Registrar reservación</button>
+            </footer>
+        </form>
+    </div>
+</div>
+
+<!-- MODAL: DETALLE E INSPECCIÓN -->
+<div class="modal-overlay" id="modal-detalle-renta" hidden>
+    <div class="modal-rentas modal-rentas-amplio">
+        <header class="modal-rentas-encabezado">
+            <div>
+                <span class="etiqueta-modulo">DETALLE DE OPERACIÓN</span>
+                <h2 id="detalle-renta-titulo">Renta</h2>
+                <p id="detalle-renta-subtitulo">Información de la operación.</p>
+            </div>
+            <button type="button" class="btn-cerrar-modal-rentas" data-cerrar-modal="modal-detalle-renta"><i class="bi bi-x-lg"></i></button>
+        </header>
+        <div id="detalle-renta-contenido"></div>
+        <div class="inspecciones-renta">
+            <h3>Inspecciones</h3>
+            <div id="lista-inspecciones-renta"></div>
+        </div>
+        <footer class="modal-rentas-acciones" id="acciones-detalle-renta">
+            <button type="button" class="btn-cancelar-rentas" data-cerrar-modal="modal-detalle-renta">Cerrar</button>
+        </footer>
+    </div>
+</div>
+
+<!-- MODAL: REGISTRAR INSPECCIÓN -->
+<div class="modal-overlay" id="modal-inspeccion-renta" hidden>
+    <div class="modal-rentas">
+        <header class="modal-rentas-encabezado">
+            <div>
+                <span class="etiqueta-modulo">CONTROL VEHICULAR</span>
+                <h2 id="titulo-inspeccion-renta">Inspección</h2>
+                <p>Registra las condiciones del vehículo.</p>
+            </div>
+            <button type="button" class="btn-cerrar-modal-rentas" data-cerrar-modal="modal-inspeccion-renta"><i class="bi bi-x-lg"></i></button>
+        </header>
+        <form id="formulario-inspeccion-renta">
+            <div class="campos-rentas-dobles">
+                <div class="campo-rentas">
+                    <label for="inspeccion-kilometraje">Kilometraje</label>
+                    <input type="number" id="inspeccion-kilometraje" min="0" step="1" required placeholder="Ej. 25000">
+                </div>
+                <div class="campo-rentas">
+                    <label for="inspeccion-combustible">Nivel de combustible (%)</label>
+                    <input type="number" id="inspeccion-combustible" min="0" max="100" step="1" required placeholder="Ej. 80">
+                </div>
+            </div>
+            <div class="campo-rentas">
+                <label for="inspeccion-observaciones">Observaciones</label>
+                <textarea id="inspeccion-observaciones" rows="4" placeholder="Describe las condiciones del vehículo..."></textarea>
+            </div>
+            <footer class="modal-rentas-acciones">
+                <button type="button" class="btn-cancelar-rentas" data-cerrar-modal="modal-inspeccion-renta">Cancelar</button>
+                <button type="submit" class="btn-guardar-rentas">Guardar inspección</button>
+            </footer>
+        </form>
+    </div>
+</div>
