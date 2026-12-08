@@ -1,0 +1,231 @@
+
+<div class="contenido-modulo" id="modulo-empleados" hidden>
+    <section class="modulo-empleados">
+        <header class="encabezado-modulo">
+            <div>
+                <h2>Empleados</h2>
+                <p>Administra la información del personal de AUTOMERI.</p>
+            </div>
+            <button type="button" id="btn-nuevo-empleado"><i class="bi bi-person-plus"></i>Registrar empleado</button>
+        </header>
+
+        <!-- Indicadores -->
+        <section class="indicadores-empleados">
+            <article class="indicador-empleado">
+                <div>
+                    <span>Total de empleados</span>
+                    <strong id="total-empleados">0</strong>
+                </div>
+                <i class="bi bi-people"></i>
+            </article>
+            <article class="indicador-empleado">
+                <div>
+                    <span>Último número asignado</span>
+                    <strong id="ultimo-numero-empleado">—</strong>
+                </div>
+                <i class="bi bi-person-badge"></i>
+            </article>
+        </section>
+
+        <!-- Tabla -->
+        <section class="panel panel-inventario">
+            <div class="encabezado-tabla">
+                <div>
+                    <h3>Directorio de empleados</h3>
+                    <span id="contador-empleados">0 empleados</span>
+                </div>
+            </div>
+            <div class="busqueda-empleados">
+                <i class="bi bi-search"></i>
+                <input type="search" id="buscar-empleado" placeholder="Buscar por número, nombre, teléfono, correo o usuario...">
+            </div>
+            <div class="contenedor-tabla">
+                <table class="tabla-empleados">
+                    <thead>
+                        <tr>
+                            <th>Número</th>
+                            <th>Empleado</th>
+                            <th>Teléfono</th>
+                            <th>Correo electrónico</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla-empleados"></tbody>
+                </table>
+            </div>
+            <div id="sin-resultados-empleados" hidden>
+                <i class="bi bi-person-x"></i>
+                <p>No se encontraron empleados.</p>
+            </div>
+        </section>
+    </section>
+
+    <!-- Modal de empleados -->
+    <div class="modal-overlay" id="modal-empleado" hidden>
+        <div class="modal-cliente modal-empleado">
+            <header class="encabezado-modal">
+                <div>
+                    <span id="modal-empleado-subtitulo">Gestión de personal</span>
+                    <h2 id="modal-empleado-titulo">Registrar empleado</h2>
+                    <p id="modal-empleado-descripcion">Completa la información del empleado.</p>
+                </div>
+                <button type="button" id="cerrar-modal-empleado"><i class="bi bi-x-lg"></i></button>
+            </header>
+            <form id="formulario-empleado">
+                <div class="campos-empleado">
+
+                    <!-- Número de empleado -->
+                    <div class="campo-empleado campo-completo">
+                        <label for="empleado-numero">Número de empleado</label>
+                        <input type="text" id="empleado-numero" maxlength="20" readonly>
+                        <small>Este número es asignado automáticamente por el sistema.</small>
+                    </div>
+
+                    <!-- Nombre -->
+                    <div class="campo-empleado">
+                        <label for="empleado-nombre">Nombre(s)</label>
+                        <input type="text" id="empleado-nombre" maxlength="60" autocomplete="given-name" required>
+                    </div>
+
+                    <!-- Apellido paterno -->
+                    <div class="campo-empleado">
+                        <label for="empleado-apellido-paterno">Apellido paterno</label>
+                        <input type="text" id="empleado-apellido-paterno" maxlength="60" autocomplete="family-name" required>
+                    </div>
+
+                    <!-- Apellido materno -->
+                    <div class="campo-empleado">
+                        <label for="empleado-apellido-materno">Apellido materno</label>
+                        <input type="text" id="empleado-apellido-materno" maxlength="60">
+                    </div>
+
+                    <!-- Teléfono -->
+                    <div class="campo-empleado">
+                        <label for="empleado-telefono">Teléfono</label>
+                        <input type="tel" id="empleado-telefono" maxlength="15" pattern="\+?[0-9]{7,14}" inputmode="tel" autocomplete="tel" required>
+                        <small>Introduce entre 7 y 14 dígitos.</small>
+                    </div>
+
+                    <!-- Correo -->
+                    <div class="campo-empleado campo-completo">
+                        <label for="empleado-correo">Correo electrónico</label>
+                        <input type="email" id="empleado-correo" maxlength="100" autocomplete="email" required>
+                    </div>
+
+                    <!-- Nombre de usuario -->
+                    <div
+                        class="campo-empleado campo-completo"
+                        id="grupo-empleado-usuario"
+                    >
+
+                        <label for="empleado-usuario">
+                            Nombre de usuario
+                        </label>
+
+                        <input
+                            type="text"
+                            id="empleado-usuario"
+                            maxlength="50"
+                            autocomplete="username"
+                            pattern="[a-zA-Z0-9_.-]+"
+                            required
+                        >
+
+                        <small>
+                            Utiliza letras, números, puntos, guiones o guiones bajos.
+                        </small>
+
+                    </div>
+
+                    <!-- Contraseña -->
+                    <div
+                        class="campo-empleado campo-completo"
+                        id="grupo-empleado-contrasena"
+                        hidden
+                    >
+
+                        <label for="empleado-contrasena">
+                            Contraseña
+                        </label>
+
+                        <input
+                            type="password"
+                            id="empleado-contrasena"
+                            minlength="8"
+                            maxlength="128"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <small>
+                            La contraseña debe contener al menos 8 caracteres.
+                        </small>
+
+                    </div>
+
+                    <!-- Rol -->
+                    <div
+                        class="campo-empleado"
+                        id="grupo-empleado-rol"
+                        hidden
+                    >
+
+                        <label for="empleado-rol">
+                            Rol del usuario
+                        </label>
+
+                        <select id="empleado-rol">
+                            <option value="Empleado">Empleado</option>
+                            <option value="Administrador">Administrador</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Estado de cuenta -->
+                    <div
+                        class="campo-empleado"
+                        id="grupo-empleado-activo"
+                        hidden
+                    >
+
+                        <label for="empleado-activo">
+                            Estado de la cuenta
+                        </label>
+
+                        <label>
+                            <input
+                                type="checkbox"
+                                id="empleado-activo"
+                                checked
+                            >
+                            Cuenta activa
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Acciones -->
+                <div class="acciones-modal-empleado">
+
+                    <button
+                        type="button"
+                        id="cerrar-modal-empleado-secundario"
+                    >
+                        Cerrar
+                    </button>
+
+                    <button
+                        type="button"
+                        id="cancelar-empleado"
+                        hidden
+                    >
+                        Cancelar
+                    </button>
+
+                    <button type="submit" id="guardar-empleado" hidden>Guardar empleado</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

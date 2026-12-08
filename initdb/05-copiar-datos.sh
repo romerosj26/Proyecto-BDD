@@ -1,0 +1,1 @@
+cp /datos/*.csv /tmp/

@@ -1,0 +1,1128 @@
+﻿vin,marca,modelo,anio,color,kilometraje,estadoinventario,tipo,version,placas
+SYN00000000000001,Audi,A1 Sportback,2026,Beige,69,Disponible,Estandar,30 TFSI Cool,SIM-000001
+SYN00000000000002,Audi,A3 Sedán,2026,Verde,55,Disponible,Automatico,Dynamic 35 TFSI,SIM-000002
+SYN00000000000003,Audi,A3 Sedán,2026,Blanco Perla,64,Disponible,Automatico,Select 35 TFSI,SIM-000003
+SYN00000000000004,Audi,A3 Sedán,2026,Gris Grafito,56,Disponible,Automatico,S line 35 TFSI,SIM-000004
+SYN00000000000005,Audi,A3 Sedán,2026,Gris Grafito,64,Disponible,Estandar,S line 40 TFSI,SIM-000005
+SYN00000000000006,Audi,A3 Sedán,2026,Negro,71,Disponible,Estandar,S3 Sedán TFSI quattro,SIM-000006
+SYN00000000000007,Audi,A3 Sedán,2026,Azul,61,Disponible,Estandar,RS 3 Sedán TFSI quattro,SIM-000007
+SYN00000000000008,Audi,A3 Sportback,2026,Gris,67,Disponible,Automatico,Dynamic 35 TFSI,SIM-000008
+SYN00000000000009,Audi,A3 Sportback,2026,Plata,9,Disponible,Automatico,Select 35 TFSI,SIM-000009
+SYN00000000000010,Audi,A3 Sportback,2026,Rojo,68,Disponible,Estandar,S line 40 TFSI,SIM-000010
+SYN00000000000011,Audi,A3 Sportback,2026,Gris Grafito,69,Disponible,Estandar,S3 Sportback TFSI quattro,SIM-000011
+SYN00000000000012,Audi,A3 Sportback,2026,Blanco,21,Disponible,Estandar,RS 3 Sportback TFSI quattro,SIM-000012
+SYN00000000000013,Audi,A5,2027,Negro,4,Disponible,Estandar,Sedán TFSI Dynamic,SIM-000013
+SYN00000000000014,Audi,A5,2027,Blanco,41,Disponible,Estandar,Sedán TFSI Select,SIM-000014
+SYN00000000000015,Audi,A5,2027,Gris,35,Disponible,Estandar,Sedán TFSI S line,SIM-000015
+SYN00000000000016,Audi,A5,2027,Beige,11,Disponible,Estandar,Sedán TFSI S line quattro,SIM-000016
+SYN00000000000017,Audi,A5,2027,Blanco Perla,68,Disponible,Estandar,S5 Sedán TFSI quattro,SIM-000017
+SYN00000000000018,Audi,A5,2026,Rojo,12,Disponible,Automatico,RS 5 Sedán TFSI quattro,SIM-000018
+SYN00000000000019,Audi,A5,2026,Azul,41,Disponible,Automatico,RS 5 Avant TFSI quattro,SIM-000019
+SYN00000000000020,Audi,A6 Sedán,2027,Gris Grafito,53,Disponible,Estandar,Select TFSI,SIM-000020
+SYN00000000000021,Audi,A6 Sedán,2027,Beige,2,Disponible,Estandar,Elite TFSI quattro,SIM-000021
+SYN00000000000022,Audi,A6 Sedán,2027,Rojo,4,Disponible,Estandar,S line TFSI quattro 2.0,SIM-000022
+SYN00000000000023,Audi,A6 Sedán,2027,Azul,77,Disponible,Estandar,S line TFSI quattro 3.0,SIM-000023
+SYN00000000000024,Audi,Q2,2026,Plata,31,Disponible,Automatico,35 TFSI Dynamic,SIM-000024
+SYN00000000000025,Audi,Q3,2027,Blanco Perla,31,Disponible,Estandar,Dynamic TFSI,SIM-000025
+SYN00000000000026,Audi,Q3,2027,Azul,51,Disponible,Estandar,Select TFSI,SIM-000026
+SYN00000000000027,Audi,Q3,2027,Azul,41,Disponible,Estandar,S line TFSI quattro,SIM-000027
+SYN00000000000028,Audi,Q3 Sportback,2027,Plata,48,Disponible,Estandar,Select TFSI,SIM-000028
+SYN00000000000029,Audi,Q3 Sportback,2027,Rojo,39,Disponible,Estandar,S line TFSI quattro,SIM-000029
+SYN00000000000030,Audi,Q5,2027,Blanco Perla,0,Disponible,Estandar,Dynamic TFSI quattro,SIM-000030
+SYN00000000000031,Audi,Q5,2027,Beige,74,Disponible,Estandar,Elite TFSI quattro,SIM-000031
+SYN00000000000032,Audi,Q5,2027,Azul,28,Disponible,Estandar,S line TFSI quattro,SIM-000032
+SYN00000000000033,Audi,Q5,2027,Blanco,29,Disponible,Estandar,SQ5 TFSI quattro,SIM-000033
+SYN00000000000034,Audi,Q5 Sportback,2027,Blanco,52,Disponible,Estandar,Elite TFSI quattro,SIM-000034
+SYN00000000000035,Audi,Q5 Sportback,2027,Rojo,30,Disponible,Estandar,S line TFSI quattro,SIM-000035
+SYN00000000000036,Audi,Q5 Sportback,2027,Gris Grafito,46,Disponible,Estandar,SQ5 Sportback TFSI quattro,SIM-000036
+SYN00000000000037,Audi,Q6 Sportback e-tron,2027,Rojo,7,Disponible,Automatico,Advanced quattro,SIM-000037
+SYN00000000000038,Audi,Q6 Sportback e-tron,2027,Blanco,55,Disponible,Automatico,S line quattro,SIM-000038
+SYN00000000000039,Audi,Q7,2026,Plata,58,Disponible,Automatico,Elite TFSI quattro,SIM-000039
+SYN00000000000040,Audi,Q7,2026,Beige,38,Disponible,Automatico,S line TFSI quattro,SIM-000040
+SYN00000000000041,Audi,Q7,2026,Rojo,68,Disponible,Automatico,TFSI e quattro (híbrido enchufable),SIM-000041
+SYN00000000000042,Audi,Q7,2026,Blanco,8,Disponible,Automatico,SQ7 TFSI quattro,SIM-000042
+SYN00000000000043,Audi,Q8,2027,Verde,26,Disponible,Automatico,Elite 55 TFSI quattro,SIM-000043
+SYN00000000000044,Audi,Q8,2027,Gris,42,Disponible,Automatico,S line 55 TFSI quattro,SIM-000044
+SYN00000000000045,Audi,Q8,2027,Rojo,51,Disponible,Automatico,e-hybrid TFSI e quattro (híbrido enchufable),SIM-000045
+SYN00000000000046,Audi,Q8,2027,Blanco Perla,41,Disponible,Automatico,SQ8 TFSI quattro,SIM-000046
+SYN00000000000047,Audi,Q8,2027,Gris Grafito,8,Disponible,Automatico,RS Q8 performance TFSI quattro,SIM-000047
+SYN00000000000048,BAIC,ARCFOX T1,2026,Rojo,52,Disponible,Automatico,Comfort,SIM-000048
+SYN00000000000049,BAIC,BJ30,2026,Gris Grafito,8,Disponible,Estandar,BJ30 1.5TD 2WD,SIM-000049
+SYN00000000000050,BAIC,BJ30,2026,Beige,28,Disponible,Automatico,BJ30e 1.5 DHT,SIM-000050
+SYN00000000000051,BAIC,BJ30,2026,Beige,80,Disponible,Automatico,BJ30e 1.5T DHT 4WD,SIM-000051
+SYN00000000000052,BAIC,U5 Plus,2026,Negro,57,Disponible,Automatico,STD Luxury,SIM-000052
+SYN00000000000053,BAIC,X55 II,2026,Plata,3,Disponible,Estandar,Luxury,SIM-000053
+SYN00000000000054,BMW,i4,2027,Verde,20,Disponible,Automatico,eDrive40,SIM-000054
+SYN00000000000055,BMW,i4,2027,Verde,36,Disponible,Automatico,M60 xDrive,SIM-000055
+SYN00000000000056,BMW,i5,2027,Blanco,31,Disponible,Automatico,eDrive40,SIM-000056
+SYN00000000000057,BMW,i5,2027,Azul,16,Disponible,Automatico,M60 xDrive,SIM-000057
+SYN00000000000058,BMW,i7,2026,Plata,17,Disponible,Automatico,eDrive50,SIM-000058
+SYN00000000000059,BMW,i7,2026,Plata,41,Disponible,Automatico,M70 xDrive,SIM-000059
+SYN00000000000060,BMW,iX,2027,Verde,22,Disponible,Automatico,xDrive45,SIM-000060
+SYN00000000000061,BMW,iX,2027,Gris,39,Disponible,Automatico,xDrive60,SIM-000061
+SYN00000000000062,BMW,iX,2027,Beige,29,Disponible,Automatico,M70 xDrive,SIM-000062
+SYN00000000000063,BMW,iX1,2027,Gris Grafito,60,Disponible,Automatico,eDrive20,SIM-000063
+SYN00000000000064,BMW,iX2,2027,Plata,5,Disponible,Automatico,xDrive30,SIM-000064
+SYN00000000000065,BMW,iX3,2027,Blanco,60,Disponible,Automatico,40,SIM-000065
+SYN00000000000066,BMW,iX3,2027,Verde,28,Disponible,Automatico,50 xDrive,SIM-000066
+SYN00000000000067,BMW,M2,2027,Negro,30,Disponible,Automatico,M2,SIM-000067
+SYN00000000000068,BMW,M2,2027,Verde,78,Disponible,Automatico,M2 CS,SIM-000068
+SYN00000000000069,BMW,M3,2027,Blanco Perla,71,Disponible,Automatico,Competition,SIM-000069
+SYN00000000000070,BMW,M4,2027,Rojo,68,Disponible,Automatico,Competition Coupé,SIM-000070
+SYN00000000000071,BMW,M5,2027,Plata,21,Disponible,Automatico,M5 Híbrido Conectable,SIM-000071
+SYN00000000000072,BMW,Serie 1,2027,Rojo,3,Disponible,Estandar,118,SIM-000072
+SYN00000000000073,BMW,Serie 1,2027,Negro,14,Disponible,Estandar,M135 xDrive,SIM-000073
+SYN00000000000074,BMW,Serie 2 Coupé,2027,Azul,34,Disponible,Automatico,220i Coupé,SIM-000074
+SYN00000000000075,BMW,Serie 2 Coupé,2027,Beige,71,Disponible,Automatico,M240i xDrive Coupé,SIM-000075
+SYN00000000000076,BMW,Serie 2 Gran Coupé,2027,Plata,21,Disponible,Estandar,218 Gran Coupé,SIM-000076
+SYN00000000000077,BMW,Serie 2 Gran Coupé,2027,Negro,0,Disponible,Estandar,M235 xDrive Gran Coupé,SIM-000077
+SYN00000000000078,BMW,Serie 3,2026,Beige,8,Disponible,Automatico,320i,SIM-000078
+SYN00000000000079,BMW,Serie 3,2026,Gris Grafito,32,Disponible,Automatico,330e Híbrido Conectable,SIM-000079
+SYN00000000000080,BMW,Serie 3,2026,Gris,66,Disponible,Automatico,M340i xDrive,SIM-000080
+SYN00000000000081,BMW,Serie 4 Convertible,2027,Rojo,1,Disponible,Automatico,M440i xDrive Convertible,SIM-000081
+SYN00000000000082,BMW,Serie 4 Coupé,2027,Plata,66,Disponible,Automatico,430i Coupé,SIM-000082
+SYN00000000000083,BMW,Serie 4 Coupé,2027,Gris Grafito,39,Disponible,Automatico,M440i xDrive Coupé,SIM-000083
+SYN00000000000084,BMW,Serie 4 Gran Coupé,2027,Negro,11,Disponible,Automatico,430i Gran Coupé,SIM-000084
+SYN00000000000085,BMW,Serie 4 Gran Coupé,2027,Negro,7,Disponible,Automatico,M440i xDrive Gran Coupé,SIM-000085
+SYN00000000000086,BMW,Serie 5,2027,Gris Grafito,71,Disponible,Automatico,520i,SIM-000086
+SYN00000000000087,BMW,Serie 5,2027,Rojo,49,Disponible,Automatico,530e Híbrido Conectable,SIM-000087
+SYN00000000000088,BMW,Serie 7,2026,Blanco Perla,28,Disponible,Automatico,750e xDrive,SIM-000088
+SYN00000000000089,BMW,X1,2027,Plata,28,Disponible,Estandar,sDrive18i,SIM-000089
+SYN00000000000090,BMW,X1,2027,Blanco Perla,73,Disponible,Estandar,sDrive18i Technology Edition,SIM-000090
+SYN00000000000091,BMW,X1,2027,Azul,46,Disponible,Estandar,xDrive25e,SIM-000091
+SYN00000000000092,BMW,X2,2027,Plata,59,Disponible,Estandar,xDrive20i,SIM-000092
+SYN00000000000093,BMW,X2,2027,Blanco,11,Disponible,Estandar,xDrive20i Technology Edition,SIM-000093
+SYN00000000000094,BMW,X2,2027,Rojo,44,Disponible,Estandar,M35i xDrive,SIM-000094
+SYN00000000000095,BMW,X3,2027,Verde,74,Disponible,Automatico,20,SIM-000095
+SYN00000000000096,BMW,X3,2027,Blanco,23,Disponible,Automatico,30 xDrive,SIM-000096
+SYN00000000000097,BMW,X3,2027,Negro,14,Disponible,Automatico,30e xDrive,SIM-000097
+SYN00000000000098,BMW,X3,2027,Blanco Perla,45,Disponible,Automatico,M50 xDrive,SIM-000098
+SYN00000000000099,BMW,X5,2026,Beige,35,Disponible,Automatico,xDrive40i,SIM-000099
+SYN00000000000100,BMW,X5,2027,Verde,25,Disponible,Automatico,40 xDrive,SIM-000100
+SYN00000000000101,BMW,X5,2026,Beige,21,Disponible,Automatico,xDrive40i Edición 30 Años,SIM-000101
+SYN00000000000102,BMW,X5,2026,Blanco,60,Disponible,Automatico,xDrive50e Híbrido Conectable,SIM-000102
+SYN00000000000103,BMW,X5,2026,Gris Grafito,32,Disponible,Automatico,M60i,SIM-000103
+SYN00000000000104,BMW,X5 M,2026,Rojo,69,Disponible,Automatico,Competition,SIM-000104
+SYN00000000000105,BMW,X6,2027,Rojo,54,Disponible,Automatico,xDrive40i M Sport,SIM-000105
+SYN00000000000106,BMW,X6,2027,Gris Grafito,45,Disponible,Automatico,xDrive40i M Pro Edition,SIM-000106
+SYN00000000000107,BMW,X6,2027,Gris Grafito,69,Disponible,Automatico,M60i,SIM-000107
+SYN00000000000108,BMW,X6 M,2027,Gris,25,Disponible,Automatico,Competition,SIM-000108
+SYN00000000000109,BMW,X7,2027,Blanco,72,Disponible,Automatico,xDrive40i,SIM-000109
+SYN00000000000110,BMW,X7,2027,Blanco Perla,76,Disponible,Automatico,xDrive40i M Exclusive Edition,SIM-000110
+SYN00000000000111,BMW,X7,2027,Blanco,60,Disponible,Automatico,M60i,SIM-000111
+SYN00000000000112,BMW,XM,2027,Blanco Perla,49,Disponible,Automatico,XM,SIM-000112
+SYN00000000000113,BMW,XM,2027,Gris Grafito,9,Disponible,Automatico,XM Label,SIM-000113
+SYN00000000000114,BMW,Z4,2026,Blanco,19,Disponible,Automatico,M40i,SIM-000114
+SYN00000000000115,BMW,Z4,2026,Verde,21,Disponible,Automatico,M40i Final Edition,SIM-000115
+SYN00000000000116,BYD,Atto 8,2026,Blanco Perla,45,Disponible,Automatico,Atto 8 DM-p AWD,SIM-000116
+SYN00000000000117,BYD,Dolphin Mini,2026,Verde,76,Disponible,Automatico,"Dolphin Mini (300 km, GL)",SIM-000117
+SYN00000000000118,BYD,Dolphin Mini,2026,Blanco Perla,38,Disponible,Automatico,"Dolphin Mini Plus (380 km, GS)",SIM-000118
+SYN00000000000119,BYD,King DM-i,2026,Blanco,4,Disponible,Automatico,King DM-i GL 8.3 kWh,SIM-000119
+SYN00000000000120,BYD,King DM-i,2027,Verde,46,Disponible,Automatico,King DM-i GL,SIM-000120
+SYN00000000000121,BYD,King DM-i,2027,Blanco Perla,32,Disponible,Automatico,King DM-i GS,SIM-000121
+SYN00000000000122,BYD,M9,2026,Verde,52,Disponible,Automatico,M9 GL,SIM-000122
+SYN00000000000123,BYD,Seal,2026,Beige,38,Disponible,Automatico,Seal RWD 460 km,SIM-000123
+SYN00000000000124,BYD,Seal,2026,Plata,80,Disponible,Automatico,Seal AWD 520 km,SIM-000124
+SYN00000000000125,BYD,Sealion 7,2026,Plata,27,Disponible,Automatico,Sealion 7 AWD 456 km,SIM-000125
+SYN00000000000126,BYD,Shark,2026,Blanco,21,Disponible,Automatico,Shark GL,SIM-000126
+SYN00000000000127,BYD,Shark,2026,Beige,43,Disponible,Automatico,Shark GS,SIM-000127
+SYN00000000000128,BYD,Song Plus DM-i,2026,Verde,34,Disponible,Automatico,Song Plus DM-i 1.5T FWD 105 km (GS),SIM-000128
+SYN00000000000129,BYD,Song Pro DM-i,2026,Plata,34,Disponible,Automatico,Song Pro DM-i 1.5L FWD 71 km,SIM-000129
+SYN00000000000130,BYD,Yuan Pro,2026,Gris,15,Disponible,Automatico,Yuan Pro 380 km,SIM-000130
+SYN00000000000131,BYD,Yuan Pro DM-i,2027,Gris Grafito,18,Disponible,Automatico,Yuan Pro DM-i GL,SIM-000131
+SYN00000000000132,Changan,Alsvin,2026,Negro,30,Disponible,Estandar,TM,SIM-000132
+SYN00000000000133,Changan,Alsvin,2026,Rojo,38,Disponible,Estandar,DCT,SIM-000133
+SYN00000000000134,Changan,Alsvin Plus,2026,Blanco,78,Disponible,Estandar,Luxury MT,SIM-000134
+SYN00000000000135,Changan,Alsvin Plus,2026,Verde,64,Disponible,Estandar,Luxury DCT,SIM-000135
+SYN00000000000136,Changan,CS35 Max,2026,Rojo,60,Disponible,Estandar,Luxury,SIM-000136
+SYN00000000000137,Changan,CS35 Max,2026,Plata,0,Disponible,Estandar,Premium,SIM-000137
+SYN00000000000138,Changan,CS35 Plus,2026,Gris Grafito,4,Disponible,Estandar,Comfort,SIM-000138
+SYN00000000000139,Changan,CS35 Plus,2025,Blanco Perla,22,Disponible,Estandar,Premium,SIM-000139
+SYN00000000000140,Changan,CS55 Plus,2025,Blanco Perla,63,Disponible,Estandar,Premium,SIM-000140
+SYN00000000000141,Changan,CS55 Plus iDD,2026,Blanco Perla,74,Disponible,Automatico,Luxury,SIM-000141
+SYN00000000000142,Changan,CS55 Plus iDD,2026,Negro,24,Disponible,Automatico,Premium,SIM-000142
+SYN00000000000143,Changan,CS75 Plus,2026,Blanco Perla,62,Disponible,Automatico,Premium,SIM-000143
+SYN00000000000144,Changan,CS75 Pro,2026,Negro,28,Disponible,Estandar,Pro Luxury,SIM-000144
+SYN00000000000145,Changan,CS75 Pro,2026,Plata,11,Disponible,Estandar,Pro Premium,SIM-000145
+SYN00000000000146,Changan,Deepal G318,2026,Blanco,6,Disponible,Automatico,Premium,SIM-000146
+SYN00000000000147,Changan,Deepal S05,2026,Negro,32,Disponible,Automatico,REEV,SIM-000147
+SYN00000000000148,Changan,Deepal S07,2025,Gris Grafito,73,Disponible,Automatico,BEV,SIM-000148
+SYN00000000000149,Changan,Deepal S07,2025,Gris Grafito,7,Disponible,Automatico,REEV,SIM-000149
+SYN00000000000150,Changan,Eado Plus,2026,Beige,34,Disponible,Estandar,Luxury,SIM-000150
+SYN00000000000151,Changan,Eado Plus,2026,Azul,59,Disponible,Estandar,Premium,SIM-000151
+SYN00000000000152,Changan,Eado Plus iDD,2026,Negro,39,Disponible,Automatico,Luxury,SIM-000152
+SYN00000000000153,Changan,Eado Plus iDD,2026,Blanco,4,Disponible,Automatico,Premium,SIM-000153
+SYN00000000000154,Changan,Hunter,2025,Gris,7,Disponible,Estandar,Chassis,SIM-000154
+SYN00000000000155,Changan,Hunter,2025,Beige,12,Disponible,Estandar,Work,SIM-000155
+SYN00000000000156,Changan,Hunter,2025,Gris,32,Disponible,Automatico,Plus 4x4 TA,SIM-000156
+SYN00000000000157,Changan,Hunter E,2025,Verde,8,Disponible,Automatico,4x4 Luxury,SIM-000157
+SYN00000000000158,Changan,Hunter E,2026,Blanco,3,Disponible,Automatico,4x4 Premium,SIM-000158
+SYN00000000000159,Changan,New Star Truck,2026,Verde,50,Disponible,Estandar,Cabina sencilla,SIM-000159
+SYN00000000000160,Changan,New Star Truck Doble Cabina,2026,Azul,3,Disponible,Estandar,Doble cabina,SIM-000160
+SYN00000000000161,Changan,Nueva CS55 Plus,2026,Azul,75,Disponible,Estandar,1.5T Premium,SIM-000161
+SYN00000000000162,Chevrolet,Aveo,2026,Rojo,72,Disponible,Estandar,Sedán LS Manual,SIM-000162
+SYN00000000000163,Chevrolet,Aveo,2026,Negro,7,Disponible,Estandar,Sedán LT Manual,SIM-000163
+SYN00000000000164,Chevrolet,Aveo,2026,Azul,0,Disponible,Automatico,Sedán LT Plus,SIM-000164
+SYN00000000000165,Chevrolet,Aveo,2026,Plata,8,Disponible,Estandar,Hatchback LS Manual,SIM-000165
+SYN00000000000166,Chevrolet,Aveo,2026,Beige,0,Disponible,Estandar,Hatchback LT Manual,SIM-000166
+SYN00000000000167,Chevrolet,Aveo,2026,Blanco Perla,26,Disponible,Estandar,Hatchback LT Black Edition,SIM-000167
+SYN00000000000168,Chevrolet,Aveo,2026,Negro,21,Disponible,Automatico,Hatchback LT Plus,SIM-000168
+SYN00000000000169,Chevrolet,Blazer,2025,Blanco,34,Disponible,Automatico,RS,SIM-000169
+SYN00000000000170,Chevrolet,Blazer EV,2026,Azul,40,Disponible,Automatico,RS 2026,SIM-000170
+SYN00000000000171,Chevrolet,Blazer EV,2025,Plata,17,Disponible,Automatico,RS 2025,SIM-000171
+SYN00000000000172,Chevrolet,Captiva,2026,Plata,40,Disponible,Automatico,LT 5 pasajeros 2026,SIM-000172
+SYN00000000000173,Chevrolet,Captiva,2026,Gris,6,Disponible,Automatico,LT 7 pasajeros 2026,SIM-000173
+SYN00000000000174,Chevrolet,Captiva,2026,Blanco,24,Disponible,Automatico,Premier 7 pasajeros 2026,SIM-000174
+SYN00000000000175,Chevrolet,Captiva,2026,Negro,41,Disponible,Automatico,Premier Black Edition 7 pasajeros 2026,SIM-000175
+SYN00000000000176,Chevrolet,Captiva Híbrida,2026,Gris,79,Disponible,Automatico,LT,SIM-000176
+SYN00000000000177,Chevrolet,Captiva Híbrida,2026,Blanco,50,Disponible,Automatico,Premier,SIM-000177
+SYN00000000000178,Chevrolet,Cheyenne,2026,Blanco Perla,74,Disponible,Automatico,LT Cabina Regular 4x4,SIM-000178
+SYN00000000000179,Chevrolet,Cheyenne,2026,Verde,18,Disponible,Automatico,RST Doble Cabina 4x4,SIM-000179
+SYN00000000000180,Chevrolet,Cheyenne,2026,Gris,29,Disponible,Automatico,High Country Doble Cabina 4x4 6.2L,SIM-000180
+SYN00000000000181,Chevrolet,Cheyenne,2026,Blanco,46,Disponible,Automatico,ZR2 Doble Cabina 4x4,SIM-000181
+SYN00000000000182,Chevrolet,Cheyenne,2026,Negro,37,Disponible,Automatico,ZR2 Bison Doble Cabina 4x4,SIM-000182
+SYN00000000000183,Chevrolet,Colorado,2026,Blanco,62,Disponible,Automatico,Z71,SIM-000183
+SYN00000000000184,Chevrolet,Colorado,2026,Gris,10,Disponible,Automatico,ZR2,SIM-000184
+SYN00000000000185,Chevrolet,Corvette,2026,Verde,27,Disponible,Estandar,Stingray Z51 Coupé 2026,SIM-000185
+SYN00000000000186,Chevrolet,Corvette,2026,Azul,6,Disponible,Estandar,Stingray Z51 Coupé Performance 2026,SIM-000186
+SYN00000000000187,Chevrolet,Corvette,2026,Blanco Perla,44,Disponible,Estandar,Stingray Z51 Convertible 2026,SIM-000187
+SYN00000000000188,Chevrolet,Corvette,2027,Azul,9,Disponible,Estandar,Grand Sport Coupé 2027,SIM-000188
+SYN00000000000189,Chevrolet,Corvette,2027,Blanco Perla,44,Disponible,Estandar,Z06 Coupé 2027,SIM-000189
+SYN00000000000190,Chevrolet,Corvette,2027,Beige,69,Disponible,Estandar,ZR1 Coupé 2027,SIM-000190
+SYN00000000000191,Chevrolet,Corvette,2027,Blanco Perla,28,Disponible,Estandar,ZR1X Coupé 2027,SIM-000191
+SYN00000000000192,Chevrolet,Equinox EV,2026,Blanco Perla,65,Disponible,Automatico,RS,SIM-000192
+SYN00000000000193,Chevrolet,Express Max,2026,Blanco Perla,45,Disponible,Estandar,Express Max diésel,SIM-000193
+SYN00000000000194,Chevrolet,Groove,2027,Gris Grafito,23,Disponible,Estandar,LT MT,SIM-000194
+SYN00000000000195,Chevrolet,Groove,2027,Gris,58,Disponible,Automatico,LT CVT,SIM-000195
+SYN00000000000196,Chevrolet,Groove,2027,Blanco,63,Disponible,Automatico,RS CVT,SIM-000196
+SYN00000000000197,Chevrolet,Montana,2026,Verde,47,Disponible,Automatico,LT,SIM-000197
+SYN00000000000198,Chevrolet,Montana,2026,Negro,38,Disponible,Automatico,RS,SIM-000198
+SYN00000000000199,Chevrolet,Onix,2026,Gris,13,Disponible,Estandar,LS Manual,SIM-000199
+SYN00000000000200,Chevrolet,Onix,2026,Beige,1,Disponible,Automatico,LS Automática,SIM-000200
+SYN00000000000201,Chevrolet,Onix,2026,Beige,63,Disponible,Estandar,LT Manual,SIM-000201
+SYN00000000000202,Chevrolet,Onix,2026,Gris,48,Disponible,Automatico,LT Automática,SIM-000202
+SYN00000000000203,Chevrolet,Onix,2026,Blanco,0,Disponible,Automatico,Premier Redline,SIM-000203
+SYN00000000000204,Chevrolet,S10 Max,2027,Beige,66,Disponible,Estandar,Chasis Cabina 4x2,SIM-000204
+SYN00000000000205,Chevrolet,S10 Max,2027,Negro,46,Disponible,Estandar,Cabina Regular 4x2,SIM-000205
+SYN00000000000206,Chevrolet,S10 Max,2027,Beige,18,Disponible,Estandar,Doble Cabina 4x2,SIM-000206
+SYN00000000000207,Chevrolet,Silverado,2026,Blanco,19,Disponible,Automatico,Cabina Regular 4x2 5.3L,SIM-000207
+SYN00000000000208,Chevrolet,Silverado,2026,Plata,61,Disponible,Automatico,Cabina Regular 4x4 5.3L,SIM-000208
+SYN00000000000209,Chevrolet,Silverado,2026,Beige,75,Disponible,Automatico,Custom Doble Cabina 4x4 5.3L,SIM-000209
+SYN00000000000210,Chevrolet,Spark EUV,2026,Negro,5,Disponible,Automatico,Activ,SIM-000210
+SYN00000000000211,Chevrolet,Suburban,2026,Azul,74,Disponible,Automatico,LT,SIM-000211
+SYN00000000000212,Chevrolet,Suburban,2026,Gris Grafito,58,Disponible,Automatico,RST,SIM-000212
+SYN00000000000213,Chevrolet,Suburban,2026,Blanco Perla,1,Disponible,Automatico,High Country,SIM-000213
+SYN00000000000214,Chevrolet,Tahoe,2026,Rojo,5,Disponible,Automatico,RST,SIM-000214
+SYN00000000000215,Chevrolet,Tahoe,2026,Azul,15,Disponible,Automatico,Z71,SIM-000215
+SYN00000000000216,Chevrolet,Tahoe,2026,Plata,1,Disponible,Automatico,High Country,SIM-000216
+SYN00000000000217,Chevrolet,Tornado Van,2026,Plata,39,Disponible,Estandar,LS Cargo,SIM-000217
+SYN00000000000218,Chevrolet,Tracker,2026,Blanco,4,Disponible,Automatico,LT AT (C),SIM-000218
+SYN00000000000219,Chevrolet,Tracker,2026,Verde,33,Disponible,Automatico,Premier AT (D),SIM-000219
+SYN00000000000220,Chevrolet,Traverse,2027,Negro,13,Disponible,Automatico,LT 7 pasajeros 2027,SIM-000220
+SYN00000000000221,Chevrolet,Traverse,2026,Blanco Perla,73,Disponible,Automatico,LT 7 pasajeros 2026,SIM-000221
+SYN00000000000222,Chevrolet,Trax,2026,Gris Grafito,34,Disponible,Automatico,LT,SIM-000222
+SYN00000000000223,Chevrolet,Trax,2026,Verde,77,Disponible,Automatico,RS,SIM-000223
+SYN00000000000224,Chirey,Arrizo 8,2026,Gris,28,Disponible,Estandar,Luxury,SIM-000224
+SYN00000000000225,Chirey,Arrizo 8,2026,Blanco,79,Disponible,Estandar,Premium,SIM-000225
+SYN00000000000226,Chirey,Tiggo 2 Pro,2026,Blanco Perla,57,Disponible,Automatico,Comfort,SIM-000226
+SYN00000000000227,Chirey,Tiggo 2 Pro,2026,Gris Grafito,57,Disponible,Automatico,Luxury,SIM-000227
+SYN00000000000228,Chirey,Tiggo 4 Pro,2027,Negro,46,Disponible,Automatico,Comfort,SIM-000228
+SYN00000000000229,Chirey,Tiggo 4 Pro,2027,Blanco,79,Disponible,Estandar,Luxury,SIM-000229
+SYN00000000000230,Chirey,Tiggo 7 PHEV CSH,2026,Plata,21,Disponible,Automatico,Premium,SIM-000230
+SYN00000000000231,Chirey,Tiggo 7 Pro,2026,Blanco,26,Disponible,Estandar,Luxury,SIM-000231
+SYN00000000000232,Chirey,Tiggo 8 PHEV CSH,2026,Azul,47,Disponible,Automatico,Luxury,SIM-000232
+SYN00000000000233,Chirey,Tiggo 8 Pro,2026,Gris,40,Disponible,Estandar,Luxury,SIM-000233
+SYN00000000000234,Chirey,Tiggo 8 Pro,2026,Azul,48,Disponible,Estandar,Premium,SIM-000234
+SYN00000000000235,Chirey,Tiggo 8 Pro,2025,Blanco Perla,0,Disponible,Estandar,Luxury,SIM-000235
+SYN00000000000236,Chirey,Tiggo 8 Pro,2025,Blanco Perla,78,Disponible,Estandar,Premium,SIM-000236
+SYN00000000000237,CUPRA,Formentor,2026,Gris Grafito,18,Disponible,Estandar,MHEV,SIM-000237
+SYN00000000000238,CUPRA,Formentor,2026,Beige,39,Disponible,Estandar,190 HP,SIM-000238
+SYN00000000000239,CUPRA,Formentor,2026,Blanco Perla,34,Disponible,Estandar,PHEV,SIM-000239
+SYN00000000000240,CUPRA,Formentor,2026,Verde,65,Disponible,Estandar,VZ,SIM-000240
+SYN00000000000241,CUPRA,Formentor,2026,Blanco Perla,64,Disponible,Estandar,VZ Tribe Edition,SIM-000241
+SYN00000000000242,CUPRA,León,2026,Gris,3,Disponible,Estandar,190 HP,SIM-000242
+SYN00000000000243,CUPRA,León,2026,Verde,40,Disponible,Estandar,VZ,SIM-000243
+SYN00000000000244,CUPRA,León,2026,Beige,11,Disponible,Estandar,VZ Tribe Edition,SIM-000244
+SYN00000000000245,CUPRA,Terramar,2026,Azul,23,Disponible,Estandar,Terramar 1.4,SIM-000245
+SYN00000000000246,CUPRA,Terramar,2026,Verde,66,Disponible,Estandar,VZ,SIM-000246
+SYN00000000000247,CUPRA,Terramar,2026,Blanco,52,Disponible,Estandar,VZ Tribe Edition,SIM-000247
+SYN00000000000248,CUPRA,Terramar,2026,Verde,14,Disponible,Estandar,PHEV,SIM-000248
+SYN00000000000249,Dodge,Attitude,2026,Blanco Perla,34,Disponible,Estandar,SXT,SIM-000249
+SYN00000000000250,Dodge,Attitude,2026,Negro,12,Disponible,Estandar,Sport,SIM-000250
+SYN00000000000251,Dodge,Attitude,2026,Plata,79,Disponible,Estandar,GT,SIM-000251
+SYN00000000000252,Dodge,Charger,2027,Blanco,44,Disponible,Automatico,Scat Pack Plus 2 Puertas,SIM-000252
+SYN00000000000253,Dodge,Durango,2027,Beige,51,Disponible,Automatico,6.2L V8 Hellcat SRT,SIM-000253
+SYN00000000000254,Fiat,Fastback,2026,Rojo,68,Disponible,Automatico,Impetus,SIM-000254
+SYN00000000000255,Fiat,Pulse,2027,Azul,6,Disponible,Estandar,Drive,SIM-000255
+SYN00000000000256,Fiat,Pulse,2027,Verde,36,Disponible,Automatico,Drive Plus CVT,SIM-000256
+SYN00000000000257,Fiat,Pulse Abarth,2027,Rojo,38,Disponible,Automatico,Abarth,SIM-000257
+SYN00000000000258,Ford,Bronco,2026,Gris Grafito,3,Disponible,Estandar,Base 2 Puertas Manual,SIM-000258
+SYN00000000000259,Ford,Bronco,2026,Negro,45,Disponible,Automatico,Base 2 Puertas Automática,SIM-000259
+SYN00000000000260,Ford,Bronco,2026,Plata,79,Disponible,Automatico,Base 4 Puertas,SIM-000260
+SYN00000000000261,Ford,Bronco,2026,Verde,76,Disponible,Automatico,Big Bend,SIM-000261
+SYN00000000000262,Ford,Bronco,2026,Beige,60,Disponible,Automatico,Outer Banks,SIM-000262
+SYN00000000000263,Ford,Bronco,2026,Rojo,0,Disponible,Automatico,Heritage,SIM-000263
+SYN00000000000264,Ford,Bronco,2026,Blanco Perla,33,Disponible,Automatico,Badlands 2 Puertas,SIM-000264
+SYN00000000000265,Ford,Bronco,2026,Verde,53,Disponible,Automatico,Badlands 4 Puertas,SIM-000265
+SYN00000000000266,Ford,Bronco,2026,Negro,5,Disponible,Automatico,Raptor,SIM-000266
+SYN00000000000267,Ford,Bronco Sport,2026,Gris Grafito,37,Disponible,Automatico,Big Bend,SIM-000267
+SYN00000000000268,Ford,Bronco Sport,2026,Azul,34,Disponible,Automatico,Outer Banks,SIM-000268
+SYN00000000000269,Ford,Bronco Sport,2026,Negro,69,Disponible,Automatico,Badlands,SIM-000269
+SYN00000000000270,Ford,Bronco Sport,2026,Gris Grafito,35,Disponible,Automatico,Badlands Sasquatch,SIM-000270
+SYN00000000000271,Ford,E-Transit,2026,Verde,71,Disponible,Automatico,Larga Techo Bajo,SIM-000271
+SYN00000000000272,Ford,E-Transit,2026,Plata,30,Disponible,Automatico,Larga Techo Medio,SIM-000272
+SYN00000000000273,Ford,E-Transit,2026,Beige,25,Disponible,Automatico,Larga Techo Alto,SIM-000273
+SYN00000000000274,Ford,E-Transit,2026,Negro,5,Disponible,Automatico,Extendida Techo Alto,SIM-000274
+SYN00000000000275,Ford,E-Transit,2026,Blanco Perla,74,Disponible,Automatico,Chasis Extra Largo,SIM-000275
+SYN00000000000276,Ford,Edge Híbrida,2026,Blanco Perla,2,Disponible,Automatico,Trend,SIM-000276
+SYN00000000000277,Ford,Edge Híbrida,2026,Negro,42,Disponible,Automatico,Titanium,SIM-000277
+SYN00000000000278,Ford,Expedition,2026,Gris Grafito,12,Disponible,Automatico,Active,SIM-000278
+SYN00000000000279,Ford,Expedition,2026,Plata,52,Disponible,Automatico,Active Max,SIM-000279
+SYN00000000000280,Ford,Expedition,2026,Rojo,59,Disponible,Automatico,Platinum,SIM-000280
+SYN00000000000281,Ford,Expedition,2026,Gris Grafito,52,Disponible,Automatico,Platinum Max,SIM-000281
+SYN00000000000282,Ford,Expedition,2026,Blanco Perla,34,Disponible,Automatico,Platinum Ultimate,SIM-000282
+SYN00000000000283,Ford,Expedition,2026,Gris,24,Disponible,Automatico,Tremor,SIM-000283
+SYN00000000000284,Ford,Expedition,2026,Gris,66,Disponible,Automatico,King Ranch,SIM-000284
+SYN00000000000285,Ford,Expedition,2026,Azul,3,Disponible,Automatico,King Ranch Max,SIM-000285
+SYN00000000000286,Ford,Explorer,2026,Azul,0,Disponible,Automatico,Active 2026,SIM-000286
+SYN00000000000287,Ford,Explorer,2026,Blanco,44,Disponible,Automatico,Platinum 2026,SIM-000287
+SYN00000000000288,Ford,Explorer,2026,Negro,16,Disponible,Automatico,Tremor 2026,SIM-000288
+SYN00000000000289,Ford,Explorer,2026,Azul,68,Disponible,Automatico,ST 2026,SIM-000289
+SYN00000000000290,Ford,Explorer,2025,Beige,55,Disponible,Automatico,Active 2025,SIM-000290
+SYN00000000000291,Ford,Explorer,2025,Negro,19,Disponible,Automatico,Platinum 2025,SIM-000291
+SYN00000000000292,Ford,Explorer,2025,Azul,35,Disponible,Automatico,ST 2025,SIM-000292
+SYN00000000000293,Ford,F-150,2026,Plata,77,Disponible,Automatico,XL Cabina Regular V6 4x2 Caja 8',SIM-000293
+SYN00000000000294,Ford,F-150,2026,Plata,24,Disponible,Automatico,XL Cabina y Media V6 4x2 Caja 6.5',SIM-000294
+SYN00000000000295,Ford,F-150,2026,Gris,72,Disponible,Automatico,XL Doble Cabina V6 4x2 Caja 5.5',SIM-000295
+SYN00000000000296,Ford,F-150,2026,Azul,13,Disponible,Automatico,XL Doble Cabina V6 4x4 Caja 5.5',SIM-000296
+SYN00000000000297,Ford,F-150,2026,Gris Grafito,43,Disponible,Automatico,XL Doble Cabina V6 4x4 Híbrida Caja 5.5',SIM-000297
+SYN00000000000298,Ford,F-150,2026,Rojo,52,Disponible,Automatico,XL Doble Cabina V8 4x4 Caja 5.5',SIM-000298
+SYN00000000000299,Ford,F-150,2026,Verde,30,Disponible,Automatico,XLT Cabina y Media V8 4x4,SIM-000299
+SYN00000000000300,Ford,F-150,2026,Negro,60,Disponible,Automatico,XLT Doble Cabina V8 4x2,SIM-000300
+SYN00000000000301,Ford,F-150,2026,Negro,69,Disponible,Automatico,XLT Doble Cabina V8 4x4,SIM-000301
+SYN00000000000302,Ford,Lobo,2026,Negro,66,Disponible,Automatico,Lariat,SIM-000302
+SYN00000000000303,Ford,Lobo,2026,Plata,4,Disponible,Automatico,King Ranch,SIM-000303
+SYN00000000000304,Ford,Lobo,2026,Verde,77,Disponible,Automatico,Tremor High,SIM-000304
+SYN00000000000305,Ford,Lobo,2026,Gris,45,Disponible,Automatico,Platinum,SIM-000305
+SYN00000000000306,Ford,Lobo,2026,Blanco Perla,45,Disponible,Automatico,Platinum Plus Híbrida,SIM-000306
+SYN00000000000307,Ford,Lobo,2026,Azul,68,Disponible,Automatico,Raptor High,SIM-000307
+SYN00000000000308,Ford,Lobo,2026,Blanco Perla,79,Disponible,Automatico,Raptor R,SIM-000308
+SYN00000000000309,Ford,Maverick,2026,Beige,58,Disponible,Automatico,XLT Híbrida 2026,SIM-000309
+SYN00000000000310,Ford,Maverick,2026,Verde,78,Disponible,Automatico,Lariat Híbrida 2026,SIM-000310
+SYN00000000000311,Ford,Mustang,2026,Rojo,5,Disponible,Automatico,EcoBoost,SIM-000311
+SYN00000000000312,Ford,Mustang,2026,Rojo,7,Disponible,Automatico,EcoBoost Convertible,SIM-000312
+SYN00000000000313,Ford,Mustang,2026,Gris Grafito,64,Disponible,Estandar,GT Manual,SIM-000313
+SYN00000000000314,Ford,Mustang,2026,Beige,21,Disponible,Automatico,GT Automático,SIM-000314
+SYN00000000000315,Ford,Mustang,2026,Gris,33,Disponible,Estandar,GT Convertible Manual,SIM-000315
+SYN00000000000316,Ford,Mustang,2026,Azul,31,Disponible,Automatico,GT Convertible Automático,SIM-000316
+SYN00000000000317,Ford,Mustang,2026,Verde,39,Disponible,Estandar,Dark Horse Manual,SIM-000317
+SYN00000000000318,Ford,Mustang,2026,Gris Grafito,52,Disponible,Automatico,Dark Horse Automático,SIM-000318
+SYN00000000000319,Ford,Mustang Mach-E,2026,Gris,0,Disponible,Automatico,Select,SIM-000319
+SYN00000000000320,Ford,Mustang Mach-E,2026,Verde,10,Disponible,Automatico,Premium,SIM-000320
+SYN00000000000321,Ford,Mustang Mach-E,2026,Gris Grafito,24,Disponible,Automatico,GT,SIM-000321
+SYN00000000000322,Ford,Mustang Mach-E,2026,Verde,13,Disponible,Automatico,Rally,SIM-000322
+SYN00000000000323,Ford,Ranger,2027,Blanco,67,Disponible,Automatico,XL Gasolina 4x2 2027,SIM-000323
+SYN00000000000324,Ford,Ranger,2027,Blanco Perla,5,Disponible,Automatico,XLT Gasolina 4x2 2027,SIM-000324
+SYN00000000000325,Ford,Ranger,2027,Blanco,5,Disponible,Automatico,XLT Diésel 4x4 2027,SIM-000325
+SYN00000000000326,Ford,Ranger,2027,Beige,51,Disponible,Automatico,Wildtrak 2027,SIM-000326
+SYN00000000000327,Ford,Ranger,2027,Azul,71,Disponible,Automatico,Raptor 2027,SIM-000327
+SYN00000000000328,Ford,Super Duty F-250,2026,Beige,62,Disponible,Automatico,XLT,SIM-000328
+SYN00000000000329,Ford,Super Duty F-250,2026,Blanco Perla,63,Disponible,Automatico,King Ranch,SIM-000329
+SYN00000000000330,Ford,Super Duty F-250,2026,Gris,21,Disponible,Automatico,Platinum Plus,SIM-000330
+SYN00000000000331,Ford,Territory,2027,Rojo,22,Disponible,Automatico,Ambiente,SIM-000331
+SYN00000000000332,Ford,Territory,2027,Beige,34,Disponible,Automatico,Trend,SIM-000332
+SYN00000000000333,Ford,Territory,2027,Plata,6,Disponible,Automatico,Titanium,SIM-000333
+SYN00000000000334,Ford,Territory,2027,Beige,26,Disponible,Automatico,Trend Híbrida,SIM-000334
+SYN00000000000335,Ford,Territory,2027,Verde,67,Disponible,Automatico,Titanium Híbrida,SIM-000335
+SYN00000000000336,Ford,Transit Custom,2026,Plata,43,Disponible,Estandar,Van Corta,SIM-000336
+SYN00000000000337,Ford,Transit Custom,2026,Azul,19,Disponible,Estandar,Van Larga,SIM-000337
+SYN00000000000338,Ford,Transit Custom,2026,Negro,47,Disponible,Automatico,Tourneo,SIM-000338
+SYN00000000000339,Ford,Transit Pasajeros,2026,Verde,79,Disponible,Estandar,Diésel 15 Pasajeros,SIM-000339
+SYN00000000000340,Ford,Transit Pasajeros,2026,Negro,66,Disponible,Estandar,Diésel 18 Pasajeros,SIM-000340
+SYN00000000000341,Ford,Transit Pasajeros,2026,Blanco Perla,76,Disponible,Automatico,Gasolina 15 Pasajeros,SIM-000341
+SYN00000000000342,Ford,Transit Van,2027,Beige,60,Disponible,Automatico,Gasolina Techo Bajo 2027,SIM-000342
+SYN00000000000343,Ford,Transit Van,2027,Rojo,16,Disponible,Automatico,Gasolina Techo Mediano 2027,SIM-000343
+SYN00000000000344,Ford,Transit Van,2027,Plata,16,Disponible,Estandar,Diésel Jumbo 2027,SIM-000344
+SYN00000000000345,Ford,Transit Van,2026,Gris,30,Disponible,Automatico,Gasolina Techo Mediano 2026,SIM-000345
+SYN00000000000346,Ford,Transit Van,2026,Blanco,7,Disponible,Estandar,Diésel Jumbo 2026,SIM-000346
+SYN00000000000347,Geely,Cityray,2026,Blanco,13,Disponible,Estandar,GF Bitono,SIM-000347
+SYN00000000000348,Geely,Coolray Lite,2027,Gris Grafito,21,Disponible,Estandar,GS MT,SIM-000348
+SYN00000000000349,Geely,Coolray Lite,2027,Verde,30,Disponible,Automatico,GS CVT,SIM-000349
+SYN00000000000350,Geely,Coolray Lite,2026,Rojo,42,Disponible,Estandar,GS MT,SIM-000350
+SYN00000000000351,Geely,Coolray Lite,2026,Azul,10,Disponible,Automatico,GS CVT,SIM-000351
+SYN00000000000352,Geely,Coolray Plus,2027,Gris Grafito,58,Disponible,Estandar,GL,SIM-000352
+SYN00000000000353,Geely,Coolray Plus,2027,Blanco,7,Disponible,Estandar,GF,SIM-000353
+SYN00000000000354,Geely,Coolray Plus,2026,Negro,68,Disponible,Estandar,GC,SIM-000354
+SYN00000000000355,Geely,Coolray Plus,2026,Plata,18,Disponible,Estandar,GL,SIM-000355
+SYN00000000000356,Geely,Coolray Plus,2026,Plata,75,Disponible,Estandar,GF,SIM-000356
+SYN00000000000357,Geely,Emgrand,2026,Rojo,11,Disponible,Estandar,GC,SIM-000357
+SYN00000000000358,Geely,Emgrand,2026,Plata,49,Disponible,Automatico,GL,SIM-000358
+SYN00000000000359,Geely,Emgrand,2026,Verde,48,Disponible,Automatico,GF,SIM-000359
+SYN00000000000360,Geely,EX2,2026,Negro,19,Disponible,Automatico,GL,SIM-000360
+SYN00000000000361,Geely,EX2,2026,Rojo,66,Disponible,Automatico,GF,SIM-000361
+SYN00000000000362,Geely,EX5,2026,Plata,41,Disponible,Automatico,GF,SIM-000362
+SYN00000000000363,Geely,EX5 EM-i,2026,Rojo,43,Disponible,Automatico,GL,SIM-000363
+SYN00000000000364,Geely,EX5 EM-i,2026,Azul,9,Disponible,Automatico,GF,SIM-000364
+SYN00000000000365,Geely,GX3 Pro,2026,Blanco Perla,55,Disponible,Estandar,GC,SIM-000365
+SYN00000000000366,Geely,GX3 Pro,2026,Gris Grafito,71,Disponible,Automatico,GF,SIM-000366
+SYN00000000000367,Geely,Monjaro,2026,Rojo,17,Disponible,Automatico,GF,SIM-000367
+SYN00000000000368,Geely,Monjaro EM-i,2027,Rojo,72,Disponible,Automatico,GL,SIM-000368
+SYN00000000000369,Geely,Monjaro EM-i,2027,Gris Grafito,66,Disponible,Automatico,GF,SIM-000369
+SYN00000000000370,Geely,Okavango,2026,Negro,74,Disponible,Estandar,GF,SIM-000370
+SYN00000000000371,Geely,Starray,2026,Blanco,67,Disponible,Estandar,GL 2.0,SIM-000371
+SYN00000000000372,Geely,Starray,2026,Gris,20,Disponible,Estandar,GF 2.0,SIM-000372
+SYN00000000000373,GMC,Acadia,2027,Plata,3,Disponible,Automatico,Denali 2027,SIM-000373
+SYN00000000000374,GMC,Acadia,2026,Beige,26,Disponible,Automatico,AT4 2026,SIM-000374
+SYN00000000000375,GMC,Acadia,2026,Beige,3,Disponible,Automatico,Denali 2026,SIM-000375
+SYN00000000000376,GMC,Canyon,2026,Beige,60,Disponible,Automatico,Denali,SIM-000376
+SYN00000000000377,GMC,Canyon,2026,Blanco,50,Disponible,Automatico,AT4X,SIM-000377
+SYN00000000000378,GMC,Hummer EV Pickup,2025,Beige,8,Disponible,Automatico,Hummer EV Pickup,SIM-000378
+SYN00000000000379,GMC,Hummer EV SUV,2025,Gris Grafito,45,Disponible,Automatico,Hummer EV SUV,SIM-000379
+SYN00000000000380,GMC,Sierra,2026,Plata,44,Disponible,Automatico,Cabina Regular,SIM-000380
+SYN00000000000381,GMC,Sierra,2026,Blanco Perla,56,Disponible,Automatico,AT4 5.3L,SIM-000381
+SYN00000000000382,GMC,Sierra,2026,Plata,1,Disponible,Automatico,Denali,SIM-000382
+SYN00000000000383,GMC,Sierra,2026,Gris Grafito,64,Disponible,Automatico,Denali Ultimate,SIM-000383
+SYN00000000000384,GMC,Terrain,2027,Verde,30,Disponible,Automatico,Black Edition 2027,SIM-000384
+SYN00000000000385,GMC,Terrain,2027,Rojo,76,Disponible,Automatico,AT4 2027,SIM-000385
+SYN00000000000386,GMC,Terrain,2027,Plata,2,Disponible,Automatico,Denali 2027,SIM-000386
+SYN00000000000387,GMC,Terrain,2026,Gris Grafito,18,Disponible,Automatico,Black Edition 2026,SIM-000387
+SYN00000000000388,GMC,Terrain,2026,Beige,55,Disponible,Automatico,AT4 2026,SIM-000388
+SYN00000000000389,GMC,Terrain,2026,Rojo,77,Disponible,Automatico,Denali 2026,SIM-000389
+SYN00000000000390,GMC,Yukon,2026,Negro,54,Disponible,Automatico,Denali,SIM-000390
+SYN00000000000391,GMC,Yukon,2026,Beige,29,Disponible,Automatico,Denali XL,SIM-000391
+SYN00000000000392,GWM,Haval H6,2026,Blanco,56,Disponible,Estandar,Gasolina Premium,SIM-000392
+SYN00000000000393,GWM,Haval H6,2026,Verde,5,Disponible,Automatico,Híbrida Premium,SIM-000393
+SYN00000000000394,GWM,Haval H6,2026,Verde,77,Disponible,Automatico,Híbrida Luxury,SIM-000394
+SYN00000000000395,GWM,Haval H6,2026,Blanco,14,Disponible,Automatico,PHEV Luxury,SIM-000395
+SYN00000000000396,GWM,Haval H7,2026,Azul,33,Disponible,Automatico,HEV Luxury,SIM-000396
+SYN00000000000397,GWM,Haval H7,2026,Beige,19,Disponible,Automatico,PHEV Luxury,SIM-000397
+SYN00000000000398,GWM,Haval Jolion,2026,Blanco Perla,73,Disponible,Estandar,Gasolina Active,SIM-000398
+SYN00000000000399,GWM,Haval Jolion,2026,Beige,46,Disponible,Estandar,Gasolina Luxury,SIM-000399
+SYN00000000000400,GWM,Haval Jolion,2026,Gris Grafito,62,Disponible,Automatico,Híbrida Premium,SIM-000400
+SYN00000000000401,GWM,Haval Jolion,2026,Blanco Perla,7,Disponible,Automatico,Híbrida Luxury,SIM-000401
+SYN00000000000402,GWM,ORA 5,2026,Gris Grafito,27,Disponible,Estandar,Gasolina Premium,SIM-000402
+SYN00000000000403,GWM,ORA 5,2026,Rojo,68,Disponible,Automatico,Híbrida Luxury,SIM-000403
+SYN00000000000404,GWM,ORA 5,2026,Gris Grafito,67,Disponible,Automatico,Eléctrica Luxury,SIM-000404
+SYN00000000000405,GWM,P300,2026,Azul,48,Disponible,Estandar,Manual Premium,SIM-000405
+SYN00000000000406,GWM,P300,2026,Gris,71,Disponible,Estandar,Manual Luxury,SIM-000406
+SYN00000000000407,GWM,P300,2026,Azul,44,Disponible,Automatico,Automática Premium,SIM-000407
+SYN00000000000408,GWM,P300,2026,Verde,12,Disponible,Automatico,Automática Luxury,SIM-000408
+SYN00000000000409,GWM,P300,2026,Verde,51,Disponible,Automatico,Automática Luxury 4x4,SIM-000409
+SYN00000000000410,GWM,P300 PHEV,2026,Blanco,76,Disponible,Automatico,Luxury PHEV,SIM-000410
+SYN00000000000411,GWM,Poer,2026,Beige,70,Disponible,Estandar,Manual Premium,SIM-000411
+SYN00000000000412,GWM,Poer,2026,Beige,33,Disponible,Estandar,Manual Luxury,SIM-000412
+SYN00000000000413,GWM,Poer,2026,Gris Grafito,42,Disponible,Automatico,Automática Premium,SIM-000413
+SYN00000000000414,GWM,Poer,2026,Gris,76,Disponible,Automatico,Automática Luxury,SIM-000414
+SYN00000000000415,GWM,Poer,2026,Azul,60,Disponible,Automatico,Automática Luxury 4x4,SIM-000415
+SYN00000000000416,GWM,Poer 500,2026,Plata,6,Disponible,Automatico,Híbrida Enchufable Premium,SIM-000416
+SYN00000000000417,GWM,Tank 300,2026,Gris,14,Disponible,Automatico,Luxury,SIM-000417
+SYN00000000000418,GWM,Tank 500,2026,Blanco Perla,69,Disponible,Automatico,Luxury,SIM-000418
+SYN00000000000419,Honda,Accord,2026,Blanco Perla,23,Disponible,Automatico,Touring HEV,SIM-000419
+SYN00000000000420,Honda,BR-V,2026,Blanco,57,Disponible,Automatico,Uniq,SIM-000420
+SYN00000000000421,Honda,BR-V,2026,Azul,72,Disponible,Automatico,Touring,SIM-000421
+SYN00000000000422,Honda,City,2026,Azul,41,Disponible,Automatico,Sport CVT,SIM-000422
+SYN00000000000423,Honda,City,2026,Verde,17,Disponible,Automatico,Prime CVT,SIM-000423
+SYN00000000000424,Honda,City,2026,Blanco Perla,75,Disponible,Automatico,Touring CVT,SIM-000424
+SYN00000000000425,Honda,Civic,2026,Plata,21,Disponible,Automatico,i-Style,SIM-000425
+SYN00000000000426,Honda,Civic,2026,Beige,19,Disponible,Automatico,Sport HEV,SIM-000426
+SYN00000000000427,Honda,Civic,2026,Blanco,48,Disponible,Automatico,Touring HEV,SIM-000427
+SYN00000000000428,Honda,CR-V,2027,Plata,72,Disponible,Automatico,Turbo Plus,SIM-000428
+SYN00000000000429,Honda,CR-V,2027,Verde,72,Disponible,Automatico,Touring,SIM-000429
+SYN00000000000430,Honda,CR-V,2027,Blanco,34,Disponible,Automatico,Touring HEV,SIM-000430
+SYN00000000000431,Honda,CR-V,2027,Gris Grafito,53,Disponible,Automatico,Sport Touring HEV,SIM-000431
+SYN00000000000432,Honda,HR-V,2027,Verde,5,Disponible,Automatico,Uniq CVT,SIM-000432
+SYN00000000000433,Honda,HR-V,2027,Plata,28,Disponible,Automatico,Sport,SIM-000433
+SYN00000000000434,Honda,HR-V,2027,Gris Grafito,76,Disponible,Automatico,Touring,SIM-000434
+SYN00000000000435,Honda,Odyssey,2027,Negro,13,Disponible,Automatico,Touring,SIM-000435
+SYN00000000000436,Honda,Odyssey,2027,Verde,61,Disponible,Automatico,Black Edition,SIM-000436
+SYN00000000000437,Honda,Pilot,2026,Plata,43,Disponible,Automatico,Touring,SIM-000437
+SYN00000000000438,Honda,Pilot,2026,Blanco Perla,73,Disponible,Automatico,Black Edition,SIM-000438
+SYN00000000000439,Honda,Prelude,2026,Gris,42,Disponible,Automatico,Prelude,SIM-000439
+SYN00000000000440,Hyundai,Creta,2027,Gris Grafito,54,Disponible,Estandar,Creta GL TM,SIM-000440
+SYN00000000000441,Hyundai,Creta,2027,Negro,5,Disponible,Automatico,Creta GLS IVT,SIM-000441
+SYN00000000000442,Hyundai,Creta,2027,Blanco,60,Disponible,Automatico,Creta GLS Premium IVT,SIM-000442
+SYN00000000000443,Hyundai,Creta,2027,Rojo,47,Disponible,Estandar,Creta Limited Turbo,SIM-000443
+SYN00000000000444,Hyundai,Creta Grand,2027,Verde,42,Disponible,Automatico,GLS Premium AT,SIM-000444
+SYN00000000000445,Hyundai,Creta Grand,2027,Azul,40,Disponible,Automatico,Limited AT,SIM-000445
+SYN00000000000446,Hyundai,Elantra Híbrido,2026,Beige,8,Disponible,Estandar,GLS Híbrido,SIM-000446
+SYN00000000000447,Hyundai,Elantra Híbrido,2026,Rojo,0,Disponible,Estandar,GLS Premium Híbrido,SIM-000447
+SYN00000000000448,Hyundai,Grand i10,2027,Gris Grafito,31,Disponible,Estandar,Grand i10 HB GL TM 2027,SIM-000448
+SYN00000000000449,Hyundai,Grand i10,2027,Blanco,64,Disponible,Estandar,Grand i10 HB GL MID TM 2027,SIM-000449
+SYN00000000000450,Hyundai,Grand i10,2027,Blanco Perla,44,Disponible,Automatico,Grand i10 HB GL MID TA 2027,SIM-000450
+SYN00000000000451,Hyundai,Grand i10,2027,Plata,27,Disponible,Estandar,Grand i10 HB GLS TM 2027,SIM-000451
+SYN00000000000452,Hyundai,Grand i10,2027,Blanco,55,Disponible,Automatico,Grand i10 HB GLS TA 2027,SIM-000452
+SYN00000000000453,Hyundai,Grand i10,2027,Negro,9,Disponible,Estandar,Grand i10 Sedán GL TM 2027,SIM-000453
+SYN00000000000454,Hyundai,Grand i10,2027,Beige,27,Disponible,Estandar,Grand i10 Sedán GL MID TM 2027,SIM-000454
+SYN00000000000455,Hyundai,Grand i10,2027,Plata,6,Disponible,Automatico,Grand i10 Sedán GL MID TA 2027,SIM-000455
+SYN00000000000456,Hyundai,Grand i10,2027,Negro,80,Disponible,Estandar,Grand i10 Sedán GLS TM 2027,SIM-000456
+SYN00000000000457,Hyundai,Grand i10,2027,Azul,66,Disponible,Automatico,Grand i10 Sedán GLS TA 2027,SIM-000457
+SYN00000000000458,Hyundai,HB20,2026,Verde,12,Disponible,Estandar,HB20 Hatchback GL MT,SIM-000458
+SYN00000000000459,Hyundai,HB20,2026,Azul,13,Disponible,Automatico,HB20 Hatchback GL AT,SIM-000459
+SYN00000000000460,Hyundai,HB20,2026,Azul,3,Disponible,Automatico,HB20 Hatchback GL Mid AT,SIM-000460
+SYN00000000000461,Hyundai,HB20,2026,Verde,58,Disponible,Automatico,HB20 Hatchback GLS AT,SIM-000461
+SYN00000000000462,Hyundai,HB20,2026,Gris Grafito,15,Disponible,Estandar,HB20 Sedán GL MT,SIM-000462
+SYN00000000000463,Hyundai,HB20,2026,Azul,9,Disponible,Automatico,HB20 Sedán GL AT,SIM-000463
+SYN00000000000464,Hyundai,HB20,2026,Blanco,33,Disponible,Estandar,HB20 Sedán GL Mid MT,SIM-000464
+SYN00000000000465,Hyundai,HB20,2026,Plata,23,Disponible,Automatico,HB20 Sedán GL Mid AT,SIM-000465
+SYN00000000000466,Hyundai,HB20,2026,Azul,31,Disponible,Automatico,HB20 Sedán GLS AT,SIM-000466
+SYN00000000000467,Hyundai,Palisade Híbrida,2027,Beige,66,Disponible,Automatico,Limited Tech AWD Híbrida,SIM-000467
+SYN00000000000468,Hyundai,Santa Fe Híbrida,2026,Blanco Perla,58,Disponible,Automatico,GLS Premium Híbrida,SIM-000468
+SYN00000000000469,Hyundai,Santa Fe Híbrida,2027,Azul,77,Disponible,Automatico,Limited Tech TA Híbrida,SIM-000469
+SYN00000000000470,Hyundai,Tucson,2026,Gris Grafito,55,Disponible,Automatico,GLS TA,SIM-000470
+SYN00000000000471,Hyundai,Tucson,2026,Plata,55,Disponible,Automatico,Limited TA,SIM-000471
+SYN00000000000472,Hyundai,Tucson,2026,Rojo,48,Disponible,Automatico,Limited Tech TA,SIM-000472
+SYN00000000000473,Hyundai,Tucson Híbrida,2026,Plata,33,Disponible,Automatico,Limited Tech Híbrida,SIM-000473
+SYN00000000000474,Hyundai,Venue,2027,Beige,6,Disponible,Estandar,GL TM,SIM-000474
+SYN00000000000475,Hyundai,Venue,2027,Beige,55,Disponible,Estandar,Limited DCT,SIM-000475
+SYN00000000000476,Isuzu,D-MAX,2026,Plata,34,Disponible,Estandar,SE 4x2 MT,SIM-000476
+SYN00000000000477,Isuzu,D-MAX,2026,Negro,48,Disponible,Estandar,HL 4x4 MT,SIM-000477
+SYN00000000000478,Isuzu,D-MAX,2026,Blanco Perla,35,Disponible,Automatico,HL 4x4 AT,SIM-000478
+SYN00000000000479,Isuzu,D-MAX,2026,Plata,5,Disponible,Automatico,DX 4x4 AT,SIM-000479
+SYN00000000000480,JAC,E10X,2026,Negro,58,Disponible,Automatico,Pure Electric,SIM-000480
+SYN00000000000481,JAC,E30X,2026,Gris,62,Disponible,Automatico,Advanced,SIM-000481
+SYN00000000000482,JAC,E30X,2026,Plata,26,Disponible,Automatico,Limited,SIM-000482
+SYN00000000000483,JAC,Frison T5,2027,Negro,70,Disponible,Estandar,Cabina sencilla MT,SIM-000483
+SYN00000000000484,JAC,Frison T5,2026,Verde,44,Disponible,Estandar,Cabina sencilla MT,SIM-000484
+SYN00000000000485,JAC,Frison T8,2026,Negro,31,Disponible,Estandar,MT,SIM-000485
+SYN00000000000486,JAC,Frison T9,2027,Negro,72,Disponible,Automatico,Advance 4x2 AT,SIM-000486
+SYN00000000000487,JAC,Frison T9,2027,Gris,62,Disponible,Automatico,Luxury 4x4 AT,SIM-000487
+SYN00000000000488,JAC,Frison T9,2026,Beige,48,Disponible,Automatico,Advance 4x2 AT,SIM-000488
+SYN00000000000489,JAC,Frison T9,2026,Negro,48,Disponible,Automatico,Luxury 4x4 AT,SIM-000489
+SYN00000000000490,JAC,JAC 2,2026,Negro,1,Disponible,Estandar,Smart MT,SIM-000490
+SYN00000000000491,JAC,JAC 2,2026,Gris,18,Disponible,Automatico,Smart CVT,SIM-000491
+SYN00000000000492,JAC,JAC 4,2027,Negro,39,Disponible,Automatico,Active CVT,SIM-000492
+SYN00000000000493,JAC,JAC 4,2026,Negro,58,Disponible,Estandar,Comfort MT,SIM-000493
+SYN00000000000494,JAC,JAC 4,2026,Blanco,33,Disponible,Automatico,Active CVT,SIM-000494
+SYN00000000000495,JAC,JAC 6,2027,Azul,71,Disponible,Estandar,Limited,SIM-000495
+SYN00000000000496,JAC,JAC 6 PHEV,2027,Azul,47,Disponible,Automatico,Dual e-drive,SIM-000496
+SYN00000000000497,JAC,JAC 6 PHEV,2026,Rojo,23,Disponible,Automatico,Dual e-drive,SIM-000497
+SYN00000000000498,JAC,JAC 8,2027,Blanco Perla,37,Disponible,Estandar,Limited DCT,SIM-000498
+SYN00000000000499,JAC,JAC 8,2026,Blanco,67,Disponible,Estandar,Limited DCT,SIM-000499
+SYN00000000000500,JAC,Sei2 Flex,2026,Negro,28,Disponible,Estandar,MT,SIM-000500
+SYN00000000000501,JAC,Sunray Pasajeros,2027,Plata,56,Disponible,Estandar,Euro 6,SIM-000501
+SYN00000000000502,JAC,Sunray Pasajeros,2026,Beige,0,Disponible,Estandar,Euro 6,SIM-000502
+SYN00000000000503,JAC,Traveler PHEV,2026,Blanco,50,Disponible,Automatico,Dual e-drive,SIM-000503
+SYN00000000000504,Jaecoo,Jaecoo 5,2026,Gris Grafito,30,Disponible,Automatico,Elemental,SIM-000504
+SYN00000000000505,Jaecoo,Jaecoo 5,2026,Gris Grafito,52,Disponible,Automatico,Inspire,SIM-000505
+SYN00000000000506,Jaecoo,Jaecoo 7,2025,Gris Grafito,9,Disponible,Estandar,Inspire,SIM-000506
+SYN00000000000507,Jaecoo,Jaecoo 7,2025,Blanco,58,Disponible,Estandar,Refine AWD,SIM-000507
+SYN00000000000508,Jaecoo,Jaecoo 7 PHEV (SHS),2026,Blanco Perla,55,Disponible,Automatico,Elemental,SIM-000508
+SYN00000000000509,Jaecoo,Jaecoo 7 PHEV (SHS),2026,Gris Grafito,19,Disponible,Automatico,Inspire,SIM-000509
+SYN00000000000510,Jeep,Cherokee,2027,Verde,14,Disponible,Automatico,Limited HEV 1.6L Turbo 4x4,SIM-000510
+SYN00000000000511,Jeep,Cherokee,2027,Blanco,11,Disponible,Automatico,Overland HEV 1.6L Turbo 4x4,SIM-000511
+SYN00000000000512,Jeep,Commander,2026,Azul,38,Disponible,Automatico,Overland FWD 6AT 1.3L Turbo,SIM-000512
+SYN00000000000513,Jeep,Compass,2026,Negro,27,Disponible,Automatico,Limited Premium 4X2 ATX6 1.3L Turbo,SIM-000513
+SYN00000000000514,Jeep,Compass,2026,Gris Grafito,69,Disponible,Automatico,Altitude 4X2 ATX6 1.3L Turbo,SIM-000514
+SYN00000000000515,Jeep,Compass,2026,Azul,3,Disponible,Automatico,High Altitude AWD ATX8 2.0L Turbo,SIM-000515
+SYN00000000000516,Jeep,Grand Cherokee,2027,Beige,61,Disponible,Automatico,Altitude I4 Turbo 4X2,SIM-000516
+SYN00000000000517,Jeep,Grand Cherokee,2027,Plata,35,Disponible,Automatico,Limited I4 Turbo 4X4,SIM-000517
+SYN00000000000518,Jeep,Grand Cherokee,2027,Plata,29,Disponible,Automatico,Limited L I4 Turbo 4X4,SIM-000518
+SYN00000000000519,Jeep,Grand Cherokee,2026,Azul,41,Disponible,Automatico,Summit I4 Turbo 4X4,SIM-000519
+SYN00000000000520,Jeep,Grand Wagoneer,2027,Negro,19,Disponible,Automatico,L Limited 4x4,SIM-000520
+SYN00000000000521,Jeep,JT,2026,Negro,71,Disponible,Automatico,Willys 4X4,SIM-000521
+SYN00000000000522,Jeep,JT,2026,Azul,72,Disponible,Automatico,Rubicon 4x4,SIM-000522
+SYN00000000000523,Jeep,JT,2026,Gris,69,Disponible,Automatico,Mojave 4x4,SIM-000523
+SYN00000000000524,Jeep,Renegade,2026,Blanco,2,Disponible,Automatico,Latitude 1.3L Turbo 6AT,SIM-000524
+SYN00000000000525,Jeep,Renegade,2026,Plata,46,Disponible,Automatico,Limited S 1.3L Turbo 6AT,SIM-000525
+SYN00000000000526,Jeep,Wagoneer L,2025,Rojo,55,Disponible,Automatico,Series III 4X4,SIM-000526
+SYN00000000000527,Jeep,Wagoneer L,2025,Plata,37,Disponible,Automatico,Series III 4X4 Premium Package,SIM-000527
+SYN00000000000528,Jeep,Wrangler,2026,Blanco Perla,79,Disponible,Automatico,Unlimited Willys 2.0L Turbo 4x4,SIM-000528
+SYN00000000000529,Jeep,Wrangler,2026,Blanco Perla,16,Disponible,Automatico,Unlimited Willys 41 2.0L Turbo 4x4,SIM-000529
+SYN00000000000530,Jeep,Wrangler,2026,Azul,25,Disponible,Automatico,Rubicon 2.0L Turbo 4x4,SIM-000530
+SYN00000000000531,Jeep,Wrangler,2026,Negro,49,Disponible,Automatico,Unlimited Sahara 2.0L Turbo 4x4,SIM-000531
+SYN00000000000532,Jeep,Wrangler,2026,Plata,56,Disponible,Automatico,Unlimited Rubicon 2.0L Turbo 4x4,SIM-000532
+SYN00000000000533,Jetour,Dashing,2025,Gris Grafito,4,Disponible,Estandar,Dashing,SIM-000533
+SYN00000000000534,Jetour,F700,2027,Gris,4,Disponible,Automatico,Wild,SIM-000534
+SYN00000000000535,Jetour,G700,2027,Blanco,13,Disponible,Automatico,Wild,SIM-000535
+SYN00000000000536,Jetour,G700,2027,Gris,68,Disponible,Automatico,Wild Diamond,SIM-000536
+SYN00000000000537,Jetour,T1,2026,Azul,14,Disponible,Estandar,Adventure,SIM-000537
+SYN00000000000538,Jetour,T1,2027,Negro,73,Disponible,Estandar,Savage,SIM-000538
+SYN00000000000539,Jetour,T1,2027,Rojo,6,Disponible,Automatico,Wild,SIM-000539
+SYN00000000000540,Jetour,T1 i-DM,2027,Gris Grafito,50,Disponible,Automatico,Savage PHEV,SIM-000540
+SYN00000000000541,Jetour,T2,2026,Azul,26,Disponible,Estandar,Savage,SIM-000541
+SYN00000000000542,Jetour,T2,2027,Blanco Perla,16,Disponible,Estandar,Wild,SIM-000542
+SYN00000000000543,Jetour,T2 i-DM,2027,Blanco,69,Disponible,Automatico,Savage i-DM,SIM-000543
+SYN00000000000544,Jetour,T2 i-DM XWD,2027,Rojo,16,Disponible,Automatico,Wild XWD,SIM-000544
+SYN00000000000545,Kia,EV3,2027,Blanco,42,Disponible,Automatico,EX,SIM-000545
+SYN00000000000546,Kia,EV3,2027,Plata,5,Disponible,Automatico,SXL,SIM-000546
+SYN00000000000547,Kia,K3 Hatchback,2027,Gris,29,Disponible,Estandar,LX TM,SIM-000547
+SYN00000000000548,Kia,K3 Hatchback,2027,Blanco Perla,47,Disponible,Automatico,EX TA,SIM-000548
+SYN00000000000549,Kia,K3 Hatchback,2027,Gris,71,Disponible,Automatico,EX PACK TA,SIM-000549
+SYN00000000000550,Kia,K3 Hatchback,2027,Blanco,77,Disponible,Automatico,GT-Line TA,SIM-000550
+SYN00000000000551,Kia,K3 Sedán,2027,Plata,66,Disponible,Estandar,L TM,SIM-000551
+SYN00000000000552,Kia,K3 Sedán,2027,Plata,19,Disponible,Automatico,L TA,SIM-000552
+SYN00000000000553,Kia,K3 Sedán,2027,Blanco,16,Disponible,Estandar,LX TM,SIM-000553
+SYN00000000000554,Kia,K3 Sedán,2027,Blanco,74,Disponible,Automatico,LX TA,SIM-000554
+SYN00000000000555,Kia,K3 Sedán,2027,Negro,74,Disponible,Automatico,EX TA,SIM-000555
+SYN00000000000556,Kia,K3 Sedán,2027,Blanco,4,Disponible,Automatico,GT-Line TA,SIM-000556
+SYN00000000000557,Kia,K4 Hatchback,2027,Gris Grafito,3,Disponible,Automatico,EX IVT,SIM-000557
+SYN00000000000558,Kia,K4 Hatchback,2027,Beige,16,Disponible,Automatico,GT-Line IVT,SIM-000558
+SYN00000000000559,Kia,K4 Hatchback,2027,Gris Grafito,63,Disponible,Automatico,GT-Line Turbo TA,SIM-000559
+SYN00000000000560,Kia,K4 Sedán,2027,Gris Grafito,70,Disponible,Estandar,L TM,SIM-000560
+SYN00000000000561,Kia,K4 Sedán,2027,Beige,47,Disponible,Automatico,L IVT,SIM-000561
+SYN00000000000562,Kia,K4 Sedán,2027,Beige,24,Disponible,Estandar,LX TM,SIM-000562
+SYN00000000000563,Kia,K4 Sedán,2027,Blanco,23,Disponible,Automatico,LX IVT,SIM-000563
+SYN00000000000564,Kia,K4 Sedán,2027,Azul,37,Disponible,Automatico,EX IVT,SIM-000564
+SYN00000000000565,Kia,K4 Sedán,2027,Beige,18,Disponible,Automatico,GT-Line IVT,SIM-000565
+SYN00000000000566,Kia,K4 Sedán,2027,Beige,74,Disponible,Automatico,GT-Line Turbo TA,SIM-000566
+SYN00000000000567,Kia,Niro Híbrida,2026,Blanco Perla,78,Disponible,Estandar,EX,SIM-000567
+SYN00000000000568,Kia,Seltos,2027,Rojo,11,Disponible,Automatico,LX 2027,SIM-000568
+SYN00000000000569,Kia,Seltos,2027,Gris,42,Disponible,Automatico,EX 2027,SIM-000569
+SYN00000000000570,Kia,Seltos,2027,Plata,44,Disponible,Automatico,EX PACK 2027,SIM-000570
+SYN00000000000571,Kia,Seltos,2027,Azul,18,Disponible,Automatico,SX 2027,SIM-000571
+SYN00000000000572,Kia,Seltos Híbrida,2027,Blanco,44,Disponible,Estandar,SXL,SIM-000572
+SYN00000000000573,Kia,Seltos Híbrida,2027,Blanco,56,Disponible,Estandar,X-Line,SIM-000573
+SYN00000000000574,Kia,Sonet,2027,Blanco,51,Disponible,Estandar,LX MT,SIM-000574
+SYN00000000000575,Kia,Sonet,2027,Blanco Perla,66,Disponible,Automatico,LX IVT,SIM-000575
+SYN00000000000576,Kia,Sonet,2027,Verde,61,Disponible,Automatico,EX IVT,SIM-000576
+SYN00000000000577,Kia,Sonet,2027,Azul,68,Disponible,Automatico,SX IVT,SIM-000577
+SYN00000000000578,Kia,Sorento,2026,Blanco,68,Disponible,Automatico,EX,SIM-000578
+SYN00000000000579,Kia,Sorento,2026,Gris,17,Disponible,Automatico,EX Pack,SIM-000579
+SYN00000000000580,Kia,Sorento,2026,Gris,39,Disponible,Estandar,SXL,SIM-000580
+SYN00000000000581,Kia,Sportage,2027,Rojo,2,Disponible,Automatico,EX,SIM-000581
+SYN00000000000582,Kia,Sportage,2027,Verde,79,Disponible,Automatico,SX,SIM-000582
+SYN00000000000583,Kia,Sportage,2027,Plata,19,Disponible,Automatico,X-LINE,SIM-000583
+SYN00000000000584,Kia,Sportage,2027,Verde,79,Disponible,Automatico,X-LINE Terracota,SIM-000584
+SYN00000000000585,Kia,Sportage Híbrida,2027,Blanco Perla,71,Disponible,Automatico,EX Pack,SIM-000585
+SYN00000000000586,Kia,Sportage Híbrida,2027,Verde,61,Disponible,Automatico,X-Line,SIM-000586
+SYN00000000000587,Kia,Sportage Híbrida,2027,Blanco,44,Disponible,Automatico,X-Line Terracota Brown,SIM-000587
+SYN00000000000588,Kia,Telluride,2025,Gris Grafito,18,Disponible,Automatico,SX,SIM-000588
+SYN00000000000589,Lexus,ES,2026,Verde,11,Disponible,Automatico,ES 350h Premium,SIM-000589
+SYN00000000000590,Lexus,ES,2026,Beige,76,Disponible,Automatico,ES 350h Luxury,SIM-000590
+SYN00000000000591,Lexus,GX,2026,Azul,24,Disponible,Automatico,GX 550 Overtrail+,SIM-000591
+SYN00000000000592,Lexus,GX,2026,Gris,23,Disponible,Automatico,GX 550 Luxury+,SIM-000592
+SYN00000000000593,Lexus,IS,2026,Negro,12,Disponible,Automatico,IS 350 F SPORT,SIM-000593
+SYN00000000000594,Lexus,LX,2026,Negro,47,Disponible,Automatico,LX 700h F SPORT,SIM-000594
+SYN00000000000595,Lexus,LX,2026,Gris,16,Disponible,Automatico,LX 700h Luxury,SIM-000595
+SYN00000000000596,Lexus,NX,2026,Negro,67,Disponible,Automatico,NX 350h Base,SIM-000596
+SYN00000000000597,Lexus,NX,2026,Azul,35,Disponible,Automatico,NX 350h F SPORT,SIM-000597
+SYN00000000000598,Lexus,NX,2026,Azul,43,Disponible,Automatico,NX 350h Luxury,SIM-000598
+SYN00000000000599,Lexus,RX,2026,Blanco,22,Disponible,Automatico,RX 350,SIM-000599
+SYN00000000000600,Lexus,RX,2026,Azul,13,Disponible,Automatico,RX 350h,SIM-000600
+SYN00000000000601,Lexus,RX,2026,Verde,2,Disponible,Automatico,RX 500h F SPORT,SIM-000601
+SYN00000000000602,Lexus,TX,2026,Negro,61,Disponible,Automatico,TX 500h F SPORT,SIM-000602
+SYN00000000000603,Lexus,UX,2026,Blanco,7,Disponible,Automatico,UX 300h,SIM-000603
+SYN00000000000604,Lexus,UX,2026,Negro,35,Disponible,Automatico,UX 300h F SPORT,SIM-000604
+SYN00000000000605,Mazda,BT-50,2026,Gris Grafito,25,Disponible,Automatico,Signature,SIM-000605
+SYN00000000000606,Mazda,CX-3,2026,Gris Grafito,9,Disponible,Automatico,i,SIM-000606
+SYN00000000000607,Mazda,CX-3,2026,Verde,17,Disponible,Automatico,i Sport,SIM-000607
+SYN00000000000608,Mazda,CX-30,2026,Azul,72,Disponible,Automatico,i 2026,SIM-000608
+SYN00000000000609,Mazda,CX-30,2026,Blanco,38,Disponible,Automatico,i Sport 2026,SIM-000609
+SYN00000000000610,Mazda,CX-30,2026,Plata,33,Disponible,Automatico,i Grand Touring 2026,SIM-000610
+SYN00000000000611,Mazda,CX-30,2026,Verde,56,Disponible,Automatico,Signature 2026,SIM-000611
+SYN00000000000612,Mazda,CX-5,2026,Azul,27,Disponible,Automatico,i Sport,SIM-000612
+SYN00000000000613,Mazda,CX-5,2026,Verde,26,Disponible,Automatico,i Grand Touring,SIM-000613
+SYN00000000000614,Mazda,CX-5,2026,Beige,66,Disponible,Automatico,Signature,SIM-000614
+SYN00000000000615,Mazda,CX-50,2027,Negro,69,Disponible,Automatico,i Grand Touring,SIM-000615
+SYN00000000000616,Mazda,CX-70,2026,Azul,32,Disponible,Automatico,Carbon Edition MHEV,SIM-000616
+SYN00000000000617,Mazda,CX-90,2026,Blanco Perla,61,Disponible,Automatico,Signature MHEV,SIM-000617
+SYN00000000000618,Mazda,CX-90,2026,Blanco Perla,7,Disponible,Automatico,Signature MHEV (asientos capitán),SIM-000618
+SYN00000000000619,Mazda,CX-90,2027,Blanco,9,Disponible,Automatico,Signature PHEV,SIM-000619
+SYN00000000000620,Mazda,Mazda2 Hatchback,2026,Azul,23,Disponible,Estandar,i Sport TM,SIM-000620
+SYN00000000000621,Mazda,Mazda2 Hatchback,2026,Azul,74,Disponible,Automatico,i Sport TA,SIM-000621
+SYN00000000000622,Mazda,Mazda2 Hatchback,2026,Verde,60,Disponible,Automatico,i Grand Touring,SIM-000622
+SYN00000000000623,Mazda,Mazda2 Hatchback,2026,Verde,17,Disponible,Automatico,Signature,SIM-000623
+SYN00000000000624,Mazda,Mazda2 Sedán,2026,Verde,68,Disponible,Estandar,i TM,SIM-000624
+SYN00000000000625,Mazda,Mazda2 Sedán,2026,Blanco Perla,15,Disponible,Automatico,i TA,SIM-000625
+SYN00000000000626,Mazda,Mazda2 Sedán,2026,Gris Grafito,23,Disponible,Estandar,i Sport TM,SIM-000626
+SYN00000000000627,Mazda,Mazda2 Sedán,2026,Negro,8,Disponible,Automatico,i Sport TA,SIM-000627
+SYN00000000000628,Mazda,Mazda2 Sedán,2026,Gris Grafito,77,Disponible,Automatico,i Grand Touring,SIM-000628
+SYN00000000000629,Mazda,Mazda2 Sedán,2026,Blanco,5,Disponible,Automatico,Signature,SIM-000629
+SYN00000000000630,Mazda,Mazda3 Hatchback,2026,Plata,1,Disponible,Automatico,i Sport,SIM-000630
+SYN00000000000631,Mazda,Mazda3 Hatchback,2026,Gris,73,Disponible,Automatico,i Grand Touring,SIM-000631
+SYN00000000000632,Mazda,Mazda3 Hatchback,2026,Blanco,17,Disponible,Automatico,Signature,SIM-000632
+SYN00000000000633,Mazda,Mazda3 Sedán,2026,Verde,16,Disponible,Estandar,i TM,SIM-000633
+SYN00000000000634,Mazda,Mazda3 Sedán,2026,Blanco,57,Disponible,Automatico,i TA,SIM-000634
+SYN00000000000635,Mazda,Mazda3 Sedán,2026,Beige,69,Disponible,Automatico,i Sport,SIM-000635
+SYN00000000000636,Mazda,Mazda3 Sedán,2026,Plata,66,Disponible,Automatico,i Grand Touring,SIM-000636
+SYN00000000000637,Mazda,Mazda3 Sedán,2026,Blanco Perla,48,Disponible,Automatico,i Grand Touring MHEV,SIM-000637
+SYN00000000000638,Mazda,Mazda3 Sedán,2026,Blanco Perla,58,Disponible,Automatico,Signature,SIM-000638
+SYN00000000000639,Mazda,MX-5,2026,Gris Grafito,53,Disponible,Estandar,i Sport,SIM-000639
+SYN00000000000640,Mazda,MX-5,2026,Negro,26,Disponible,Automatico,i Grand Touring,SIM-000640
+SYN00000000000641,Mazda,MX-5,2026,Blanco,56,Disponible,Automatico,RF i Grand Touring,SIM-000641
+SYN00000000000642,Mercedes-Benz,CLA,2027,Azul,71,Disponible,Automatico,CLA 200 HEV,SIM-000642
+SYN00000000000643,Mercedes-Benz,CLA,2027,Blanco,29,Disponible,Automatico,CLA 200 BEV,SIM-000643
+SYN00000000000644,Mercedes-Benz,Clase A Hatchback,2027,Beige,6,Disponible,Automatico,A 200 MH Night Edition,SIM-000644
+SYN00000000000645,Mercedes-Benz,Clase A Hatchback,2027,Gris,39,Disponible,Estandar,Mercedes-AMG A 35 4MATIC MH,SIM-000645
+SYN00000000000646,Mercedes-Benz,Clase A Hatchback,2027,Negro,63,Disponible,Estandar,Mercedes-AMG A 45 S 4MATIC+,SIM-000646
+SYN00000000000647,Mercedes-Benz,Clase C,2026,Rojo,11,Disponible,Automatico,C 200 Sport,SIM-000647
+SYN00000000000648,Mercedes-Benz,Clase C,2026,Plata,11,Disponible,Automatico,C 200 Stellar Edition,SIM-000648
+SYN00000000000649,Mercedes-Benz,Clase E,2027,Azul,23,Disponible,Automatico,E 200,SIM-000649
+SYN00000000000650,Mercedes-Benz,Clase E,2027,Beige,61,Disponible,Automatico,E 350 e with EQ Hybrid Technology,SIM-000650
+SYN00000000000651,Mercedes-Benz,Clase E,2027,Beige,20,Disponible,Automatico,Mercedes-AMG E 53 HYBRID 4MATIC+,SIM-000651
+SYN00000000000652,Mercedes-Benz,Clase G,2026,Negro,63,Disponible,Automatico,G 500,SIM-000652
+SYN00000000000653,Mercedes-Benz,Clase G,2025,Gris,30,Disponible,Automatico,G 580 con tecnología EQ,SIM-000653
+SYN00000000000654,Mercedes-Benz,Clase G,2026,Plata,35,Disponible,Automatico,Mercedes-AMG G 63,SIM-000654
+SYN00000000000655,Mercedes-Benz,Clase S,2027,Blanco Perla,57,Disponible,Automatico,S 450 L 4MATIC,SIM-000655
+SYN00000000000656,Mercedes-Benz,CLE Coupé,2027,Plata,11,Disponible,Automatico,CLE 300 4MATIC,SIM-000656
+SYN00000000000657,Mercedes-Benz,CLE Coupé,2027,Blanco,77,Disponible,Automatico,Mercedes-AMG CLE 53 4MATIC+,SIM-000657
+SYN00000000000658,Mercedes-Benz,EQS SUV,2027,Gris,18,Disponible,Automatico,EQS 450 4MATIC SUV,SIM-000658
+SYN00000000000659,Mercedes-Benz,GLA,2027,Beige,26,Disponible,Estandar,GLA 200 MH,SIM-000659
+SYN00000000000660,Mercedes-Benz,GLA,2027,Negro,21,Disponible,Estandar,GLA 200 MH Night Edition,SIM-000660
+SYN00000000000661,Mercedes-Benz,GLA,2027,Negro,51,Disponible,Estandar,Mercedes-AMG GLA 35 4MATIC MH,SIM-000661
+SYN00000000000662,Mercedes-Benz,GLB,2027,Plata,50,Disponible,Automatico,GLB 200 HEV,SIM-000662
+SYN00000000000663,Mercedes-Benz,GLB,2027,Gris Grafito,74,Disponible,Automatico,GLB 220 HEV 4MATIC,SIM-000663
+SYN00000000000664,Mercedes-Benz,GLC,2027,Gris,37,Disponible,Automatico,GLC 200 4MATIC,SIM-000664
+SYN00000000000665,Mercedes-Benz,GLC,2027,Verde,73,Disponible,Automatico,GLC 300 4MATIC,SIM-000665
+SYN00000000000666,Mercedes-Benz,GLC,2027,Plata,46,Disponible,Automatico,GLC 350 e 4MATIC with EQ Hybrid Technology,SIM-000666
+SYN00000000000667,Mercedes-Benz,GLC,2027,Azul,53,Disponible,Automatico,Mercedes-AMG GLC 53 4MATIC+,SIM-000667
+SYN00000000000668,Mercedes-Benz,GLC Coupé,2027,Blanco,64,Disponible,Automatico,GLC 300 4MATIC Coupé,SIM-000668
+SYN00000000000669,Mercedes-Benz,GLC Coupé,2027,Gris Grafito,32,Disponible,Automatico,GLC 350 e 4MATIC Coupé with EQ Hybrid Technology,SIM-000669
+SYN00000000000670,Mercedes-Benz,GLC Coupé,2027,Blanco,80,Disponible,Automatico,Mercedes-AMG GLC 53 4MATIC+ Coupé,SIM-000670
+SYN00000000000671,Mercedes-Benz,GLE,2027,Blanco,80,Disponible,Automatico,GLE 450 4MATIC MH,SIM-000671
+SYN00000000000672,Mercedes-Benz,GLE,2027,Gris,63,Disponible,Automatico,GLE 450 e 4MATIC Plug-in-Hybrid,SIM-000672
+SYN00000000000673,Mercedes-Benz,GLE,2027,Azul,66,Disponible,Automatico,Mercedes-AMG GLE 53 HYBRID 4MATIC+,SIM-000673
+SYN00000000000674,Mercedes-Benz,GLE Coupé,2027,Blanco Perla,43,Disponible,Automatico,GLE 450 4MATIC Coupé MH,SIM-000674
+SYN00000000000675,Mercedes-Benz,GLE Coupé,2027,Gris Grafito,2,Disponible,Automatico,GLE 450 e 4MATIC Coupé Plug-in-Hybrid,SIM-000675
+SYN00000000000676,Mercedes-Benz,GLE Coupé,2027,Azul,28,Disponible,Automatico,Mercedes-AMG GLE 53 HYBRID 4MATIC+ Coupé,SIM-000676
+SYN00000000000677,Mercedes-Benz,GLS,2026,Verde,56,Disponible,Automatico,GLS 450 4MATIC MH,SIM-000677
+SYN00000000000678,Mercedes-Benz,GLS,2026,Rojo,0,Disponible,Automatico,GLS 580 4MATIC MH,SIM-000678
+SYN00000000000679,Mercedes-Benz,Mercedes-AMG GT Coupé,2027,Beige,57,Disponible,Automatico,Mercedes-AMG GT 63 S E PERFORMANCE,SIM-000679
+SYN00000000000680,Mercedes-Benz,Mercedes-Maybach Clase S,2027,Gris Grafito,42,Disponible,Automatico,Mercedes-Maybach S 680 4MATIC,SIM-000680
+SYN00000000000681,Mercedes-Benz,Mercedes-Maybach EQS SUV,2027,Beige,28,Disponible,Automatico,Mercedes-Maybach EQS 680 SUV,SIM-000681
+SYN00000000000682,Mercedes-Benz,Mercedes-Maybach GLS,2026,Rojo,22,Disponible,Automatico,Mercedes-Maybach GLS 600 4MATIC,SIM-000682
+SYN00000000000683,Mercedes-Benz,Mercedes-Maybach SL,2027,Plata,13,Disponible,Automatico,Mercedes-Maybach SL 680 Monogram Series,SIM-000683
+SYN00000000000684,MG,Cyberster,2025,Azul,73,Disponible,Automatico,Trophy AWD 100 Años,SIM-000684
+SYN00000000000685,MG,Cyberster,2025,Gris Grafito,77,Disponible,Automatico,Trophy AWD 100 Años Red Top,SIM-000685
+SYN00000000000686,MG,Cyberster,2026,Blanco Perla,40,Disponible,Automatico,Trophy AT,SIM-000686
+SYN00000000000687,MG,Cyberster,2026,Blanco,11,Disponible,Automatico,Trophy Red Top AT,SIM-000687
+SYN00000000000688,MG,HS Hybrid+,2026,Azul,6,Disponible,Automatico,HEV Excite AT,SIM-000688
+SYN00000000000689,MG,HS Hybrid+,2026,Blanco Perla,11,Disponible,Automatico,HEV Premier AT,SIM-000689
+SYN00000000000690,MG,HS PHEV,2026,Azul,34,Disponible,Automatico,PHEV Excite AT,SIM-000690
+SYN00000000000691,MG,HS PHEV,2026,Verde,41,Disponible,Automatico,PHEV Trophy AT,SIM-000691
+SYN00000000000692,MG,HS Turbo,2026,Negro,2,Disponible,Estandar,Excite DCT,SIM-000692
+SYN00000000000693,MG,HS Turbo,2026,Plata,19,Disponible,Automatico,Trophy AT,SIM-000693
+SYN00000000000694,MG,IM LS7,2025,Blanco Perla,69,Disponible,Automatico,Elite AT,SIM-000694
+SYN00000000000695,MG,MG3,2026,Gris,43,Disponible,Estandar,Cool MT,SIM-000695
+SYN00000000000696,MG,MG3,2026,Plata,56,Disponible,Estandar,Style MT,SIM-000696
+SYN00000000000697,MG,MG3,2026,Blanco,4,Disponible,Automatico,Style CVT,SIM-000697
+SYN00000000000698,MG,MG3,2026,Verde,70,Disponible,Automatico,Excite CVT,SIM-000698
+SYN00000000000699,MG,MG3 Hybrid+,2026,Blanco Perla,65,Disponible,Automatico,HEV Excite AT,SIM-000699
+SYN00000000000700,MG,MG3 Hybrid+,2026,Blanco Perla,78,Disponible,Automatico,HEV Elegance AT,SIM-000700
+SYN00000000000701,MG,MG4 Electric,2025,Blanco Perla,74,Disponible,Automatico,Style AT,SIM-000701
+SYN00000000000702,MG,MG4 Electric,2025,Rojo,13,Disponible,Automatico,Extended Range AT,SIM-000702
+SYN00000000000703,MG,MG5,2027,Gris Grafito,46,Disponible,Estandar,Style MT 2027,SIM-000703
+SYN00000000000704,MG,MG5,2027,Gris Grafito,46,Disponible,Estandar,Excite MT 2027,SIM-000704
+SYN00000000000705,MG,MG5,2027,Rojo,55,Disponible,Automatico,Excite CVT 2027,SIM-000705
+SYN00000000000706,MG,MG5,2027,Blanco Perla,18,Disponible,Automatico,Elegance CVT 2027,SIM-000706
+SYN00000000000707,MG,MG7,2026,Azul,69,Disponible,Automatico,Premier AT,SIM-000707
+SYN00000000000708,MG,MG7,2026,Gris Grafito,49,Disponible,Automatico,Trophy AT,SIM-000708
+SYN00000000000709,MG,RX9,2025,Azul,17,Disponible,Automatico,Elegance AT,SIM-000709
+SYN00000000000710,MG,RX9,2025,Blanco,48,Disponible,Automatico,Premier AT,SIM-000710
+SYN00000000000711,MG,ZS Hybrid+,2026,Gris,56,Disponible,Automatico,HEV Excite AT,SIM-000711
+SYN00000000000712,MG,ZS Hybrid+,2026,Azul,2,Disponible,Automatico,HEV Elegance AT,SIM-000712
+SYN00000000000713,MG,ZS Turbo,2026,Azul,36,Disponible,Automatico,Excite CVT,SIM-000713
+SYN00000000000714,MG,ZS Turbo,2026,Beige,74,Disponible,Automatico,Elegance CVT,SIM-000714
+SYN00000000000715,MINI,Aceman,2026,Plata,19,Disponible,Automatico,E,SIM-000715
+SYN00000000000716,MINI,Aceman,2026,Blanco,52,Disponible,Automatico,SE,SIM-000716
+SYN00000000000717,MINI,Aceman,2026,Beige,45,Disponible,Automatico,John Cooper Works Aceman E,SIM-000717
+SYN00000000000718,MINI,Cooper 3 Puertas,2027,Beige,64,Disponible,Automatico,C,SIM-000718
+SYN00000000000719,MINI,Cooper 3 Puertas,2027,Plata,26,Disponible,Automatico,S,SIM-000719
+SYN00000000000720,MINI,Cooper 3 Puertas,2027,Verde,54,Disponible,Automatico,John Cooper Works,SIM-000720
+SYN00000000000721,MINI,Cooper 3 Puertas,2027,Gris Grafito,72,Disponible,Automatico,John Cooper Works GP Inspired Edition,SIM-000721
+SYN00000000000722,MINI,Cooper 5 Puertas,2026,Gris,1,Disponible,Automatico,C,SIM-000722
+SYN00000000000723,MINI,Cooper 5 Puertas,2026,Negro,15,Disponible,Automatico,S,SIM-000723
+SYN00000000000724,MINI,Cooper Convertible,2026,Rojo,53,Disponible,Automatico,C,SIM-000724
+SYN00000000000725,MINI,Cooper Convertible,2026,Azul,50,Disponible,Automatico,S,SIM-000725
+SYN00000000000726,MINI,Cooper Convertible,2026,Azul,76,Disponible,Automatico,John Cooper Works Convertible,SIM-000726
+SYN00000000000727,MINI,Cooper Eléctrico,2026,Blanco Perla,3,Disponible,Automatico,E,SIM-000727
+SYN00000000000728,MINI,Cooper Eléctrico,2026,Plata,53,Disponible,Automatico,SE,SIM-000728
+SYN00000000000729,MINI,Cooper Eléctrico,2026,Gris,63,Disponible,Automatico,SE Paul Smith Edition,SIM-000729
+SYN00000000000730,MINI,Cooper Eléctrico,2027,Blanco Perla,44,Disponible,Automatico,John Cooper Works Eléctrico,SIM-000730
+SYN00000000000731,MINI,Countryman,2026,Negro,43,Disponible,Automatico,C,SIM-000731
+SYN00000000000732,MINI,Countryman,2026,Verde,15,Disponible,Automatico,S ALL4,SIM-000732
+SYN00000000000733,MINI,Countryman,2026,Blanco,37,Disponible,Automatico,E,SIM-000733
+SYN00000000000734,MINI,Countryman,2026,Azul,9,Disponible,Automatico,SE ALL4,SIM-000734
+SYN00000000000735,MINI,Countryman,2026,Rojo,67,Disponible,Automatico,John Cooper Works ALL4,SIM-000735
+SYN00000000000736,Mitsubishi,L200,2026,Negro,56,Disponible,Estandar,GLX TM 4X2 Gasolina,SIM-000736
+SYN00000000000737,Mitsubishi,L200,2026,Azul,63,Disponible,Estandar,GLX TM 4X4 Diésel,SIM-000737
+SYN00000000000738,Mitsubishi,L200,2026,Blanco Perla,40,Disponible,Automatico,GLS AT 4X4 Diésel,SIM-000738
+SYN00000000000739,Mitsubishi,L200,2026,Beige,45,Disponible,Automatico,GSR AT 4X4 Diésel,SIM-000739
+SYN00000000000740,Mitsubishi,Mirage G4,2026,Verde,40,Disponible,Automatico,GLX CVT,SIM-000740
+SYN00000000000741,Mitsubishi,Mirage G4,2026,Azul,20,Disponible,Automatico,GLS CVT,SIM-000741
+SYN00000000000742,Mitsubishi,Outlander,2026,Azul,38,Disponible,Automatico,SE Plus,SIM-000742
+SYN00000000000743,Mitsubishi,Outlander,2026,Blanco,5,Disponible,Automatico,Limited,SIM-000743
+SYN00000000000744,Mitsubishi,Outlander PHEV,2026,Azul,33,Disponible,Automatico,SE Plus,SIM-000744
+SYN00000000000745,Mitsubishi,Outlander PHEV,2026,Verde,27,Disponible,Automatico,SE Plus White Diamond,SIM-000745
+SYN00000000000746,Mitsubishi,Outlander PHEV,2026,Verde,60,Disponible,Automatico,Limited,SIM-000746
+SYN00000000000747,Mitsubishi,Outlander PHEV,2026,Beige,75,Disponible,Automatico,Limited White Diamond,SIM-000747
+SYN00000000000748,Mitsubishi,Outlander PHEV,2026,Blanco Perla,11,Disponible,Automatico,Diamond,SIM-000748
+SYN00000000000749,Mitsubishi,Outlander Sport,2027,Blanco Perla,30,Disponible,Automatico,SE,SIM-000749
+SYN00000000000750,Mitsubishi,Outlander Sport,2027,Verde,74,Disponible,Automatico,SE Plus,SIM-000750
+SYN00000000000751,Mitsubishi,Outlander Sport,2027,Beige,64,Disponible,Automatico,Limited,SIM-000751
+SYN00000000000752,Mitsubishi,Xpander,2026,Gris Grafito,8,Disponible,Automatico,GLS,SIM-000752
+SYN00000000000753,Mitsubishi,Xpander Cross,2026,Negro,25,Disponible,Automatico,Xpander Cross,SIM-000753
+SYN00000000000754,Nissan,Frontier,2026,Gris Grafito,53,Disponible,Estandar,SE TM 2026,SIM-000754
+SYN00000000000755,Nissan,Frontier,2026,Azul,35,Disponible,Estandar,XE TM 2026,SIM-000755
+SYN00000000000756,Nissan,Frontier,2026,Rojo,15,Disponible,Estandar,LE TM 2026,SIM-000756
+SYN00000000000757,Nissan,Frontier,2026,Blanco Perla,11,Disponible,Automatico,LE TA 2026,SIM-000757
+SYN00000000000758,Nissan,Frontier,2026,Blanco Perla,71,Disponible,Automatico,PLATINUM LE TA 2026,SIM-000758
+SYN00000000000759,Nissan,Frontier,2026,Blanco Perla,58,Disponible,Automatico,PRO-4X 4X4 TA 2026,SIM-000759
+SYN00000000000760,Nissan,Frontier,2026,Blanco,58,Disponible,Estandar,DC DIESEL 4X4 TM 2026,SIM-000760
+SYN00000000000761,Nissan,Frontier,2026,Plata,50,Disponible,Automatico,PLATINUM LE DIESEL 4X4 TA 2026,SIM-000761
+SYN00000000000762,Nissan,Frontier Pro PHEV,2027,Negro,11,Disponible,Automatico,LE,SIM-000762
+SYN00000000000763,Nissan,Frontier Pro PHEV,2027,Azul,53,Disponible,Automatico,Platinum,SIM-000763
+SYN00000000000764,Nissan,Frontier V6 PRO-4X,2026,Plata,24,Disponible,Automatico,PRO-4X,SIM-000764
+SYN00000000000765,Nissan,Kait,2027,Negro,55,Disponible,Automatico,Advance CVT,SIM-000765
+SYN00000000000766,Nissan,Kait,2027,Verde,56,Disponible,Automatico,Exclusive CVT,SIM-000766
+SYN00000000000767,Nissan,Kait,2027,Blanco Perla,15,Disponible,Automatico,Platinum CVT,SIM-000767
+SYN00000000000768,Nissan,Kicks,2026,Azul,13,Disponible,Automatico,Advance CVT,SIM-000768
+SYN00000000000769,Nissan,Kicks,2026,Azul,70,Disponible,Automatico,Exclusive CVT,SIM-000769
+SYN00000000000770,Nissan,Kicks,2026,Verde,15,Disponible,Automatico,Platinum CVT,SIM-000770
+SYN00000000000771,Nissan,Kicks Play e-POWER,2026,Azul,11,Disponible,Automatico,Advance,SIM-000771
+SYN00000000000772,Nissan,Kicks Play e-POWER,2026,Gris,21,Disponible,Automatico,Exclusive,SIM-000772
+SYN00000000000773,Nissan,Kicks Play e-POWER,2026,Azul,42,Disponible,Automatico,Platinum,SIM-000773
+SYN00000000000774,Nissan,Magnite,2026,Negro,55,Disponible,Estandar,Advance MT 2026,SIM-000774
+SYN00000000000775,Nissan,Magnite,2026,Gris,40,Disponible,Estandar,Advance MT Dark Armour 2026,SIM-000775
+SYN00000000000776,Nissan,Magnite,2026,Verde,35,Disponible,Automatico,Advance CVT 2026,SIM-000776
+SYN00000000000777,Nissan,Magnite,2026,Plata,44,Disponible,Automatico,Advance CVT Dark Armour 2026,SIM-000777
+SYN00000000000778,Nissan,Magnite,2026,Blanco,4,Disponible,Estandar,Exclusive MT 2026,SIM-000778
+SYN00000000000779,Nissan,Magnite,2026,Gris,25,Disponible,Automatico,Exclusive CVT 2026,SIM-000779
+SYN00000000000780,Nissan,March,2026,Negro,35,Disponible,Estandar,Sense TM,SIM-000780
+SYN00000000000781,Nissan,March,2026,Verde,77,Disponible,Estandar,Advance TM,SIM-000781
+SYN00000000000782,Nissan,NP300,2026,Blanco Perla,72,Disponible,Estandar,NP300 Chasis TM AC VDC,SIM-000782
+SYN00000000000783,Nissan,NP300,2026,Plata,38,Disponible,Estandar,NP300 Pick Up TM AC,SIM-000783
+SYN00000000000784,Nissan,NP300,2026,Gris Grafito,29,Disponible,Estandar,NP300 Chasis Diesel TM AC VDC,SIM-000784
+SYN00000000000785,Nissan,Pathfinder,2026,Verde,34,Disponible,Automatico,Platinum,SIM-000785
+SYN00000000000786,Nissan,Sentra,2026,Plata,11,Disponible,Automatico,Sense CVT,SIM-000786
+SYN00000000000787,Nissan,Sentra,2026,Negro,56,Disponible,Automatico,Advance CVT,SIM-000787
+SYN00000000000788,Nissan,Sentra,2026,Azul,26,Disponible,Automatico,SR CVT,SIM-000788
+SYN00000000000789,Nissan,Sentra,2026,Gris,46,Disponible,Automatico,SR Platinum CVT,SIM-000789
+SYN00000000000790,Nissan,Urvan,2026,Rojo,32,Disponible,Estandar,Panel Ventanas Amplia,SIM-000790
+SYN00000000000791,Nissan,Urvan,2026,Gris Grafito,41,Disponible,Estandar,Panel Amplia AA,SIM-000791
+SYN00000000000792,Nissan,Urvan,2026,Negro,60,Disponible,Estandar,11 Pasajeros AA,SIM-000792
+SYN00000000000793,Nissan,Urvan,2026,Rojo,49,Disponible,Estandar,14 Pasajeros Amplia AA,SIM-000793
+SYN00000000000794,Nissan,V-Drive,2026,Plata,48,Disponible,Estandar,Base TM,SIM-000794
+SYN00000000000795,Nissan,V-Drive,2026,Gris,67,Disponible,Estandar,TM,SIM-000795
+SYN00000000000796,Nissan,Versa,2026,Gris,35,Disponible,Estandar,Sense Base TM,SIM-000796
+SYN00000000000797,Nissan,Versa,2026,Rojo,15,Disponible,Estandar,Sense TM,SIM-000797
+SYN00000000000798,Nissan,Versa,2026,Gris Grafito,61,Disponible,Automatico,Sense CVT,SIM-000798
+SYN00000000000799,Nissan,Versa,2026,Verde,31,Disponible,Estandar,Advance TM,SIM-000799
+SYN00000000000800,Nissan,Versa,2026,Gris,46,Disponible,Automatico,Advance CVT,SIM-000800
+SYN00000000000801,Nissan,Versa,2026,Blanco,56,Disponible,Automatico,Exclusive CVT,SIM-000801
+SYN00000000000802,Nissan,X-Trail,2027,Plata,56,Disponible,Automatico,Advance 2 Row,SIM-000802
+SYN00000000000803,Nissan,X-Trail,2027,Plata,46,Disponible,Automatico,Exclusive 2 Row,SIM-000803
+SYN00000000000804,Nissan,X-Trail,2027,Verde,77,Disponible,Automatico,Platinum 2 Row,SIM-000804
+SYN00000000000805,Nissan,X-Trail,2027,Blanco Perla,35,Disponible,Automatico,Platinum Plus 2 Row,SIM-000805
+SYN00000000000806,Nissan,X-Trail e-POWER,2027,Plata,55,Disponible,Automatico,Exclusive e-POWER,SIM-000806
+SYN00000000000807,Nissan,X-Trail e-POWER,2027,Gris,12,Disponible,Automatico,Platinum e-POWER e-4ORCE,SIM-000807
+SYN00000000000808,Omoda,C5,2026,Plata,29,Disponible,Automatico,1.5T Unlimited,SIM-000808
+SYN00000000000809,Omoda,O5,2026,Gris Grafito,51,Disponible,Automatico,1.5T Life,SIM-000809
+SYN00000000000810,Peugeot,2008,2027,Blanco,37,Disponible,Automatico,Allure Pack 1.2L Turbo,SIM-000810
+SYN00000000000811,Peugeot,2008,2027,Blanco Perla,8,Disponible,Automatico,GT 1.2L Turbo,SIM-000811
+SYN00000000000812,Peugeot,3008,2027,Gris,3,Disponible,Automatico,Allure Pack 1.6L Turbo,SIM-000812
+SYN00000000000813,Peugeot,3008,2027,Rojo,4,Disponible,Automatico,GT 1.6L Turbo,SIM-000813
+SYN00000000000814,Peugeot,3008,2027,Blanco Perla,27,Disponible,Automatico,GT 1.6L Turbo Black Edition,SIM-000814
+SYN00000000000815,Peugeot,5008,2027,Gris,38,Disponible,Automatico,GT 1.6L Turbo,SIM-000815
+SYN00000000000816,Peugeot,5008,2027,Beige,25,Disponible,Automatico,GT 1.6L Turbo Black Edition,SIM-000816
+SYN00000000000817,Peugeot,Expert,2026,Beige,74,Disponible,Estandar,2.0L Diésel SC,SIM-000817
+SYN00000000000818,Peugeot,Expert,2026,Blanco,32,Disponible,Estandar,2.0L Diésel,SIM-000818
+SYN00000000000819,Peugeot,Manager,2027,Gris Grafito,16,Disponible,Estandar,L2H2 2.2L Diésel,SIM-000819
+SYN00000000000820,Peugeot,Manager,2027,Gris,69,Disponible,Estandar,L4H2 2.2L Diésel,SIM-000820
+SYN00000000000821,Peugeot,Partner,2027,Gris,58,Disponible,Estandar,Maxi Pack 1.2L Turbo,SIM-000821
+SYN00000000000822,Peugeot,Partner,2027,Plata,47,Disponible,Estandar,Maxi Pack 1.6L Diésel,SIM-000822
+SYN00000000000823,Peugeot,Partner Rapid,2026,Rojo,27,Disponible,Estandar,1.3 FireFly,SIM-000823
+SYN00000000000824,Peugeot,Rifter,2027,Verde,5,Disponible,Estandar,Allure Pack 1.6L Diésel,SIM-000824
+SYN00000000000825,Peugeot,Rifter,2027,Blanco Perla,48,Disponible,Automatico,Allure Pack 1.2L Turbo,SIM-000825
+SYN00000000000826,Porsche,911,2027,Verde,76,Disponible,Automatico,911 Carrera,SIM-000826
+SYN00000000000827,Porsche,911,2027,Blanco Perla,48,Disponible,Estandar,911 Carrera T,SIM-000827
+SYN00000000000828,Porsche,911,2027,Plata,39,Disponible,Automatico,911 Carrera S,SIM-000828
+SYN00000000000829,Porsche,911,2027,Blanco,76,Disponible,Automatico,911 Carrera 4S,SIM-000829
+SYN00000000000830,Porsche,911,2027,Beige,50,Disponible,Automatico,911 Carrera 4S Cabriolet,SIM-000830
+SYN00000000000831,Porsche,911,2027,Azul,50,Disponible,Automatico,911 Targa 4S,SIM-000831
+SYN00000000000832,Porsche,911,2027,Blanco,57,Disponible,Automatico,911 Carrera GTS,SIM-000832
+SYN00000000000833,Porsche,911,2027,Verde,46,Disponible,Automatico,911 Carrera 4 GTS,SIM-000833
+SYN00000000000834,Porsche,911,2027,Beige,2,Disponible,Automatico,911 Carrera 4 GTS Cabriolet,SIM-000834
+SYN00000000000835,Porsche,911,2027,Gris,71,Disponible,Automatico,911 Targa 4 GTS,SIM-000835
+SYN00000000000836,Porsche,911,2027,Gris Grafito,71,Disponible,Automatico,911 GT3,SIM-000836
+SYN00000000000837,Porsche,911,2027,Blanco,32,Disponible,Automatico,911 GT3 with Touring Package,SIM-000837
+SYN00000000000838,Porsche,911,2026,Rojo,61,Disponible,Automatico,911 Spirit 70,SIM-000838
+SYN00000000000839,Porsche,911,2027,Azul,14,Disponible,Automatico,911 Turbo S,SIM-000839
+SYN00000000000840,Porsche,911,2027,Azul,36,Disponible,Automatico,911 Turbo S Cabriolet,SIM-000840
+SYN00000000000841,Porsche,911,2027,Rojo,10,Disponible,Estandar,911 GT3 S/C,SIM-000841
+SYN00000000000842,Porsche,911,2027,Blanco Perla,46,Disponible,Estandar,911 GT3 90 F. A. Porsche,SIM-000842
+SYN00000000000843,Porsche,Cayenne,2027,Beige,72,Disponible,Automatico,Cayenne,SIM-000843
+SYN00000000000844,Porsche,Cayenne,2027,Rojo,19,Disponible,Automatico,Cayenne Coupé,SIM-000844
+SYN00000000000845,Porsche,Cayenne,2027,Negro,64,Disponible,Automatico,Cayenne Black Edition,SIM-000845
+SYN00000000000846,Porsche,Cayenne,2027,Gris,27,Disponible,Automatico,Cayenne E-Hybrid,SIM-000846
+SYN00000000000847,Porsche,Cayenne,2027,Plata,22,Disponible,Automatico,Cayenne S,SIM-000847
+SYN00000000000848,Porsche,Cayenne,2027,Plata,30,Disponible,Automatico,Cayenne Coupé Black Edition,SIM-000848
+SYN00000000000849,Porsche,Cayenne,2027,Blanco Perla,25,Disponible,Automatico,Cayenne E-Hybrid Coupé,SIM-000849
+SYN00000000000850,Porsche,Cayenne,2027,Gris,74,Disponible,Automatico,Cayenne S Coupé,SIM-000850
+SYN00000000000851,Porsche,Cayenne,2027,Beige,32,Disponible,Automatico,Cayenne E-Hybrid Black Edition,SIM-000851
+SYN00000000000852,Porsche,Cayenne,2027,Beige,72,Disponible,Automatico,Cayenne S E-Hybrid,SIM-000852
+SYN00000000000853,Porsche,Cayenne,2027,Gris,6,Disponible,Automatico,Cayenne E-Hybrid Coupé Black Edition,SIM-000853
+SYN00000000000854,Porsche,Cayenne,2027,Gris Grafito,39,Disponible,Automatico,Cayenne GTS,SIM-000854
+SYN00000000000855,Porsche,Cayenne,2027,Verde,45,Disponible,Automatico,Cayenne S E-Hybrid Black Edition,SIM-000855
+SYN00000000000856,Porsche,Cayenne,2027,Gris,28,Disponible,Automatico,Cayenne S E-Hybrid Coupé,SIM-000856
+SYN00000000000857,Porsche,Cayenne,2027,Blanco Perla,26,Disponible,Automatico,Cayenne GTS Coupé,SIM-000857
+SYN00000000000858,Porsche,Cayenne,2027,Blanco,11,Disponible,Automatico,Cayenne S E-Hybrid Coupé Black Edition,SIM-000858
+SYN00000000000859,Porsche,Cayenne,2027,Verde,33,Disponible,Automatico,Cayenne Turbo E-Hybrid,SIM-000859
+SYN00000000000860,Porsche,Cayenne,2027,Blanco,48,Disponible,Automatico,Cayenne Turbo E-Hybrid Coupé,SIM-000860
+SYN00000000000861,Porsche,Cayenne,2027,Blanco,77,Disponible,Automatico,Cayenne Turbo GT,SIM-000861
+SYN00000000000862,Porsche,Cayenne Electric,2027,Negro,65,Disponible,Automatico,Cayenne Electric,SIM-000862
+SYN00000000000863,Porsche,Cayenne Electric,2027,Blanco Perla,3,Disponible,Automatico,Cayenne Coupé Electric,SIM-000863
+SYN00000000000864,Porsche,Cayenne Electric,2027,Beige,21,Disponible,Automatico,Cayenne S Electric,SIM-000864
+SYN00000000000865,Porsche,Cayenne Electric,2027,Verde,61,Disponible,Automatico,Cayenne S Coupé Electric,SIM-000865
+SYN00000000000866,Porsche,Cayenne Electric,2027,Blanco,40,Disponible,Automatico,Cayenne Turbo Electric,SIM-000866
+SYN00000000000867,Porsche,Cayenne Electric,2027,Gris,76,Disponible,Automatico,Cayenne Turbo Coupé Electric,SIM-000867
+SYN00000000000868,Porsche,Macan,2026,Azul,57,Disponible,Automatico,Macan,SIM-000868
+SYN00000000000869,Porsche,Macan,2026,Plata,69,Disponible,Automatico,Macan T,SIM-000869
+SYN00000000000870,Porsche,Macan,2026,Beige,4,Disponible,Automatico,Macan S,SIM-000870
+SYN00000000000871,Porsche,Macan,2026,Verde,6,Disponible,Automatico,Macan GTS,SIM-000871
+SYN00000000000872,Porsche,Macan Electric,2027,Rojo,15,Disponible,Automatico,Macan Electric,SIM-000872
+SYN00000000000873,Porsche,Macan Electric,2027,Gris,40,Disponible,Automatico,Macan 4 Electric,SIM-000873
+SYN00000000000874,Porsche,Macan Electric,2027,Negro,71,Disponible,Automatico,Macan 4S Electric,SIM-000874
+SYN00000000000875,Porsche,Macan Electric,2027,Beige,75,Disponible,Automatico,Macan GTS Electric,SIM-000875
+SYN00000000000876,Porsche,Macan Electric,2027,Azul,51,Disponible,Automatico,Macan Turbo Electric,SIM-000876
+SYN00000000000877,Porsche,Panamera,2027,Beige,9,Disponible,Automatico,Panamera 4 E-Hybrid,SIM-000877
+SYN00000000000878,Porsche,Panamera,2027,Verde,8,Disponible,Automatico,Panamera 4S E-Hybrid,SIM-000878
+SYN00000000000879,Porsche,Panamera,2027,Blanco Perla,11,Disponible,Automatico,Panamera GTS,SIM-000879
+SYN00000000000880,Porsche,Panamera,2027,Beige,17,Disponible,Automatico,Panamera Turbo E-Hybrid,SIM-000880
+SYN00000000000881,Porsche,Panamera,2027,Negro,28,Disponible,Automatico,Panamera Turbo S E-Hybrid,SIM-000881
+SYN00000000000882,Porsche,Taycan,2027,Azul,64,Disponible,Automatico,Taycan,SIM-000882
+SYN00000000000883,Porsche,Taycan,2027,Verde,16,Disponible,Automatico,Taycan 4,SIM-000883
+SYN00000000000884,Porsche,Taycan,2027,Azul,45,Disponible,Automatico,Taycan 4 Cross Turismo,SIM-000884
+SYN00000000000885,Porsche,Taycan,2027,Beige,67,Disponible,Automatico,Taycan Black Edition,SIM-000885
+SYN00000000000886,Porsche,Taycan,2027,Blanco Perla,52,Disponible,Automatico,Taycan 4S,SIM-000886
+SYN00000000000887,Porsche,Taycan,2027,Beige,56,Disponible,Automatico,Taycan 4 Black Edition,SIM-000887
+SYN00000000000888,Porsche,Taycan,2027,Gris,6,Disponible,Automatico,Taycan 4S Black Edition,SIM-000888
+SYN00000000000889,Porsche,Taycan,2027,Blanco,72,Disponible,Automatico,Taycan 4S Cross Turismo,SIM-000889
+SYN00000000000890,Porsche,Taycan,2027,Plata,41,Disponible,Automatico,Taycan GTS,SIM-000890
+SYN00000000000891,Porsche,Taycan,2027,Beige,14,Disponible,Automatico,Taycan Turbo,SIM-000891
+SYN00000000000892,Porsche,Taycan,2027,Negro,8,Disponible,Automatico,Taycan Turbo Cross Turismo,SIM-000892
+SYN00000000000893,Porsche,Taycan,2027,Rojo,9,Disponible,Automatico,Taycan Turbo S,SIM-000893
+SYN00000000000894,Porsche,Taycan,2027,Negro,77,Disponible,Automatico,Taycan Turbo GT,SIM-000894
+SYN00000000000895,Porsche,Taycan,2027,Rojo,74,Disponible,Automatico,Taycan Turbo GT with Weissach Package,SIM-000895
+SYN00000000000896,Ram,1200,2026,Azul,63,Disponible,Estandar,Tradesman Chasis Cabina 4x2 MT 2026,SIM-000896
+SYN00000000000897,Ram,1200,2026,Beige,10,Disponible,Estandar,Tradesman Cabina Regular 4x2 MT 2026,SIM-000897
+SYN00000000000898,Ram,1200,2026,Gris Grafito,79,Disponible,Estandar,Tradesman Doble Cabina 4x2 MT 2026,SIM-000898
+SYN00000000000899,Ram,1200,2026,Gris,47,Disponible,Automatico,Tradesman Doble Cabina 4x2 AT 2026,SIM-000899
+SYN00000000000900,Ram,1200,2026,Azul,33,Disponible,Automatico,Bighorn Doble Cabina 4x2 AT 2026,SIM-000900
+SYN00000000000901,Ram,1200,2026,Rojo,35,Disponible,Automatico,Bighorn Doble Cabina 4x4 AT 2026,SIM-000901
+SYN00000000000902,Ram,1200,2026,Azul,52,Disponible,Automatico,Laramie Doble Cabina 4x4 AT 2026,SIM-000902
+SYN00000000000903,Ram,1500,2026,Blanco Perla,49,Disponible,Automatico,Tradesman Crew Cab V6 Mild-Hybrid 4x2,SIM-000903
+SYN00000000000904,Ram,1500,2026,Verde,36,Disponible,Automatico,Tradesman Crew Cab V6 Mild-Hybrid 4x4,SIM-000904
+SYN00000000000905,Ram,1500,2026,Rojo,54,Disponible,Automatico,Tradesman Crew Cab I6 Turbo 4x4,SIM-000905
+SYN00000000000906,Ram,1500,2026,Beige,74,Disponible,Automatico,Tradesman Express Crew Cab I6 Turbo 4x4,SIM-000906
+SYN00000000000907,Ram,1500,2026,Rojo,79,Disponible,Automatico,Bighorn Off Road Crew Cab V6 Mild-Hybrid 4x4,SIM-000907
+SYN00000000000908,Ram,1500,2026,Rojo,32,Disponible,Automatico,Laramie Night Edition Crew Cab I6 Turbo 4x4,SIM-000908
+SYN00000000000909,Ram,1500,2026,Verde,22,Disponible,Automatico,Laramie Night Edition Crew Cab V8 Hemi Mild-Hybrid 4x4,SIM-000909
+SYN00000000000910,Ram,1500,2026,Rojo,9,Disponible,Automatico,Limited I6 Turbo HO 4x4,SIM-000910
+SYN00000000000911,Ram,1500,2026,Blanco Perla,46,Disponible,Automatico,Tungsten I6 Turbo HO 4x4,SIM-000911
+SYN00000000000912,Ram,1500,2026,Rojo,9,Disponible,Automatico,RHO I6 Turbo HO 4x4,SIM-000912
+SYN00000000000913,Ram,2500,2026,Negro,30,Disponible,Automatico,HD Tradesman 6.4L 8A/T,SIM-000913
+SYN00000000000914,Ram,2500,2026,Azul,47,Disponible,Automatico,HD Bighorn 6.4L 8A/T,SIM-000914
+SYN00000000000915,Ram,2500,2024,Negro,69,Disponible,Automatico,HD Limited 6.4L 8A/T RAMBOX,SIM-000915
+SYN00000000000916,Ram,2500,2026,Gris,68,Disponible,Automatico,Power Wagon HD 6.4L V8 8A/T,SIM-000916
+SYN00000000000917,Ram,4000,2027,Blanco Perla,13,Disponible,Automatico,Chasis Plano Corto P V8 8AT 4X2,SIM-000917
+SYN00000000000918,Ram,4000,2027,Negro,19,Disponible,Automatico,Chasis Plano Largo PL V8 8AT 4X2,SIM-000918
+SYN00000000000919,Ram,4000,2027,Gris,9,Disponible,Automatico,Crew Cab Chassis Cabina V8 8AT 4X4,SIM-000919
+SYN00000000000920,Ram,5500,2027,Blanco Perla,61,Disponible,Automatico,Chasis PL 6.4L V8 HEMI 8AT HD,SIM-000920
+SYN00000000000921,Ram,5500,2027,Blanco,32,Disponible,Automatico,Chasis PL 6.7L I6 Turbo Diesel 8AT HD,SIM-000921
+SYN00000000000922,Ram,5500,2027,Azul,18,Disponible,Automatico,Chasis P 6.7L I6 Turbo Diesel 8AT HD 4X4,SIM-000922
+SYN00000000000923,Ram,700,2026,Verde,19,Disponible,Estandar,Tradesman Regular Cab,SIM-000923
+SYN00000000000924,Ram,700,2026,Azul,67,Disponible,Estandar,Tradesman Crew Cab,SIM-000924
+SYN00000000000925,Ram,700,2026,Verde,67,Disponible,Estandar,Bighorn S Crew Cab,SIM-000925
+SYN00000000000926,Ram,700,2026,Beige,70,Disponible,Estandar,Bighorn Crew Cab,SIM-000926
+SYN00000000000927,Ram,700,2026,Plata,53,Disponible,Automatico,Bighorn Crew Cab CVT,SIM-000927
+SYN00000000000928,Ram,700,2026,Verde,9,Disponible,Automatico,Laramie Crew Cab 1.0L Turbo CVT,SIM-000928
+SYN00000000000929,Ram,ProMaster,2026,Beige,5,Disponible,Automatico,2500 11.5 m3,SIM-000929
+SYN00000000000930,Renault,Arkana E-Tech,2026,Gris Grafito,72,Disponible,Estandar,Techno,SIM-000930
+SYN00000000000931,Renault,Boreal,2026,Gris,18,Disponible,Estandar,Evolution,SIM-000931
+SYN00000000000932,Renault,Boreal,2026,Blanco Perla,29,Disponible,Estandar,Techno,SIM-000932
+SYN00000000000933,Renault,Boreal,2026,Beige,78,Disponible,Estandar,Iconic,SIM-000933
+SYN00000000000934,Renault,Duster,2026,Verde,21,Disponible,Estandar,Intens TM,SIM-000934
+SYN00000000000935,Renault,Kangoo,2026,Azul,62,Disponible,Estandar,Intens TM,SIM-000935
+SYN00000000000936,Renault,Kangoo E-Tech,2026,Gris,3,Disponible,Automatico,E-Tech,SIM-000936
+SYN00000000000937,Renault,Kardian,2026,Rojo,11,Disponible,Estandar,Evolution TM,SIM-000937
+SYN00000000000938,Renault,Kardian,2026,Gris,73,Disponible,Estandar,Techno EDC,SIM-000938
+SYN00000000000939,Renault,Koleos,2026,Gris,50,Disponible,Estandar,Techno,SIM-000939
+SYN00000000000940,Renault,Koleos,2026,Azul,32,Disponible,Automatico,Esprit Alpine,SIM-000940
+SYN00000000000941,Renault,Kwid,2026,Gris,75,Disponible,Estandar,Intens TM,SIM-000941
+SYN00000000000942,Renault,Kwid,2026,Gris,73,Disponible,Estandar,Iconic TM,SIM-000942
+SYN00000000000943,Renault,Kwid,2026,Blanco Perla,58,Disponible,Estandar,Bitono TM,SIM-000943
+SYN00000000000944,Renault,Kwid,2026,Plata,5,Disponible,Estandar,Outsider TM,SIM-000944
+SYN00000000000945,Renault,Master Diésel,2026,Blanco Perla,0,Disponible,Estandar,L1H1,SIM-000945
+SYN00000000000946,Renault,Master Diésel,2026,Blanco,71,Disponible,Estandar,L2H2,SIM-000946
+SYN00000000000947,Renault,Master Diésel,2026,Verde,62,Disponible,Estandar,L3H2,SIM-000947
+SYN00000000000948,Renault,Master E-Tech,2026,Azul,22,Disponible,Automatico,L2H2,SIM-000948
+SYN00000000000949,Renault,Megane E-Tech,2026,Beige,66,Disponible,Automatico,E-Tech,SIM-000949
+SYN00000000000950,Renault,Oroch,2026,Azul,50,Disponible,Estandar,Zen TM,SIM-000950
+SYN00000000000951,Renault,Oroch,2026,Plata,54,Disponible,Estandar,Outsider TM,SIM-000951
+SYN00000000000952,Renault,Oroch,2026,Gris Grafito,4,Disponible,Automatico,Outsider CVT,SIM-000952
+SYN00000000000953,SEAT,Arona,2027,Plata,47,Disponible,Automatico,Style,SIM-000953
+SYN00000000000954,SEAT,Arona,2027,Azul,21,Disponible,Automatico,FR,SIM-000954
+SYN00000000000955,SEAT,Arona,2027,Rojo,31,Disponible,Automatico,FR Edición Especial 25 Aniversario,SIM-000955
+SYN00000000000956,SEAT,Ateca,2026,Rojo,35,Disponible,Automatico,Style,SIM-000956
+SYN00000000000957,SEAT,Ateca,2026,Blanco Perla,62,Disponible,Automatico,FR,SIM-000957
+SYN00000000000958,SEAT,Ibiza,2027,Negro,40,Disponible,Estandar,Style 1.6 TM,SIM-000958
+SYN00000000000959,SEAT,Ibiza,2027,Rojo,4,Disponible,Automatico,Style 1.6 TA,SIM-000959
+SYN00000000000960,SEAT,Ibiza,2027,Verde,48,Disponible,Estandar,FR 1.6 TM,SIM-000960
+SYN00000000000961,SEAT,Ibiza,2027,Beige,43,Disponible,Automatico,FR 1.6 TA,SIM-000961
+SYN00000000000962,SEAT,Ibiza,2027,Gris Grafito,7,Disponible,Estandar,FR 1.0 TSI TM,SIM-000962
+SYN00000000000963,SEAT,Ibiza,2027,Gris,36,Disponible,Estandar,FR 1.5 TSI DSG,SIM-000963
+SYN00000000000964,SEAT,Ibiza,2027,Gris Grafito,36,Disponible,Estandar,FR 1.5 DSG Edición Especial 25 Aniversario,SIM-000964
+SYN00000000000965,SEAT,León,2026,Blanco,9,Disponible,Automatico,Style,SIM-000965
+SYN00000000000966,SEAT,León,2026,Blanco Perla,55,Disponible,Automatico,FR,SIM-000966
+SYN00000000000967,SEAT,León,2026,Gris Grafito,3,Disponible,Automatico,FR Edición Especial 25 Aniversario,SIM-000967
+SYN00000000000968,Subaru,BRZ,2026,Gris Grafito,77,Disponible,Estandar,Limited 6MT,SIM-000968
+SYN00000000000969,Subaru,BRZ,2026,Negro,17,Disponible,Automatico,Limited 6AT,SIM-000969
+SYN00000000000970,Subaru,BRZ,2026,Blanco Perla,56,Disponible,Estandar,tS 6MT,SIM-000970
+SYN00000000000971,Subaru,BRZ,2026,Gris,61,Disponible,Estandar,tS Yellow Edition 6MT,SIM-000971
+SYN00000000000972,Subaru,Crosstrek,2026,Plata,66,Disponible,Automatico,Dynamic CVT,SIM-000972
+SYN00000000000973,Subaru,Crosstrek,2026,Verde,67,Disponible,Automatico,Sport Edition CVT,SIM-000973
+SYN00000000000974,Subaru,Crosstrek,2026,Gris Grafito,66,Disponible,Automatico,Limited CVT,SIM-000974
+SYN00000000000975,Subaru,Forester,2026,Rojo,64,Disponible,Automatico,Premium Plus CVT,SIM-000975
+SYN00000000000976,Subaru,Forester,2026,Verde,23,Disponible,Automatico,Sport CVT,SIM-000976
+SYN00000000000977,Subaru,Forester,2026,Gris,79,Disponible,Automatico,Touring CVT,SIM-000977
+SYN00000000000978,Subaru,Forester,2026,Azul,17,Disponible,Automatico,e-Boxer HEV,SIM-000978
+SYN00000000000979,Subaru,Outback,2026,Gris Grafito,63,Disponible,Automatico,Touring CVT,SIM-000979
+SYN00000000000980,Subaru,Outback,2026,Gris,72,Disponible,Automatico,Wilderness XT CVT,SIM-000980
+SYN00000000000981,Subaru,WRX,2027,Verde,23,Disponible,Estandar,High 6MT,SIM-000981
+SYN00000000000982,Subaru,WRX,2027,Azul,76,Disponible,Automatico,Sport Wagon CVT,SIM-000982
+SYN00000000000983,Subaru,WRX,2027,Plata,65,Disponible,Estandar,tS Performance 6MT,SIM-000983
+SYN00000000000984,Subaru,WRX,2027,Verde,3,Disponible,Automatico,tS CVT,SIM-000984
+SYN00000000000985,Subaru,WRX,2027,Gris Grafito,59,Disponible,Estandar,Yellow Edition 6MT,SIM-000985
+SYN00000000000986,Suzuki,Across,2027,Negro,33,Disponible,Automatico,GLX TA6,SIM-000986
+SYN00000000000987,Suzuki,Dzire,2027,Blanco Perla,74,Disponible,Estandar,GLS TM,SIM-000987
+SYN00000000000988,Suzuki,Dzire,2027,Blanco Perla,2,Disponible,Automatico,GLX CVT,SIM-000988
+SYN00000000000989,Suzuki,Ertiga,2026,Negro,45,Disponible,Estandar,GLS TM,SIM-000989
+SYN00000000000990,Suzuki,Ertiga,2026,Plata,17,Disponible,Automatico,GLS TA,SIM-000990
+SYN00000000000991,Suzuki,Ertiga,2026,Beige,53,Disponible,Estandar,GLX TM,SIM-000991
+SYN00000000000992,Suzuki,Ertiga XL7,2026,Beige,68,Disponible,Automatico,GLX TA,SIM-000992
+SYN00000000000993,Suzuki,Fronx,2027,Blanco,75,Disponible,Automatico,GLS TA,SIM-000993
+SYN00000000000994,Suzuki,Fronx,2027,Negro,26,Disponible,Automatico,GLX TA,SIM-000994
+SYN00000000000995,Suzuki,Jimny,2026,Blanco Perla,56,Disponible,Estandar,GLX TM,SIM-000995
+SYN00000000000996,Suzuki,Jimny,2026,Verde,7,Disponible,Estandar,GLX TM Bitono,SIM-000996
+SYN00000000000997,Suzuki,Jimny,2026,Negro,80,Disponible,Automatico,GLX TA,SIM-000997
+SYN00000000000998,Suzuki,Jimny,2026,Verde,29,Disponible,Automatico,GLX TA Bitono,SIM-000998
+SYN00000000000999,Suzuki,Jimny 5 puertas,2027,Azul,42,Disponible,Automatico,GLX AT,SIM-000999
+SYN00000000001000,Suzuki,Swift,2027,Rojo,44,Disponible,Estandar,BoosterGreen: Desde (versión de entrada),SIM-001000
+SYN00000000001001,Suzuki,Swift Sport,2026,Blanco Perla,70,Disponible,Estandar,GLX TM,SIM-001001
+SYN00000000001002,Suzuki,Swift Sport,2026,Rojo,36,Disponible,Automatico,GLX TA,SIM-001002
+SYN00000000001003,Suzuki,Swift Sport,2026,Gris,42,Disponible,Estandar,Final Edition GLX TM,SIM-001003
+SYN00000000001004,Suzuki,Swift Sport,2026,Azul,45,Disponible,Automatico,Final Edition GLX TA,SIM-001004
+SYN00000000001005,Tesla,Cybertruck,2026,Azul,7,Disponible,Automatico,Premium All-Wheel Drive,SIM-001005
+SYN00000000001006,Tesla,Cybertruck,2026,Azul,20,Disponible,Automatico,Cyberbeast,SIM-001006
+SYN00000000001007,Tesla,Model 3,2026,Gris,30,Disponible,Automatico,Performance All-Wheel Drive,SIM-001007
+SYN00000000001008,Tesla,Model Y,2026,Verde,44,Disponible,Automatico,Rear-Wheel Drive,SIM-001008
+SYN00000000001009,Tesla,Model Y,2026,Beige,27,Disponible,Automatico,Premium Rear-Wheel Drive,SIM-001009
+SYN00000000001010,Tesla,Model Y,2026,Gris Grafito,5,Disponible,Automatico,Premium All-Wheel Drive,SIM-001010
+SYN00000000001011,Tesla,Model Y,2026,Blanco,9,Disponible,Automatico,Performance All-Wheel Drive,SIM-001011
+SYN00000000001012,Toyota,4Runner,2026,Blanco Perla,31,Disponible,Automatico,Limited HEV,SIM-001012
+SYN00000000001013,Toyota,4Runner,2026,Blanco Perla,78,Disponible,Automatico,TRD PRO HEV,SIM-001013
+SYN00000000001014,Toyota,Avanza,2026,Rojo,75,Disponible,Estandar,LE MT,SIM-001014
+SYN00000000001015,Toyota,Avanza,2026,Verde,59,Disponible,Automatico,XLE CVT,SIM-001015
+SYN00000000001016,Toyota,Camry,2026,Plata,13,Disponible,Automatico,LE HEV,SIM-001016
+SYN00000000001017,Toyota,Camry,2026,Azul,65,Disponible,Automatico,XSE HEV,SIM-001017
+SYN00000000001018,Toyota,Camry,2026,Azul,41,Disponible,Automatico,XSE Bi-tono HEV,SIM-001018
+SYN00000000001019,Toyota,Camry,2026,Plata,2,Disponible,Automatico,XLE HEV,SIM-001019
+SYN00000000001020,Toyota,Corolla,2026,Plata,4,Disponible,Automatico,Base CVT,SIM-001020
+SYN00000000001021,Toyota,Corolla,2026,Beige,22,Disponible,Automatico,LE CVT,SIM-001021
+SYN00000000001022,Toyota,Corolla,2026,Verde,36,Disponible,Automatico,XLE CVT,SIM-001022
+SYN00000000001023,Toyota,Corolla,2026,Azul,32,Disponible,Automatico,SE CVT,SIM-001023
+SYN00000000001024,Toyota,Corolla,2026,Verde,51,Disponible,Automatico,LE HEV,SIM-001024
+SYN00000000001025,Toyota,Corolla,2026,Negro,6,Disponible,Automatico,XLE HEV,SIM-001025
+SYN00000000001026,Toyota,Corolla Cross,2026,Beige,70,Disponible,Automatico,LE,SIM-001026
+SYN00000000001027,Toyota,Corolla Cross,2026,Verde,54,Disponible,Automatico,XLE,SIM-001027
+SYN00000000001028,Toyota,Corolla Cross,2026,Rojo,5,Disponible,Automatico,SE HEV,SIM-001028
+SYN00000000001029,Toyota,Corolla Cross,2026,Gris,14,Disponible,Automatico,XSE HEV,SIM-001029
+SYN00000000001030,Toyota,GR Corolla,2026,Blanco,14,Disponible,Automatico,GR Corolla,SIM-001030
+SYN00000000001031,Toyota,GR Yaris,2027,Blanco Perla,64,Disponible,Estandar,Aero Performance Package,SIM-001031
+SYN00000000001032,Toyota,Hiace,2026,Gris,27,Disponible,Estandar,Ventanas,SIM-001032
+SYN00000000001033,Toyota,Hiace,2026,Plata,70,Disponible,Estandar,Panel,SIM-001033
+SYN00000000001034,Toyota,Hiace,2026,Verde,42,Disponible,Estandar,12 Pasajeros,SIM-001034
+SYN00000000001035,Toyota,Highlander,2026,Azul,64,Disponible,Automatico,XLE HEV,SIM-001035
+SYN00000000001036,Toyota,Highlander,2026,Beige,52,Disponible,Automatico,Limited HEV,SIM-001036
+SYN00000000001037,Toyota,Hilux,2027,Rojo,15,Disponible,Estandar,Doble Cabina Base,SIM-001037
+SYN00000000001038,Toyota,Hilux,2027,Gris,11,Disponible,Estandar,Doble Cabina SR,SIM-001038
+SYN00000000001039,Toyota,Hilux,2027,Blanco Perla,7,Disponible,Estandar,Doble Cabina Diésel MT,SIM-001039
+SYN00000000001040,Toyota,Hilux,2027,Gris Grafito,11,Disponible,Automatico,Doble Cabina DSL AT MHEV,SIM-001040
+SYN00000000001041,Toyota,Prius,2027,Rojo,53,Disponible,Automatico,Base,SIM-001041
+SYN00000000001042,Toyota,Prius,2027,Plata,48,Disponible,Automatico,Premium,SIM-001042
+SYN00000000001043,Toyota,Raize,2026,Azul,13,Disponible,Estandar,XLE MT,SIM-001043
+SYN00000000001044,Toyota,Raize,2026,Gris,10,Disponible,Automatico,XLE CVT,SIM-001044
+SYN00000000001045,Toyota,Raize,2026,Plata,69,Disponible,Automatico,XLE CVT Bi-tono,SIM-001045
+SYN00000000001046,Toyota,RAV4,2026,Verde,37,Disponible,Automatico,LE HEV,SIM-001046
+SYN00000000001047,Toyota,RAV4,2026,Azul,31,Disponible,Automatico,XLE HEV,SIM-001047
+SYN00000000001048,Toyota,RAV4,2026,Beige,21,Disponible,Automatico,Woodland HEV,SIM-001048
+SYN00000000001049,Toyota,RAV4,2026,Gris,26,Disponible,Automatico,Limited HEV,SIM-001049
+SYN00000000001050,Toyota,RAV4,2026,Gris,12,Disponible,Automatico,PHEV,SIM-001050
+SYN00000000001051,Toyota,Sequoia,2026,Rojo,69,Disponible,Automatico,Limited 2WD HEV,SIM-001051
+SYN00000000001052,Toyota,Sequoia,2026,Blanco Perla,37,Disponible,Automatico,Platinum 4WD HEV,SIM-001052
+SYN00000000001053,Toyota,Sienna,2026,Verde,13,Disponible,Automatico,LE HEV,SIM-001053
+SYN00000000001054,Toyota,Sienna,2026,Azul,35,Disponible,Automatico,XLE HEV,SIM-001054
+SYN00000000001055,Toyota,Sienna,2026,Blanco Perla,75,Disponible,Automatico,XSE HEV,SIM-001055
+SYN00000000001056,Toyota,Sienna,2026,Verde,75,Disponible,Automatico,Platinum AWD HEV,SIM-001056
+SYN00000000001057,Toyota,Tacoma,2026,Azul,3,Disponible,Automatico,SR 4x2,SIM-001057
+SYN00000000001058,Toyota,Tacoma,2026,Negro,2,Disponible,Automatico,SR 4x4,SIM-001058
+SYN00000000001059,Toyota,Tacoma,2026,Beige,30,Disponible,Automatico,TRD Sport 4x2,SIM-001059
+SYN00000000001060,Toyota,Tacoma,2026,Verde,32,Disponible,Automatico,TRD Sport 4x4,SIM-001060
+SYN00000000001061,Toyota,Tacoma,2026,Beige,23,Disponible,Automatico,TRD Off Road 4x4,SIM-001061
+SYN00000000001062,Toyota,Tacoma,2026,Plata,11,Disponible,Automatico,TRD Sport Premium 4x4 HEV,SIM-001062
+SYN00000000001063,Toyota,Tacoma,2026,Plata,48,Disponible,Automatico,TRD PRO 4x4 HEV,SIM-001063
+SYN00000000001064,Toyota,Tundra,2025,Gris,35,Disponible,Automatico,Limited HEV,SIM-001064
+SYN00000000001065,Toyota,Tundra,2025,Verde,15,Disponible,Automatico,TRD Off Road HEV,SIM-001065
+SYN00000000001066,Toyota,Tundra,2025,Gris,32,Disponible,Automatico,Platinum HEV,SIM-001066
+SYN00000000001067,Toyota,Tundra,2025,Azul,29,Disponible,Automatico,TRD PRO HEV,SIM-001067
+SYN00000000001068,Toyota,Yaris,2026,Plata,67,Disponible,Automatico,Base CVT,SIM-001068
+SYN00000000001069,Toyota,Yaris,2026,Beige,5,Disponible,Estandar,S MT,SIM-001069
+SYN00000000001070,Toyota,Yaris,2026,Verde,15,Disponible,Automatico,S CVT,SIM-001070
+SYN00000000001071,Toyota,Yaris Sedán,2026,Blanco Perla,0,Disponible,Estandar,Base MT,SIM-001071
+SYN00000000001072,Toyota,Yaris Sedán,2026,Azul,45,Disponible,Automatico,Base CVT,SIM-001072
+SYN00000000001073,Toyota,Yaris Sedán,2026,Blanco,35,Disponible,Estandar,S MT,SIM-001073
+SYN00000000001074,Toyota,Yaris Sedán,2026,Beige,63,Disponible,Automatico,S CVT,SIM-001074
+SYN00000000001075,Toyota,Yaris Sedán,2026,Negro,76,Disponible,Automatico,S Hi CVT,SIM-001075
+SYN00000000001076,Toyota,Yaris Sedán,2026,Blanco,68,Disponible,Automatico,HEV,SIM-001076
+SYN00000000001077,Volkswagen,Cross Sport,2026,Plata,79,Disponible,Automatico,R-Line,SIM-001077
+SYN00000000001078,Volkswagen,Golf GTI,2026,Blanco,49,Disponible,Estandar,GTI,SIM-001078
+SYN00000000001079,Volkswagen,Jetta,2027,Gris,25,Disponible,Automatico,Trendline,SIM-001079
+SYN00000000001080,Volkswagen,Jetta,2027,Blanco,26,Disponible,Automatico,Comfortline,SIM-001080
+SYN00000000001081,Volkswagen,Jetta,2027,Beige,26,Disponible,Automatico,Sportline,SIM-001081
+SYN00000000001082,Volkswagen,Jetta GLI,2027,Gris Grafito,44,Disponible,Estandar,GLI,SIM-001082
+SYN00000000001083,Volkswagen,Nivus,2027,Plata,12,Disponible,Automatico,Highline,SIM-001083
+SYN00000000001084,Volkswagen,Polo,2026,Azul,3,Disponible,Estandar,Track,SIM-001084
+SYN00000000001085,Volkswagen,Saveiro,2026,Blanco Perla,70,Disponible,Estandar,Robust,SIM-001085
+SYN00000000001086,Volkswagen,Saveiro,2026,Azul,79,Disponible,Estandar,Extreme,SIM-001086
+SYN00000000001087,Volkswagen,Taigun,2026,Blanco Perla,10,Disponible,Automatico,Comfortline,SIM-001087
+SYN00000000001088,Volkswagen,Taigun,2026,Gris Grafito,64,Disponible,Automatico,GT,SIM-001088
+SYN00000000001089,Volkswagen,Taos,2026,Beige,44,Disponible,Automatico,Trendline,SIM-001089
+SYN00000000001090,Volkswagen,Taos,2026,Azul,23,Disponible,Automatico,Edición Especial GOAL,SIM-001090
+SYN00000000001091,Volkswagen,Taos,2026,Negro,33,Disponible,Automatico,Comfortline,SIM-001091
+SYN00000000001092,Volkswagen,Taos,2026,Plata,0,Disponible,Automatico,Highline,SIM-001092
+SYN00000000001093,Volkswagen,Tera,2026,Blanco Perla,32,Disponible,Estandar,Trendline,SIM-001093
+SYN00000000001094,Volkswagen,Tera,2026,Rojo,73,Disponible,Automatico,Comfortline,SIM-001094
+SYN00000000001095,Volkswagen,Tera,2026,Blanco Perla,51,Disponible,Automatico,Highline,SIM-001095
+SYN00000000001096,Volkswagen,Teramont,2026,Azul,28,Disponible,Automatico,Trendline,SIM-001096
+SYN00000000001097,Volkswagen,Teramont,2026,Blanco,2,Disponible,Automatico,Peak Edition,SIM-001097
+SYN00000000001098,Volkswagen,Teramont,2026,Verde,19,Disponible,Automatico,Highline,SIM-001098
+SYN00000000001099,Volkswagen,Tiguan,2026,Azul,66,Disponible,Estandar,Trendline,SIM-001099
+SYN00000000001100,Volkswagen,Tiguan,2026,Gris,23,Disponible,Estandar,Trendline Edición Especial GOAL,SIM-001100
+SYN00000000001101,Volkswagen,Tiguan,2026,Azul,76,Disponible,Estandar,Comfortline,SIM-001101
+SYN00000000001102,Volkswagen,Tiguan,2026,Blanco,36,Disponible,Estandar,R-Line,SIM-001102
+SYN00000000001103,Volkswagen,Virtus,2026,Negro,18,Disponible,Estandar,Trendline MT,SIM-001103
+SYN00000000001104,Volkswagen,Virtus,2026,Blanco Perla,55,Disponible,Automatico,Trendline AT,SIM-001104
+SYN00000000001105,Volkswagen,Virtus,2026,Negro,48,Disponible,Automatico,Highline AT,SIM-001105
+SYN00000000001106,Volvo,EC40,2027,Azul,77,Disponible,Automatico,Core,SIM-001106
+SYN00000000001107,Volvo,EC40,2027,Blanco,11,Disponible,Automatico,Plus,SIM-001107
+SYN00000000001108,Volvo,EC40,2027,Negro,31,Disponible,Automatico,Ultra,SIM-001108
+SYN00000000001109,Volvo,EC40,2027,Negro,52,Disponible,Automatico,Black Edition,SIM-001109
+SYN00000000001110,Volvo,EX30,2026,Blanco,18,Disponible,Automatico,Core,SIM-001110
+SYN00000000001111,Volvo,EX30,2026,Verde,46,Disponible,Automatico,Plus,SIM-001111
+SYN00000000001112,Volvo,EX30,2026,Blanco,21,Disponible,Automatico,Ultra,SIM-001112
+SYN00000000001113,Volvo,EX30,2026,Beige,3,Disponible,Automatico,Cross Country,SIM-001113
+SYN00000000001114,Volvo,EX40,2026,Rojo,37,Disponible,Automatico,Core,SIM-001114
+SYN00000000001115,Volvo,EX40,2026,Rojo,39,Disponible,Automatico,Plus,SIM-001115
+SYN00000000001116,Volvo,EX40,2026,Gris Grafito,5,Disponible,Automatico,Ultra,SIM-001116
+SYN00000000001117,Volvo,EX90,2025,Negro,30,Disponible,Automatico,Plus,SIM-001117
+SYN00000000001118,Volvo,EX90,2025,Gris Grafito,59,Disponible,Automatico,Ultra,SIM-001118
+SYN00000000001119,Volvo,EX90,2025,Beige,24,Disponible,Automatico,Twin Motor Performance,SIM-001119
+SYN00000000001120,Volvo,XC40,2026,Beige,26,Disponible,Automatico,Core,SIM-001120
+SYN00000000001121,Volvo,XC40,2026,Verde,44,Disponible,Automatico,Plus,SIM-001121
+SYN00000000001122,Volvo,XC60,2027,Azul,58,Disponible,Automatico,Core,SIM-001122
+SYN00000000001123,Volvo,XC60,2027,Plata,62,Disponible,Automatico,Plus,SIM-001123
+SYN00000000001124,Volvo,XC60,2027,Negro,29,Disponible,Automatico,Ultra,SIM-001124
+SYN00000000001125,Volvo,XC60,2027,Blanco Perla,18,Disponible,Automatico,Black Edition,SIM-001125
+SYN00000000001126,Volvo,XC90,2027,Azul,36,Disponible,Automatico,Core,SIM-001126
+SYN00000000001127,Volvo,XC90,2027,Blanco Perla,56,Disponible,Automatico,Ultra,SIM-001127
