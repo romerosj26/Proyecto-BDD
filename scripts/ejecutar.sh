@@ -7,14 +7,22 @@ export PGPASSWORD="$POSTGRES_PASSWORD"
 export PGDATABASE="$POSTGRES_DB"
 RAIZ="${RAIZ:-/app}"
 
-echo "Base de datos lista. Tablas y filas:"
-psql -X -c "SELECT t.tabla, (xpath('//c/text()', query_to_xml('SELECT count(*) AS c FROM ' || t.tabla, false, true, '')))[1]::text AS filas FROM (SELECT tablename AS tabla FROM pg_tables WHERE schemaname = 'public') t ORDER BY t.tabla"
-
 fallos=0
+
+echo "=============================================================="
+echo "PASO 1. La base desde cero, ejecutada dos veces seguidas"
+echo "=============================================================="
+bash "$RAIZ/scripts/construir-base.sh" > /dev/null
+echo "Segunda corrida:"
+bash "$RAIZ/scripts/construir-base.sh"
+
+echo
+echo "=============================================================="
+echo "PASO 2. Consultas de las Practicas 6, 7 y 8 (algebra relacional)"
+echo "=============================================================="
 for archivo in "$RAIZ"/consultas/*.sql; do
   nombre="$(basename "$archivo")"
   echo
-  echo "=============================================================="
   echo "Consulta: $nombre"
   grep '^-- Pregunta:' "$archivo" | sed 's/^-- /  /'
   echo "  Algebra:"
@@ -30,10 +38,42 @@ done
 
 echo
 echo "=============================================================="
+echo "PASO 3. Consultas de las Practicas 10 y 11 (pregunta y resultado)"
+echo "=============================================================="
+for archivo in "$RAIZ"/practica9-12/consultas/*.sql; do
+  nombre="$(basename "$archivo")"
+  esperadas="$(grep '^-- Filas:' "$archivo" | sed 's/^-- Filas: //')"
+  echo
+  echo "Consulta: $nombre"
+  grep '^-- Pregunta:' "$archivo" | sed 's/^-- /  /'
+  salida="$(psql -X -v ON_ERROR_STOP=1 -f "$archivo")"
+  echo "$salida"
+  obtenidas="$(echo "$salida" | grep -oE '^\([0-9]+ rows?\)' | grep -oE '[0-9]+')"
+  if [ "$obtenidas" != "$esperadas" ]; then
+    echo "  FALLA: devolvio $obtenidas filas y se esperaban $esperadas"
+    fallos=$((fallos + 1))
+  fi
+done
+
+echo
+echo "=============================================================="
+echo "PASO 4. Pruebas de vistas, disparadores, procedimientos y permisos"
+echo "=============================================================="
+for archivo in "$RAIZ"/practica9-12/pruebas/*.sql; do
+  echo
+  if ! psql -X -q -v ON_ERROR_STOP=1 -f "$archivo"; then
+    echo "  FALLA la prueba $(basename "$archivo")"
+    fallos=$((fallos + 1))
+  fi
+done
+
+echo
+echo "=============================================================="
 bash "$RAIZ/relax/exportar-grupo.sh"
 
+echo
 if [ "$fallos" -ne 0 ]; then
-  echo "$fallos consulta(s) con diferencias."
+  echo "$fallos verificacion(es) con fallas."
   exit 1
 fi
-echo "Todas las consultas coinciden con su traduccion literal del algebra."
+echo "Todas las consultas y todas las pruebas pasaron."
